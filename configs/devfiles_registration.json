@@ -1,0 +1,20 @@
+{
+  "registered_utc": "2026-12-02T12:06:26.455608+00:00",
+  "sha256": "03a2d55c63e04f2a79b1bc9a4bcf365a494a7c8fc95dc54e0ea9b3e863aa0c4e",
+  "seeds": [
+    809,
+    811,
+    821
+  ],
+  "panel_seed": 47119,
+  "arms": [
+    "adaptive",
+    "cubic5"
+  ],
+  "lr_grid": [
+    0.0008,
+    0.0016
+  ],
+  "pilot_source": "Only files assigned to the dev partition, for all gradient updates in both calibration runs.",
+  "rule": "Repeat the original quantile, guards, fixed-five calibration, 2-LR selection and primary flags unchanged. Freeze the numeric threshold and LRs before accessing a new evaluation panel. Exclude all files touched by either earlier evaluation panel. Reuse the originally frozen per-domain target and Cubic-5 reference."
+}

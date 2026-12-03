@@ -1,0 +1,463 @@
+{
+  "samples": {
+    "docs": "1a13140beaf0dda63263cf24d6036c1da8743d77be25821b96185d0698d11571",
+    "code": "ba46375f5278633cd43a9ecb7be2ea8585d3a3d05f80b93e997c185d838bcc06"
+  },
+  "n_matrices": 18,
+  "repeats_per_matrix": 4,
+  "threshold": 0.5123339107890033,
+  "eligible": {
+    "docs_s16_0.down": false,
+    "docs_s16_0.q": false,
+    "docs_s16_0.up": false,
+    "docs_s1_0.down": false,
+    "docs_s1_0.q": true,
+    "docs_s1_0.up": false,
+    "docs_s8_0.down": false,
+    "docs_s8_0.q": true,
+    "docs_s8_0.up": false,
+    "code_s16_0.down": false,
+    "code_s16_0.q": true,
+    "code_s16_0.up": false,
+    "code_s1_0.down": true,
+    "code_s1_0.q": true,
+    "code_s1_0.up": false,
+    "code_s8_0.down": false,
+    "code_s8_0.q": true,
+    "code_s8_0.up": false
+  },
+  "rows": [
+    {
+      "block": 0,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.446098800006439,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 0,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.4291905999998562,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 0,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.5273894999991171,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 0,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.43866179999895394,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 0,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.4385642999986885,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 0,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.45729859999846667,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 1,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.4349781999917468,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 1,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.47817429999122396,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 1,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.4273868999880506,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 1,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.4300056000065524,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 1,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.4417429000022821,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 1,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.4652289999939967,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 2,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.4290411999973003,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 2,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.4379469999985304,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 2,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.4968257000000449,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 2,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.44113250001100823,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 2,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.4347766999999294,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 2,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.44999969999480527,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 3,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.4738301000033971,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 3,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.42583530000410974,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 3,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.42084049999539275,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 3,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.42467150000447873,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 3,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.4356416999944486,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 3,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.4415695999923628,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 4,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.422368200001074,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 4,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.50738850000198,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 4,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.4321301999880234,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 4,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.412631599989254,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 4,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.42685409999103285,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 4,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.45090979999804404,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 5,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.4547730999911437,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 5,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.4302815999981249,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 5,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.5160045999946306,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 5,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.42514370000571944,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 5,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.4454413000057684,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 5,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.4283161000057589,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 6,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.48254860000452027,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 6,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.4632629999978235,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 6,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.44761459999426734,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 6,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.4685810999944806,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 6,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.46801850000338163,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 6,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.4428743000025861,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 7,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.43207320000510663,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 7,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.4884909999964293,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 7,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.4342899000039324,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 7,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.4349161999998614,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 7,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.4499184000014793,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 7,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.4454288999986602,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 8,
+      "interval": 4,
+      "policy": "full",
+      "seconds": 0.45104329999594484,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 8,
+      "interval": 4,
+      "policy": "live",
+      "seconds": 0.4402593999984674,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 8,
+      "interval": 1,
+      "policy": "full",
+      "seconds": 0.4407904999970924,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 8,
+      "interval": 1,
+      "policy": "schedule",
+      "seconds": 0.42500509999808855,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    },
+    {
+      "block": 8,
+      "interval": 4,
+      "policy": "schedule",
+      "seconds": 0.41101930000877474,
+      "omissions": 18,
+      "checksum": -0.3036549985408783
+    },
+    {
+      "block": 8,
+      "interval": 1,
+      "policy": "live",
+      "seconds": 0.5001612000050955,
+      "omissions": 0,
+      "checksum": -0.28900253772735596
+    }
+  ]
+}

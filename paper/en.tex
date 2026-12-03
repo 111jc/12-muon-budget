@@ -1,0 +1,99 @@
+\documentclass[conference]{IEEEtran}
+\newcommand{\bi}[2]{#1}
+\newcommand{\lang}{en}
+\input{exhibits}
+\begin{document}
+\title{Which Muon Updates Can Lose a Matrix Iteration?\\A Costed Experiment on a Small Language Model}
+\author{\IEEEauthorblockN{Jiacong Liang}
+\IEEEauthorblockA{Research report, version 1.0.0}}
+\maketitle
+
+\begin{abstract}
+We test per-matrix Newton--Schulz budgets on an 11.56M-parameter language model trained for 32 CPU updates on technical documentation or Python source. Using four rounds for both query and key projections meets the paired $t$ criterion at a margin of 0.03 nats/token against five rounds, on new seeds and held-out files. A four-vector online probe removes \DocGemm\% and \CodeGemm\% of orthogonalization GEMM arithmetic relative to fixed five-round Muon. Against the development-selected Cubic-5 comparator, mean paired time to the same loss threshold changes by \DocWarmPct\% and \CodeWarmPct\% when settings are reused. With calibration and learning-rate selection charged, first-use cost changes by \DocColdPct\% and \CodeColdPct\%. Neither domain clears the joint time and quality criterion.
+\end{abstract}
+\begin{IEEEkeywords}
+Muon, Newton--Schulz iteration, optimizer cost, language model training
+\end{IEEEkeywords}
+
+\section{Introduction}
+A fixed number of matrix multiplications gives every hidden weight matrix in Muon the same polynomial depth \cite{jordan}. Its value depends on the momentum matrix seen at a particular update. Spending one fewer round on an attention projection also saves a different amount of arithmetic from spending one fewer round on a wide feed-forward projection. An optimizer that decides between the two must pay for the observation.
+
+We ask three empirical questions. Which projections does an online rule actually shorten? What happens to final validation loss when a single operator type or depth is shortened in isolation? Does the entire run reach a fixed loss sooner after paying for decisions? The study pairs training trajectories across methods, replays actual momenta for numerical diagnosis, and records a bill for using the rule on a new job.
+
+\section{Related Work}
+Adam \cite{adam} and AdamW \cite{adamw} provide the coordinate-wise reference. Kimi K2 combines matrix updates with per-head Q/K weight clipping \cite{k2}. Polar Express (PE) constructs a sequence of minimax polynomials \cite{pe}. AMO observes geometry by operator type, reallocates rounds, changes coefficients, and commits to a schedule \cite{amo}. Its A1 ablation uses four rounds for K and the MLP projections. Huang's five cubic rounds reduce the cost of each round \cite{cubic}. These three comparisons test alternatives to continuous monitoring.
+
+PRISM fits polynomial coefficients using randomized sketches \cite{prism}. Topollai and Choromanska use moments already exposed by Gram products to select spectral routines \cite{spectral}. BMuon allocates hidden-channel capacity for structured compression \cite{bmuon}. We hold the Jordan coefficients fixed in the probe arm and change the depth of later updates. Our contribution is the per-projection intervention and end-to-end cost comparison in this setting.
+
+\section{Method}
+\subsection{Matrix update and decision}
+For a hidden weight of shape $m\times n$, $G_t$ is its gradient, $\eta$ the matrix learning rate and $\lambda$ decoupled weight decay. Our K2-style momentum and RMS scaling use
+\momentumeq
+The recurrence operates on the orientation with fewer rows and restores the original orientation for the update. We initialize with $M_t/(\|M_t\|_F+10^{-7})$ in that orientation and apply
+\polyeq
+The probe uses $(a,b,c)=(3.4445,-4.7750,2.0315)$ throughout. At steps $1,5,9,\ldots$, every matrix executes all five rounds. In the original weight orientation, $V$ has four fixed Rademacher columns shared across matrices of the same input width. The online score and the full-matrix reference used during diagnostic replay are
+\probeequation
+The two thin products use the two existing iterates. A score strictly below \Threshold{} authorizes four rounds for the next three updates. A later audit always measures a fresh fifth round. We invalidate the decision if the momentum norm changes by a factor greater than two between steps or if consecutive audit scores differ by more than 0.20. A zero or invalid probe denominator revokes permission. A momentum norm at most $10^{-12}$ yields zero matrix direction, keeps weight decay, and clears state. A nonfinite momentum or loss terminates the trial and records a failure.
+
+\subsection{What the diagnostic measures}
+On a separately replayed adaptive trajectory, we compute the missing fifth round after each four-round decision and keep the actual four-round update. Replayed endpoint losses and omission counts match the timed run exactly. For selected matrices, an FP64 SVD retains singular values above $10^{-6}\sigma_{\max}$. The reported polar error is the Frobenius norm of $U_r^\top X_j V_r-I_r$, divided by $\sqrt r$. This measures the action on the observed effective subspace. A small test with $V=(1,1)^\top$ gives identical projections for two distinct matrices. We treat Eq.~\eqref{eq:probe} as an empirical screen and measure its misses.
+
+\armstable
+\section{Experimental Setup}
+\subsection{Model, corpus and pairing}
+The decoder has four pre-layer-normalized blocks of width 256, four attention heads, GELU feed-forward width 1024, learned positions, and untied input and output weights over a shared 16,384-token vocabulary. Of 11,555,328 trainable parameters, 3,145,728 belong to the 24 Muon matrices. Q, K, V and attention output O have shape $256\times256$. MLP expansion and contraction have shapes $1024\times256$ and $256\times1024$.
+
+We take whole documents and source files from CPython 3.13.2 \cite{python}, remove exact duplicates, and assign paths to training, development and held-out partitions by hash. The two domains contain 237/30/28 and 352/40/30 files respectively. A shared tokenizer learns frequent multi-byte lexemes only from training files and falls back to bytes. Sampling stays within each file. Each run uses 32 updates of four sequences with 64 targets, or 8,192 training tokens. Evaluation uses the same 1,024 held-out target tokens per domain every four updates. Seeds 211, 307 and 401 vary initialization and training batches. Every method sees the same data and initialization within a pair.
+
+\subsection{Calibration and baselines}
+Two ordinary fixed-five development runs (seed 59, 16 updates each) provide 768 matrix records. The threshold is the smaller of 0.55 and the pooled 40th percentile of projected changes. A separate development seed, 71, selects the lower endpoint NLL from two matrix learning rates, 0.0008 and 0.0016, for every arm and domain. All Muon arms select 0.0016 and full AdamW selects 0.0008. Every arm uses AdamW at 0.0012 for embeddings, output head, positions and normalization, with betas $(0.9,0.95)$. Weight decay is 0.01. A hash-locked protocol fixes thresholds, references, seeds and stopping rules before held-out runs.
+
+Fixed Muon uses four or five Jordan rounds. Clip-5 and Probe+Clip add K2's standard multi-head post-update Q/K scaling at threshold 100. PE-5 uses the first five polynomials of the author's default ten-round composition and the 1.01 normalization factor. Cubic-5 uses the published five cubic coefficient pairs. AMO-A1 applies the published type assignment to the six available operators. AMO-small observes one matrix per type on steps 2 and 4, shrinks each lower endpoint toward 0.001 with weight 0.7 on the observation, reallocates a total of 30 rounds across six types in the range 3--7, and regenerates PE coefficients during a two-step transition. Its SVD and planning time enter the optimizer clock.
+
+For the matched static control, we rank individual matrices by development median score within each shape. The control receives only the three omission totals from the paired adaptive run. It fixes which matrices to shorten before its first update and spreads a partially allocated matrix's omissions evenly over time. Its full-run GEMM count and shape-weighted arithmetic match the probe exactly. Intermediate checkpoint budgets may differ. Arm order is shuffled within domain and seed with the static control scheduled after its budget source.
+\contrasttable
+\subsection{Time and quality criteria}
+The target $\tau$ is the tuned fixed-five development NLL at update 12, giving \DocTarget{} for documentation and \CodeTarget{} for source. $T_{\rm hit}$ is wall time from model, data and optimizer setup through the first observed evaluation at or below $\tau$. It includes validation, full audit rounds, guards and probes. The new-job bill is
+\costeq
+$T_{\rm tune}$ charges both development learning-rate trials for the arm. $T_{\rm cal}$ charges both calibration trajectories and their reduction to the probe, its clipped version, and the matched static control. Reusing the frozen settings incurs only $T_{\rm hit}$. Calibration costs \CalSeconds{} s. Shared corpus preparation, framework warm-up and archival diagnostics are itemized separately. The training clock excludes offline SVD replay. Training used eager FP32 PyTorch 2.9.1+cpu with four intra-op threads and one inter-op thread on an AMD Ryzen 7 8845HS under Windows 11 build 26200.
+
+We select the fastest independent comparator to cross the development threshold among arms with final NLL at most 0.03 above fixed-five and peak attention scores at most 100. Cubic-5 is selected in both domains. The locally frozen adoption rule requires every paired run to cross, an upper paired 95\% limit on relative time change of at most $-5\%$, an upper limit on final NLL change of at most 0.03 nats/token, and no spike or nonfinite run. Intervals use paired differences across the three seeds ($t$, two degrees of freedom). Calibration and tuning are measured once and held fixed when calculating the intervals.
+
+\allocationfigure
+\section{Results and Discussion}
+\subsection{Crossing the target and paying for the decision}
+All methods reached both targets. Table~\ref{tab:arms} separates the optimizer and full step from time to quality. AdamW crosses early but ends with higher loss. PE-5 gives the lowest observed endpoint mean in both domains. Probe ends \DocPEDiff{} and \CodePEDiff{} nats/token above PE-5. This descriptive comparison complements the development-selected Cubic-5 comparison in Table~\ref{tab:contrast}.
+Against Cubic-5, the probe's mean endpoint differences are \DocNllDiff{} and \CodeNllDiff{} nats/token. Both upper confidence limits exceed the 0.03 margin. Charging the two development trials and calibration raises the probe bill to \DocCold{} and \CodeCold{} s. The reusable probe reaches the target in \DocWarm{} and \CodeWarm{} s. Neither domain demonstrates the required 5\% saving. The largest unmasked, pre-softmax training logits across arms were \DocPeak{} and \CodePeak{}. No head clipped. The clipping pairs reproduce the unclipped losses at the same learning rate, so this experiment measures the cost of monitoring in a quiet regime.
+
+The original development trajectories use designated pilot minibatches drawn from the training partition. As a separate check, we formed all 768 calibration momenta exclusively from development-partition files, repeated both learning-rate trials, and froze the resulting threshold of \StrictThreshold{}. Seeds 809, 811 and 821 used a third evaluation panel excluding every file touched by the two earlier panels. Relative to Cubic-5, reusable time changed by \DocStrictWarm\% and \CodeStrictWarm\%, and the fully charged cost increased by \DocStrictCold{} and \CodeStrictCold{} s. Both endpoint upper limits again exceeded 0.03.
+
+\subsection{Which layers can be shortened?}
+Figure~\ref{fig:allocation} gives the fractions for every depth and operator in each half of training. Across all 32 updates the probe shortens \DocOmit\% of matrix updates on documentation and \CodeOmit\% on source. K is the most frequently shortened type in both domains. The wider MLP matrices account for few omissions. Because their fifth round is more expensive, the reduction in full-run GEMM arithmetic is smaller than the fraction of matrix updates shortened.
+For a direct quality test, we separately shortened one operator type across all four blocks, or all six matrices in just one block, on every update. All remaining matrices used five rounds. Each intervention reused the paired fixed-five learning rate. Table~\ref{tab:isolated} reports final NLL differences and Bonferroni one-sided upper limits across 20 group--domain tests. A group clears the guard only if both domains' upper limits are at most 0.03 and their attention guard holds. The number of groups meeting both conditions is \NConfirmed{} (\ConfirmedEN). A large upper limit leaves the intervention unresolved. It does not estimate the size of a loss increase.
+\isotable
+
+We then froze a follow-up protocol for shortening Q and K together. Three fresh seeds (503, 601 and 701) used an evaluation panel that excluded every file touched by the first panel. The remaining 16 matrices kept five rounds. Against fixed-five, the endpoint increases were \DocJointD{} and \CodeJointD{} nats/token. The Bonferroni-corrected one-sided $t$ upper limits were \DocJointU{} and \CodeJointU{}, both below 0.03. All six paired differences were individually below the margin. Exact sign tests for the median difference give $p=0.125$ per domain. Mean paired hit-time changes were \DocJointTime\% [\DocJointTimeL{}, \DocJointTimeU{}] and \CodeJointTime\% [\CodeJointTimeL{}, \CodeJointTimeU{}]. Neither interval establishes a 5\% gain. Repeating the entire layer screen to discover the rule on a new job would cost \Discovery{} s. Charging that screen and fixed-five tuning yields \DocJointCold{} and \CodeJointCold{} s to the target.
+
+\subsection{Probe reliability and amortization}
+The independent shadow replay covers 768 matrix updates per domain for seed 211. At audit time, \DocFalseCurrent{}/\DocAccepted{} and \CodeFalseCurrent{}/\CodeAccepted{} scores below threshold already exceeded it under the exact ratio. Of the later updates actually shortened, the exact change exceeded the threshold in \DocFalseNext{}/\DocCut{} and \CodeFalseNext{}/\CodeCut{} cases. Across all updates the Spearman correlations of exact and projected changes were \DocSpear{} and \CodeSpear{}. Their 95th-percentile absolute errors were \DocWorstErr{} and \CodeWorstErr{}. A current spectral proxy and a prediction about a future batch have different failure rates.
+
+Fixed-five spends \FixedGF{} GFLOP in orthogonalization per complete run, compared with \DocNsg{} and \CodeNsg{} for the probe, plus \DocPg{} GFLOP for the thin products in each domain. These are dense multiply-add counts. Timed per-step probes cost \DocProbe{} and \CodeProbe{} ms, plus \DocGuard{} and \CodeGuard{} ms in norm-change decision branches. Both are already in the training clock.
+
+Table~\ref{tab:replay} isolates the same decision on the same saved momenta. We time full five, the actual short schedule supplied in advance, and the live controller, in randomized order. Each matrix stays fixed for four updates to separate arithmetic from learning. Gross saving compares full to supplied schedule. Decision cost compares live to supplied schedule. At interval one no round can be removed and the measured net saving is \NetOne{} ms per matrix update. At interval four the point estimate is \NetFour{} ms and the interval includes zero. Figure~\ref{fig:polar} follows the actual FP32 iterates through ten rounds. The median Jordan errors at rounds 4, 5 and 10 are \JordanFour{}, \JordanFive{} and \JordanTen{}. PE gives \PEFour{}, \PEFive{} and \PETen{}. The independent table includes the rank, shape and exact changes at every observed round.
+\replaytable
+\polarfigure
+
+\section{Limitations}
+Each panel estimates run-to-run uncertainty from three seeds conditional on a fixed validation sample. The noninferiority bounds assume approximately normal paired NLL differences, with limited ability to check that assumption here. Both domains come from one software release. Whole-file separation and exact file deduplication leave scope for repeated passages, code examples and related files across partitions. The horizon covers early learning, the context is short, and almost three quarters of parameters use the common AdamW path. Static receives a realized budget. The scaled AMO comparator uses a shorter observation period than its published runs. Long training, genuine attention spikes, accelerator kernels and mixed precision require further measurements.
+
+The archived CPU training and diagnostic trajectories total \StudyMinutes{} minutes of measured run time. The local artifact's \texttt{reproduce.ps1 -Mode Verify} regenerates the tables and figures and compiles both manuscripts from the saved evidence. A proposed accelerator check allocates up to 260 H100 GPU-hours for six methods, two domains, five seeds and development costs. This is a scheduling cap for a future BF16 experiment.
+
+\section{Conclusion}
+Four rounds for Q and K, with five for the other projections, met the short-run paired $t$ quality criterion on a fresh panel. V, O, the MLP projections and whole-block changes remain unresolved across both domains. Neither this fixed Q/K rule nor the online probe established the specified time saving in its primary comparison. Charging observation to the training job makes the probe more costly than Cubic-5 here.
+
+\section*{Contributions and AI use}
+Jiacong Liang specified the research question, verification requirements and release scope. OpenAI Codex assisted with experimental design, implementation, execution, statistics, drafting and translation.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,6 @@
+{
+  "wall_s": 1.8146267000120133,
+  "rows": 360,
+  "samples": 18,
+  "dtype": "FP32 iterates, FP64 reference, relative singular cutoff 1e-6"
+}

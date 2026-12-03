@@ -1,0 +1,29 @@
+{
+  "cpu": {
+    "Name": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 16
+  },
+  "machine": {
+    "Manufacturer": "AZW",
+    "Model": "SER8",
+    "TotalPhysicalMemory": 29841055744
+  },
+  "os": {
+    "Caption": "Microsoft Windows 11 专业版",
+    "Version": "10.0.26200",
+    "BuildNumber": "26200"
+  },
+  "graphics": [
+    {
+      "Name": "GameViewer Virtual Display Adapter",
+      "DriverVersion": "15.6.5.199"
+    },
+    {
+      "Name": "AMD Radeon 780M Graphics",
+      "DriverVersion": "31.0.24031.5001"
+    }
+  ],
+  "tectonic": "Tectonic 0.17.0+20260731",
+  "poppler": "pdftoppm version 26.11.0\r\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\r\nCopyright 1996-2011, 2022 Glyph & Cog, LLC"
+}

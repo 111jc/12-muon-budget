@@ -1,0 +1,40 @@
+{
+  "Muon": {
+    "repo": "https://github.com/KellerJordan/Muon",
+    "commit": "f98f1cacc0263b04290753e32be8d498c1efc806",
+    "commit_date": "2026-05-24T18:39:02Z"
+  },
+  "PolarExpress": {
+    "repo": "https://github.com/NoahAmsel/PolarExpress",
+    "commit": "f717e2c6b3ef6f67a5e00ab7f5371a85377e6fbe",
+    "commit_date": "2026-10-04T21:44:29Z"
+  },
+  "KimiK2": {
+    "repo": "https://github.com/MoonshotAI/Kimi-K2",
+    "commit": "1b4022bbb7187cf4011a8bdf0b4cd10e2daa26c4",
+    "commit_date": "2025-10-31T03:23:46Z"
+  },
+  "AdamW": {
+    "repo": "https://github.com/loshchil/AdamW-and-SGDW",
+    "commit": "0ae5185b3c655e45cc249adaca4457cd881874cc",
+    "commit_date": "2019-01-09T08:03:36Z"
+  },
+  "pytorch": {
+    "repo": "https://github.com/pytorch/pytorch",
+    "commit": "d38164a545b4a4e4e0cf73ce67173f70574890b6",
+    "commit_date": "2025-11-11T01:02:50Z"
+  },
+  "CPython": {
+    "repo": "https://github.com/python/cpython",
+    "commit": "4f8bb3947cfbc20f970ff9d9531e1132a9e95396",
+    "commit_date": "2025-02-04T14:51:09Z"
+  },
+  "PRISM": {
+    "repo": "https://github.com/s-h-yang/PRISM",
+    "commit": "350542aa9b9ae82a109b981b7ae4fe6ae42edaa0"
+  },
+  "GPTopt_polar": {
+    "repo": "https://github.com/modichirag/GPT-opt/tree/polar",
+    "commit": "cf8f059c790a7351843cbf1e6b12a03910bd122a"
+  }
+}

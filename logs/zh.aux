@@ -1,0 +1,58 @@
+\relax 
+\citation{jordan}
+\citation{adam}
+\citation{adamw}
+\citation{k2}
+\citation{pe}
+\citation{amo}
+\citation{cubic}
+\citation{prism}
+\citation{spectral}
+\citation{bmuon}
+\citation{python}
+\@writefile{toc}{\contentsline {section}{\numberline {I}引言}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}相关工作}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}方法}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}矩阵更新与放行规则}{1}{}\protected@file@percent }
+\newlabel{eq:update}{{1}{1}}
+\newlabel{eq:poly}{{2}{1}}
+\newlabel{eq:probe}{{3}{1}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}数值诊断}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}实验设置}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}模型、语料与配对}{1}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces 各方法的独立留出训练结果。NLL 为第 32 步均值，优化器和整步单位为毫秒，达标和首次使用成本单位为秒。每格为三次运行均值。}}{2}{}\protected@file@percent }
+\newlabel{tab:arms}{{I}{2}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}校准与基线}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}计时与质量判据}{2}{}\protected@file@percent }
+\newlabel{eq:cost}{{4}{2}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}结果与讨论}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}达到同一损失的成本}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}哪些层能少做一轮}{2}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces 探针方案减去对照。方括号为三个种子的配对 95\% 区间。相对时间先在种子内计算百分比再取均值。PE-5 为留出结果中终点 NLL 最低的对照。}}{3}{}\protected@file@percent }
+\newlabel{tab:contrast}{{II}{3}}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces 三个种子中，各矩阵实际执行四轮的更新占比（\%）。横轴依次为 Q、K、V、注意力输出、前馈升维和降维。每四步审查一次，可缩短比例的上限为 75\%。}}{3}{}\protected@file@percent }
+\newlabel{fig:allocation}{{1}{3}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces 独立五减四消融。每个域给出终点 NLL 配对均差和同时上限 $U$。}}{3}{}\protected@file@percent }
+\newlabel{tab:isolated}{{III}{3}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}探针可靠性与开销摊销}{3}{}\protected@file@percent }
+\bibstyle{IEEEtran}
+\bibdata{references}
+\bibcite{jordan}{1}
+\bibcite{adam}{2}
+\bibcite{adamw}{3}
+\bibcite{k2}{4}
+\bibcite{pe}{5}
+\bibcite{amo}{6}
+\bibcite{cubic}{7}
+\bibcite{prism}{8}
+\bibcite{spectral}{9}
+\bibcite{bmuon}{10}
+\bibcite{python}{11}
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces 18 个真实动量矩阵的回放。单位为毫秒/次矩阵更新，方括号为九个计时块的配对 95\% 区间。审查间隔为 1、4 时，72 次更新中分别有 0、18 次减轮。}}{4}{}\protected@file@percent }
+\newlabel{tab:replay}{{IV}{4}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces 18 个真实动量矩阵在有效奇异子空间上的极因子相对误差中位数。矩阵迭代用 FP32，参考 SVD 用 FP64。}}{4}{}\protected@file@percent }
+\newlabel{fig:polar}{{2}{4}}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}局限}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}结论}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{参考文献}{4}{}\protected@file@percent }
+\gdef \@abspage@last{4}

@@ -1,0 +1,36 @@
+docs-503-cubic5.json
+  8.71s, NLL 4.8274
+docs-503-joint.json
+  9.03s, NLL 4.8261
+docs-503-fixed5.json
+  8.93s, NLL 4.8260
+code-503-cubic5.json
+  8.48s, NLL 4.4682
+code-503-joint.json
+  9.09s, NLL 4.4383
+code-503-fixed5.json
+  9.41s, NLL 4.4315
+docs-601-cubic5.json
+  8.89s, NLL 4.7722
+docs-601-fixed5.json
+  9.60s, NLL 4.7702
+docs-601-joint.json
+  9.35s, NLL 4.7723
+code-601-cubic5.json
+  8.60s, NLL 4.7703
+code-601-fixed5.json
+  9.30s, NLL 4.6953
+code-601-joint.json
+  9.28s, NLL 4.7062
+docs-701-cubic5.json
+  8.73s, NLL 4.6647
+docs-701-joint.json
+  9.27s, NLL 4.7724
+docs-701-fixed5.json
+  9.42s, NLL 4.7652
+code-701-cubic5.json
+  8.55s, NLL 4.6565
+code-701-joint.json
+  9.09s, NLL 4.5880
+code-701-fixed5.json
+  9.51s, NLL 4.5819

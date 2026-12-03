@@ -1,0 +1,44 @@
+cal-docs.json
+  4.58s, NLL 4.9731
+cal-code.json
+  4.48s, NLL 5.0531
+dev-docs-adaptive-0.0008.json
+  4.26s, NLL 5.0472
+dev-docs-adaptive-0.0016.json
+  4.29s, NLL 5.0121
+dev-docs-cubic5-0.0008.json
+  3.98s, NLL 5.0407
+dev-docs-cubic5-0.0016.json
+  4.00s, NLL 5.0081
+dev-code-adaptive-0.0008.json
+  4.41s, NLL 5.1455
+dev-code-adaptive-0.0016.json
+  4.31s, NLL 5.1270
+dev-code-cubic5-0.0008.json
+  4.07s, NLL 5.1479
+dev-code-cubic5-0.0016.json
+  3.91s, NLL 5.1349
+test-docs-809-adaptive.json
+  8.69s, NLL 4.4236
+test-docs-809-cubic5.json
+  7.98s, NLL 4.4018
+test-code-809-cubic5.json
+  7.89s, NLL 4.5690
+test-code-809-adaptive.json
+  8.67s, NLL 4.5958
+test-code-811-cubic5.json
+  8.06s, NLL 4.8096
+test-code-811-adaptive.json
+  8.39s, NLL 4.7725
+test-docs-811-adaptive.json
+  8.42s, NLL 4.4622
+test-docs-811-cubic5.json
+  7.91s, NLL 4.4092
+test-docs-821-adaptive.json
+  8.43s, NLL 4.3117
+test-docs-821-cubic5.json
+  8.17s, NLL 4.3143
+test-code-821-cubic5.json
+  8.23s, NLL 4.6465
+test-code-821-adaptive.json
+  8.62s, NLL 4.6450

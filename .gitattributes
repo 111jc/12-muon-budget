@@ -1,0 +1,2 @@
+# The frozen manifest authenticates exact bytes, including the recorded line endings.
+* -text

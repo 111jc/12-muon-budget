@@ -1,0 +1,17 @@
+{
+  "width": 256, "heads": 4, "blocks": 4, "ff": 1024, "context": 64,
+  "batch": 4, "val_batches": 4, "threads": 4, "steps": 32, "dev_steps": 16,
+  "eval_every": 4, "dev_seed": 71, "test_seeds": [211, 307, 401],
+  "domains": ["docs", "code"], "probe_seed": 7321, "probes": 4, "window": 4,
+  "budget_min": 4, "budget_max": 5, "calibration_quantile": 0.40, "ceiling": 0.55,
+  "norm_jump_factor": 2.0, "probe_jump_delta": 0.20, "zero_floor": 1e-12,
+  "momentum": 0.95, "weight_decay": 0.01, "adam_betas": [0.9, 0.95],
+  "aux_lr": 0.0012, "matrix_lr": [0.0008, 0.0016], "adam_lr": [0.0008, 0.0016],
+  "clip_tau": 100.0, "nll_noninferiority": 0.03, "min_saving_fraction": 0.05,
+  "target_dev_step": 12, "arms": ["adam", "fixed5", "fixed4", "clip5", "adaptive", "adaptiveclip", "static", "pe5", "cubic5", "a1", "amo"],
+  "pilot_seed": 59, "pilot_lr": 0.0012, "pilot_steps": 16,
+  "cold_cost": "One new job pays both calibration trajectories and threshold/ranking reduction in full if adaptive/adaptiveclip/static, plus its own two LR development runs, plus time to observed target including initialization and validation. Prepared data and shared framework warm-up are itemized separately. Also report reusable-policy (warm) costs. Static receives oracle shape counts gratis.",
+  "primary_policy": "adaptive", "primary_reference": "fastest non-adaptive standalone arm reaching the dev target, with dev endpoint <= fixed5 + 0.03 and peak <= 100; tie by arm name; separate per domain",
+  "static_policy": "Development ranking fixed per orientation. The paired adaptive full-run scalar omission counts per shape are granted to the comparator without identities, losses or times. The last partly allocated parameter uses evenly spaced omissions. Static is a descriptive matched-budget control.",
+  "stop": "Fixed 32 updates, evaluation every 4; stop and log only on nonfinite input/loss. Missing crossings are censored, never substituted. Require all 3 paired crossings per domain and two-sided paired 95% t interval upper bound on relative time change <= -0.05 and final NLL change <= 0.03, no nonfinite runs or training head maximum >100."
+}

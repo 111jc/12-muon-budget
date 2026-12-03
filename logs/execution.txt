@@ -1,0 +1,229 @@
+docs.json
+  4.85s, NLL 5.1668
+code.json
+  4.86s, NLL 5.2226
+docs-clip5-0.0008.json
+  4.81s, NLL 5.0476
+docs-adam-0.0008.json
+  2.51s, NLL 6.0167
+docs-fixed4-0.0008.json
+  4.15s, NLL 5.0496
+docs-adaptiveclip-0.0008.json
+  4.39s, NLL 5.0472
+docs-a1-0.0008.json
+  4.26s, NLL 5.0501
+docs-cubic5-0.0008.json
+  4.12s, NLL 5.0407
+docs-amo-0.0008.json
+  4.68s, NLL 5.0426
+docs-fixed5-0.0008.json
+  4.61s, NLL 5.0476
+docs-pe5-0.0008.json
+  4.49s, NLL 5.0399
+docs-adaptive-0.0008.json
+  4.48s, NLL 5.0472
+docs-static-0.0008.json
+  4.44s, NLL 5.0477
+docs-amo-0.0016.json
+  4.82s, NLL 5.0083
+docs-fixed4-0.0016.json
+  4.15s, NLL 5.0125
+docs-clip5-0.0016.json
+  4.52s, NLL 5.0138
+docs-adaptiveclip-0.0016.json
+  4.41s, NLL 5.0121
+docs-adaptive-0.0016.json
+  4.56s, NLL 5.0121
+docs-cubic5-0.0016.json
+  4.09s, NLL 5.0081
+docs-a1-0.0016.json
+  4.44s, NLL 5.0159
+docs-pe5-0.0016.json
+  9.33s, NLL 5.0055
+docs-static-0.0016.json
+  4.45s, NLL 5.0091
+docs-fixed5-0.0016.json
+  4.53s, NLL 5.0138
+docs-adam-0.0016.json
+  2.39s, NLL 6.1959
+code-adaptiveclip-0.0008.json
+  4.46s, NLL 5.1455
+code-cubic5-0.0008.json
+  4.05s, NLL 5.1479
+code-clip5-0.0008.json
+  4.77s, NLL 5.1427
+code-pe5-0.0008.json
+  4.56s, NLL 5.1497
+code-amo-0.0008.json
+  4.66s, NLL 5.1475
+code-fixed4-0.0008.json
+  4.24s, NLL 5.1633
+code-a1-0.0008.json
+  4.31s, NLL 5.1568
+code-adaptive-0.0008.json
+  4.44s, NLL 5.1455
+code-static-0.0008.json
+  4.40s, NLL 5.1465
+code-adam-0.0008.json
+  2.44s, NLL 5.2259
+code-fixed5-0.0008.json
+  4.55s, NLL 5.1427
+code-pe5-0.0016.json
+  4.42s, NLL 5.1330
+code-clip5-0.0016.json
+  4.34s, NLL 5.1240
+code-cubic5-0.0016.json
+  4.03s, NLL 5.1349
+code-adam-0.0016.json
+  2.25s, NLL 5.2275
+code-adaptive-0.0016.json
+  4.20s, NLL 5.1279
+code-fixed5-0.0016.json
+  4.27s, NLL 5.1240
+code-a1-0.0016.json
+  4.09s, NLL 5.1408
+code-adaptiveclip-0.0016.json
+  4.25s, NLL 5.1279
+code-fixed4-0.0016.json
+  3.97s, NLL 5.1486
+code-static-0.0016.json
+  4.27s, NLL 5.1283
+code-amo-0.0016.json
+  4.62s, NLL 5.1365
+FROZEN {'docs': 5.603793263435364, 'code': 5.603704214096069} {'docs': 'cubic5', 'code': 'cubic5'} probe 0.5123339107890033
+docs-211-fixed5.json
+  7.29s, NLL 4.7447
+docs-211-clip5.json
+  7.29s, NLL 4.7447
+docs-211-adaptive.json
+  7.13s, NLL 4.7334
+docs-211-fixed4.json
+  6.73s, NLL 4.6231
+docs-211-pe5.json
+  7.41s, NLL 4.6643
+docs-211-static.json
+  7.86s, NLL 4.7343
+docs-211-cubic5.json
+  7.56s, NLL 4.6817
+docs-211-a1.json
+  8.05s, NLL 4.6731
+docs-211-amo.json
+  8.53s, NLL 4.6885
+docs-211-adaptiveclip.json
+  8.25s, NLL 4.7334
+docs-211-adam.json
+  4.61s, NLL 4.8657
+code-211-a1.json
+  7.47s, NLL 4.4906
+code-211-cubic5.json
+  8.17s, NLL 4.4264
+code-211-amo.json
+  8.51s, NLL 4.4318
+code-211-fixed5.json
+  7.89s, NLL 4.4603
+code-211-adaptiveclip.json
+  8.43s, NLL 4.4566
+code-211-adaptive.json
+  7.91s, NLL 4.4566
+code-211-static.json
+  7.44s, NLL 4.4435
+code-211-pe5.json
+  7.66s, NLL 4.4258
+code-211-adam.json
+  4.19s, NLL 5.1010
+code-211-clip5.json
+  8.07s, NLL 4.4603
+code-211-fixed4.json
+  7.37s, NLL 4.4652
+code-307-adaptive.json
+  7.61s, NLL 4.6759
+code-307-fixed4.json
+  6.97s, NLL 4.6934
+code-307-a1.json
+  7.44s, NLL 4.7153
+code-307-static.json
+  8.03s, NLL 4.6876
+code-307-amo.json
+  8.03s, NLL 4.6551
+code-307-adaptiveclip.json
+  7.51s, NLL 4.6759
+code-307-fixed5.json
+  9.00s, NLL 4.5965
+code-307-clip5.json
+  9.34s, NLL 4.5965
+code-307-pe5.json
+  8.14s, NLL 4.6663
+code-307-cubic5.json
+  7.86s, NLL 4.6670
+code-307-adam.json
+  4.27s, NLL 4.9573
+docs-307-clip5.json
+  8.02s, NLL 4.6511
+docs-307-cubic5.json
+  6.98s, NLL 4.6323
+docs-307-fixed4.json
+  7.43s, NLL 4.5886
+docs-307-a1.json
+  7.32s, NLL 4.6378
+docs-307-adam.json
+  4.00s, NLL 4.9949
+docs-307-pe5.json
+  7.82s, NLL 4.5953
+docs-307-adaptive.json
+  8.06s, NLL 4.6227
+docs-307-fixed5.json
+  7.73s, NLL 4.6511
+docs-307-static.json
+  7.77s, NLL 4.6437
+docs-307-amo.json
+  7.75s, NLL 4.5757
+docs-307-adaptiveclip.json
+  7.76s, NLL 4.6227
+docs-401-adam.json
+  4.23s, NLL 4.9892
+docs-401-fixed5.json
+  7.76s, NLL 4.6538
+docs-401-adaptive.json
+  7.49s, NLL 4.6554
+docs-401-a1.json
+  7.74s, NLL 4.7029
+docs-401-pe5.json
+  8.62s, NLL 4.6391
+docs-401-amo.json
+  9.59s, NLL 4.6466
+docs-401-cubic5.json
+  8.20s, NLL 4.6506
+docs-401-static.json
+  8.61s, NLL 4.6675
+docs-401-fixed4.json
+  8.23s, NLL 4.7069
+docs-401-adaptiveclip.json
+  9.48s, NLL 4.6554
+docs-401-clip5.json
+  8.73s, NLL 4.6538
+code-401-fixed4.json
+  8.70s, NLL 4.6706
+code-401-pe5.json
+  8.77s, NLL 4.5825
+code-401-a1.json
+  8.50s, NLL 4.6917
+code-401-adaptiveclip.json
+  8.93s, NLL 4.6481
+code-401-adam.json
+  4.72s, NLL 4.9026
+code-401-clip5.json
+  8.72s, NLL 4.6673
+code-401-fixed5.json
+  8.74s, NLL 4.6673
+code-401-adaptive.json
+  9.25s, NLL 4.6481
+code-401-cubic5.json
+  8.20s, NLL 4.6571
+code-401-amo.json
+  9.50s, NLL 4.6620
+code-401-static.json
+  8.86s, NLL 4.6398
+docs-211-shadow.json
+  9.77s, NLL 4.7334
+code-211-shadow.json
+  9.55s, NLL 4.4566

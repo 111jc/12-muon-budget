@@ -1,0 +1,5062 @@
+{
+  "url": "https://www.python.org/ftp/python/3.13.2/Python-3.13.2.tgz",
+  "archive_sha256": "b8d79530e3b7c96a5cb2d40d431ddb512af4a563e863728d8713039aa50203f9",
+  "lexeme_sha256": "40beceec66ceee65b95475b2722e57015a8406baee16738be1d33abd7e3c4cc6",
+  "splits": {
+    "docs-train": {
+      "sha256": "9037c6a959aa3785ade3f792ee792bc0f6ad1f6eb6ad1705a32e3020f81fa0b9",
+      "tokens": 2734470,
+      "files": [
+        {
+          "path": "Doc/howto/annotations.rst",
+          "sha256": "91e743fbeb3f978015c2bf67af5118a141b86eb8f0f9eacf363f40d376fb9f47",
+          "start": 0,
+          "tokens": 3961,
+          "bytes": 9367
+        },
+        {
+          "path": "Doc/howto/argparse-optparse.rst",
+          "sha256": "aa73b37f942103cc3d4e00bdfebac909c5728b11f16578b5fda75025e844f9af",
+          "start": 3961,
+          "tokens": 1249,
+          "bytes": 2923
+        },
+        {
+          "path": "Doc/howto/argparse.rst",
+          "sha256": "b1d9195f239ad23ccfac10f6612be0b6c4f6a2a86a744efa549f3852c8ed8686",
+          "start": 5210,
+          "tokens": 12294,
+          "bytes": 28300
+        },
+        {
+          "path": "Doc/howto/curses.rst",
+          "sha256": "57e21a41116b4f52ee0105ecd05e63d690981852ed11d9d5c960f495b6fcaf03",
+          "start": 17504,
+          "tokens": 11419,
+          "bytes": 25209
+        },
+        {
+          "path": "Doc/howto/descriptor.rst",
+          "sha256": "933f80ca3a9bbe22c832a64e6ffbeb80042f087e217bcb021f95b5ea6bbcb8bc",
+          "start": 28923,
+          "tokens": 23871,
+          "bytes": 55123
+        },
+        {
+          "path": "Doc/howto/free-threading-extensions.rst",
+          "sha256": "106772971754b49dadf0010d3e3b8d9bb189ea1f7fec2018827c3e5426bcc66e",
+          "start": 52794,
+          "tokens": 6194,
+          "bytes": 11015
+        },
+        {
+          "path": "Doc/howto/free-threading-python.rst",
+          "sha256": "8c29ce82f95d085e4e5e90098a1cb70364c2f297529ecd47f7be8ea3ac736ed1",
+          "start": 58988,
+          "tokens": 2764,
+          "bytes": 6435
+        },
+        {
+          "path": "Doc/howto/gdb_helpers.rst",
+          "sha256": "aff3210b873e4f32bb40c8859abcfd3b214ec23f802d2eef834835014c4c5ee7",
+          "start": 61752,
+          "tokens": 13012,
+          "bytes": 23649
+        },
+        {
+          "path": "Doc/howto/instrumentation.rst",
+          "sha256": "3e6c91a9bff1b53ec380208c8c51894849fcd3cbb6eacebce54c280c3f892ac0",
+          "start": 74764,
+          "tokens": 6966,
+          "bytes": 14968
+        },
+        {
+          "path": "Doc/howto/logging-cookbook.rst",
+          "sha256": "6a9f8bcd5e7a1848cb4acd4c0b6e570b9ae38d3bfbfe6ceb67d10a56688ff195",
+          "start": 81730,
+          "tokens": 65889,
+          "bytes": 162617
+        },
+        {
+          "path": "Doc/howto/logging.rst",
+          "sha256": "7259bee51523be4fb21db259425b9766b8fbc05a4e24b8e9475a604eb5759b00",
+          "start": 147619,
+          "tokens": 21466,
+          "bytes": 50342
+        },
+        {
+          "path": "Doc/howto/mro.rst",
+          "sha256": "fc41688199989abc4cd4a0c39a6f3f4c9fbeada6ec09d9b8bed03e9cbf2bdece",
+          "start": 169085,
+          "tokens": 10692,
+          "bytes": 22983
+        },
+        {
+          "path": "Doc/howto/regex.rst",
+          "sha256": "69fd30034444ac74f456b3e9c14e852b6f127f08c9620bf703915450457c729b",
+          "start": 179777,
+          "tokens": 30026,
+          "bytes": 62724
+        },
+        {
+          "path": "Doc/howto/sockets.rst",
+          "sha256": "e9f69766062b95b2f0d842e9a8f46d7c18bb867de6c422576e3e21d6cce8b4a9",
+          "start": 209803,
+          "tokens": 8633,
+          "bytes": 18795
+        },
+        {
+          "path": "Doc/howto/sorting.rst",
+          "sha256": "c0e38a56c301e6968f5630a01e27048f07ca1288ffec45d37e6335fd909d2e4d",
+          "start": 218436,
+          "tokens": 6307,
+          "bytes": 12749
+        },
+        {
+          "path": "Doc/howto/timerfd.rst",
+          "sha256": "ee5c776f84b793e90c33de3e7774ec5a20e52b9ccd4ee2adcdd8b74f1cfc3ade",
+          "start": 224743,
+          "tokens": 3317,
+          "bytes": 8705
+        },
+        {
+          "path": "Doc/howto/unicode.rst",
+          "sha256": "c5cf5081618e2b06a519d2ede00fb52a53922c5a8d636c4be337810fed2bd17c",
+          "start": 228060,
+          "tokens": 14535,
+          "bytes": 31886
+        },
+        {
+          "path": "Doc/howto/urllib2.rst",
+          "sha256": "3623450637a44259c0f708970a7930c0ac5d1564be67b323e0fb54ea6c370530",
+          "start": 242595,
+          "tokens": 10815,
+          "bytes": 24700
+        },
+        {
+          "path": "Doc/library/__future__.rst",
+          "sha256": "a62882bf159d7683c4d28d586b7fa388c63f7dd81b0a0d67ac6200e154f89283",
+          "start": 253410,
+          "tokens": 3467,
+          "bytes": 6960
+        },
+        {
+          "path": "Doc/library/abc.rst",
+          "sha256": "124ff7dc89ab97ce8bff3e2507b8678a5569505f83b84cdcceb27a3e998cd446",
+          "start": 256877,
+          "tokens": 4836,
+          "bytes": 12551
+        },
+        {
+          "path": "Doc/library/argparse.rst",
+          "sha256": "ae04232aad2518f48873f08b55f1e444aa58e8a90fe4b805c696d751b989c39b",
+          "start": 261713,
+          "tokens": 34755,
+          "bytes": 83896
+        },
+        {
+          "path": "Doc/library/array.rst",
+          "sha256": "9a2fec1539f7ea7d2c7db8cc314830533653b85d45cc2d69da6d7035b4b365a4",
+          "start": 296468,
+          "tokens": 5435,
+          "bytes": 11148
+        },
+        {
+          "path": "Doc/library/ast.rst",
+          "sha256": "f5fee26d2b6aa05537f4e0958e60b02e522bf627095cd18314360534afdce09d",
+          "start": 301903,
+          "tokens": 32910,
+          "bytes": 87127
+        },
+        {
+          "path": "Doc/library/asyncio-api-index.rst",
+          "sha256": "d1e486620655c1b7e302655392af21a5b6c70317baa423fd51c74a9a8f09712d",
+          "start": 334813,
+          "tokens": 2476,
+          "bytes": 5149
+        },
+        {
+          "path": "Doc/library/asyncio-dev.rst",
+          "sha256": "7b5b152cfc9a2e536affa78a3dfc54cfa1cb454f31c2114e82d96cccb6e47074",
+          "start": 337289,
+          "tokens": 3113,
+          "bytes": 7467
+        },
+        {
+          "path": "Doc/library/asyncio-future.rst",
+          "sha256": "3666265d657742f6957418e745bc347dcf53518719cf04276c2c6e6dc7017a63",
+          "start": 340402,
+          "tokens": 3437,
+          "bytes": 8517
+        },
+        {
+          "path": "Doc/library/asyncio-llapi-index.rst",
+          "sha256": "99b652f9ca703b3239be8a318ac4ab223d5c1f6d3a0318947a17fdf456083254",
+          "start": 343839,
+          "tokens": 6230,
+          "bytes": 14833
+        },
+        {
+          "path": "Doc/library/asyncio-platforms.rst",
+          "sha256": "10208e8733adc4f0c1933e770b1fa3405225468fdb2b02cedd6b89403b0a1236",
+          "start": 350069,
+          "tokens": 1233,
+          "bytes": 3117
+        },
+        {
+          "path": "Doc/library/asyncio-policy.rst",
+          "sha256": "b0dfe5a77a9bc4739b38f421db0fb6265f91f04c569ee65553d35e97126af49c",
+          "start": 351302,
+          "tokens": 3739,
+          "bytes": 9589
+        },
+        {
+          "path": "Doc/library/asyncio-protocol.rst",
+          "sha256": "0c614e324b3eb19e86ccfaadb0ec227be4aeefd8bbb0f0fae436db6a535e44c5",
+          "start": 355041,
+          "tokens": 12559,
+          "bytes": 33189
+        },
+        {
+          "path": "Doc/library/asyncio-queue.rst",
+          "sha256": "491fb6d2bd10b4668bfe671bcb7eae65428ebab339b663827cdb3addb8a98a86",
+          "start": 367600,
+          "tokens": 2855,
+          "bytes": 6755
+        },
+        {
+          "path": "Doc/library/asyncio-runner.rst",
+          "sha256": "f24cc625cd3f6429f16f4465482c5bf1b9425144fc66e26bc06d1799b1237d31",
+          "start": 370455,
+          "tokens": 2300,
+          "bytes": 5620
+        },
+        {
+          "path": "Doc/library/asyncio-stream.rst",
+          "sha256": "bdb4cc5de11b8397b1e8288c7449d071082b149f38ac5132f77dab088d61e91e",
+          "start": 372755,
+          "tokens": 6863,
+          "bytes": 17262
+        },
+        {
+          "path": "Doc/library/asyncio-subprocess.rst",
+          "sha256": "19ed82270039edfc4f7a767224a297fd1b43f439e7477386d1dc971ea79ab661",
+          "start": 379618,
+          "tokens": 4550,
+          "bytes": 11797
+        },
+        {
+          "path": "Doc/library/asyncio-sync.rst",
+          "sha256": "7e205516c22215d1a6571c76d229e1dd72ff24b735999cf0723486c34be752dd",
+          "start": 384168,
+          "tokens": 5231,
+          "bytes": 12820
+        },
+        {
+          "path": "Doc/library/asyncio-task.rst",
+          "sha256": "5c12e0501aeeb698944c81be9c8d96dbe498440f8b2b34bef0ec3620b8842c8c",
+          "start": 389399,
+          "tokens": 19205,
+          "bytes": 48479
+        },
+        {
+          "path": "Doc/library/asyncio.rst",
+          "sha256": "d174c1e012d07e684fbe5dc09af117522948bcd2869fadfda8b21ce64cb50c5b",
+          "start": 408604,
+          "tokens": 1399,
+          "bytes": 3105
+        },
+        {
+          "path": "Doc/library/atexit.rst",
+          "sha256": "e927d28a2e3a4dbb954830c129e779bd697084f6e4687bc4e213c25674676ae0",
+          "start": 410003,
+          "tokens": 1923,
+          "bytes": 4584
+        },
+        {
+          "path": "Doc/library/audit_events.rst",
+          "sha256": "bb2e59ad95c9b64ae99bedc2c38848a72e8ee5a8c01f140d083b522d78d95112",
+          "start": 411926,
+          "tokens": 1498,
+          "bytes": 2340
+        },
+        {
+          "path": "Doc/library/bdb.rst",
+          "sha256": "2b73c9dc98b2c91db25c2390f2f123fc409f9d7b51db7641662fd197c4b10972",
+          "start": 413424,
+          "tokens": 6341,
+          "bytes": 15346
+        },
+        {
+          "path": "Doc/library/binascii.rst",
+          "sha256": "425a243373c7f7c16b242f8a32ad25405a146dcb832abc9b00e60d958293e935",
+          "start": 419765,
+          "tokens": 2911,
+          "bytes": 6768
+        },
+        {
+          "path": "Doc/library/bisect.rst",
+          "sha256": "1fb2fa097a86e3bd92049f3e6b791a9bbf3bdf54a1098fcbb369d3e0e5c56a5c",
+          "start": 422676,
+          "tokens": 4599,
+          "bytes": 9415
+        },
+        {
+          "path": "Doc/library/calendar.rst",
+          "sha256": "55eec0398419b3194c3899916a99bcd8b40dda1277c103adf4e3a959693ebc43",
+          "start": 427275,
+          "tokens": 10829,
+          "bytes": 23243
+        },
+        {
+          "path": "Doc/library/cmath.rst",
+          "sha256": "401bb2eb0fe5600f8afbe19e3f41aaf2b906b57e95ce6c02291e7ca014bc371c",
+          "start": 438104,
+          "tokens": 4751,
+          "bytes": 9861
+        },
+        {
+          "path": "Doc/library/code.rst",
+          "sha256": "1cf6ce3b18256ef111aaccfeba08810ede197d1eced82293e7701459eb9319a7",
+          "start": 442855,
+          "tokens": 3323,
+          "bytes": 8295
+        },
+        {
+          "path": "Doc/library/codecs.rst",
+          "sha256": "d7bdbe1e9d3151c4f34d0281d3cb2cbb3eebfec5dd9811545bf381b3cb21549d",
+          "start": 446178,
+          "tokens": 37114,
+          "bytes": 77673
+        },
+        {
+          "path": "Doc/library/codeop.rst",
+          "sha256": "530312cb51dafeb93914acaab059f3f5f4102d2d5ef47c615a1c84b6658e949f",
+          "start": 483292,
+          "tokens": 1298,
+          "bytes": 3093
+        },
+        {
+          "path": "Doc/library/collections.rst",
+          "sha256": "f3fbc075aa4c22982715ae62b226230a36b09454a7af1ee9afb7f535df8bd770",
+          "start": 484590,
+          "tokens": 23189,
+          "bytes": 53764
+        },
+        {
+          "path": "Doc/library/concurrent.futures.rst",
+          "sha256": "b2dd50b0e03ae848850d8ab396d3a06b52081366acdb0035e44e9bf585d7e5ba",
+          "start": 507779,
+          "tokens": 8721,
+          "bytes": 22467
+        },
+        {
+          "path": "Doc/library/constants.rst",
+          "sha256": "482314058fc2d2a6c708dbb81379507ef148053f471e6cc1bf3b87ff52dd0747",
+          "start": 516500,
+          "tokens": 1776,
+          "bytes": 4189
+        },
+        {
+          "path": "Doc/library/contextlib.rst",
+          "sha256": "b71c680794ae0e32000e25e9986d3f9a09b0964e7716bf42ce1744bdc7e7f4d7",
+          "start": 518276,
+          "tokens": 14378,
+          "bytes": 37215
+        },
+        {
+          "path": "Doc/library/contextvars.rst",
+          "sha256": "811b4455ac51d4d85b8c3f4005586347a858a10d61627446917a4f6d5e193d5b",
+          "start": 532654,
+          "tokens": 4056,
+          "bytes": 9995
+        },
+        {
+          "path": "Doc/library/copy.rst",
+          "sha256": "935088f74e08fa47f652f9d803ab512ca5a961de655739eaa21919a6623ecfba",
+          "start": 536710,
+          "tokens": 1787,
+          "bytes": 4309
+        },
+        {
+          "path": "Doc/library/csv.rst",
+          "sha256": "855994acbf3d91832e7e9206ef1d37f5dbaa8e7a2a30237e737e58071098dd8b",
+          "start": 538497,
+          "tokens": 9813,
+          "bytes": 22671
+        },
+        {
+          "path": "Doc/library/ctypes.rst",
+          "sha256": "d75ce27d283967001f6f21b6a0d1854fe95080f4e58f131c1e1220f350e7e834",
+          "start": 548310,
+          "tokens": 42914,
+          "bytes": 95990
+        },
+        {
+          "path": "Doc/library/curses.ascii.rst",
+          "sha256": "edaa5f9af6544786e19f189a5519c98fae4d18ee0caa5c259c3eddbbebc074ea",
+          "start": 591224,
+          "tokens": 5248,
+          "bytes": 9141
+        },
+        {
+          "path": "Doc/library/curses.panel.rst",
+          "sha256": "db52c7b2346390bb5ffcd1e0b9c826c5f7054325341162c8565db8e4a31d4c78",
+          "start": 596472,
+          "tokens": 1311,
+          "bytes": 2766
+        },
+        {
+          "path": "Doc/library/curses.rst",
+          "sha256": "7ddee0e25f561a9d861617df6b9b73818fec1637bc13af6850124390f71dfd6e",
+          "start": 597783,
+          "tokens": 45084,
+          "bytes": 82891
+        },
+        {
+          "path": "Doc/library/dataclasses.rst",
+          "sha256": "4939498e58fbf1d346e8d89a1d44d1264d818a9648eb2714e3762ec0e9a77c23",
+          "start": 642867,
+          "tokens": 13769,
+          "bytes": 32884
+        },
+        {
+          "path": "Doc/library/dbm.rst",
+          "sha256": "ee04bd69c3f47a821cccd3582ec0b3cfa135351e317bfe8544e98b8962d6964a",
+          "start": 656636,
+          "tokens": 6364,
+          "bytes": 14084
+        },
+        {
+          "path": "Doc/library/decimal.rst",
+          "sha256": "4aa9288e1f96d0c68084faa5e5417e40fdd9716341f318e4532ca869d2c1b581",
+          "start": 663000,
+          "tokens": 35284,
+          "bytes": 81972
+        },
+        {
+          "path": "Doc/library/devmode.rst",
+          "sha256": "0f84cfa3341e20805279f3c759136621031c3abdbf0a6ff7bdbaf1f462aeed3f",
+          "start": 698284,
+          "tokens": 3156,
+          "bytes": 7497
+        },
+        {
+          "path": "Doc/library/difflib.rst",
+          "sha256": "f7469d71e0c586667d8ebca345f7b2a6fea7d206c5a01930ce798075e92d3117",
+          "start": 701440,
+          "tokens": 13574,
+          "bytes": 30608
+        },
+        {
+          "path": "Doc/library/doctest.rst",
+          "sha256": "f63aa2e0f5d2a7e4b8382083effcd4d09441a506b5943f6163133ae938e95815",
+          "start": 715014,
+          "tokens": 29933,
+          "bytes": 73809
+        },
+        {
+          "path": "Doc/library/email.charset.rst",
+          "sha256": "10bf72207a86701e309219b249114817f625caa0b8e1694afefcd736fee645bd",
+          "start": 744947,
+          "tokens": 3162,
+          "bytes": 8025
+        },
+        {
+          "path": "Doc/library/email.compat32-message.rst",
+          "sha256": "f7da26d9dae2f9d30f71630363c2105c7d032c20cb5ddaf9892f9cecd27d4431",
+          "start": 748109,
+          "tokens": 12880,
+          "bytes": 33694
+        },
+        {
+          "path": "Doc/library/email.contentmanager.rst",
+          "sha256": "79fe1e41ad4cc2f7e4d3f823f3a79987e36f18fd3e794d5b12348a5b6c978ecd",
+          "start": 760989,
+          "tokens": 3829,
+          "bytes": 9510
+        },
+        {
+          "path": "Doc/library/email.encoders.rst",
+          "sha256": "3384fc50cebe53db5a96ec74218ab52e2a600e90e50b549b0c1e9723b15863d3",
+          "start": 764818,
+          "tokens": 1270,
+          "bytes": 3002
+        },
+        {
+          "path": "Doc/library/email.errors.rst",
+          "sha256": "b19e5e8772c0ce9f6dc8e29b3a82fc4bbe16ee073c2ff815d4091a6fc2629722",
+          "start": 766088,
+          "tokens": 2470,
+          "bytes": 5342
+        },
+        {
+          "path": "Doc/library/email.generator.rst",
+          "sha256": "2b6a95c844f01e41b93c0da478b519f5a20997927e520d3c1594fdc253dabc95",
+          "start": 768558,
+          "tokens": 5571,
+          "bytes": 13796
+        },
+        {
+          "path": "Doc/library/email.headerregistry.rst",
+          "sha256": "5ce11cf6d73e9a13656acd1e03d11b1f6ad73aa6ee90fa0a45e7e705e69f390e",
+          "start": 774129,
+          "tokens": 7565,
+          "bytes": 18492
+        },
+        {
+          "path": "Doc/library/email.iterators.rst",
+          "sha256": "e2cadb65d1106445a81e3b23a416cf13a831f05ceeb9c03dbd92686fcbe852ba",
+          "start": 781694,
+          "tokens": 1123,
+          "bytes": 2797
+        },
+        {
+          "path": "Doc/library/email.message.rst",
+          "sha256": "a6e04175e071d0fe077e4fe34720c4a89093dc72b2b0d810459d74f01c8e3218",
+          "start": 782817,
+          "tokens": 12679,
+          "bytes": 33044
+        },
+        {
+          "path": "Doc/library/email.policy.rst",
+          "sha256": "c55aa4084e9bb5d07f23231e0068765c88d2a658929324eb11be5d4575c9b505",
+          "start": 795496,
+          "tokens": 10875,
+          "bytes": 27635
+        },
+        {
+          "path": "Doc/library/email.rst",
+          "sha256": "b675ccef5e54324580c5b3d1562c5939c30fc80f8fe03689d047b2c32b3af006",
+          "start": 806371,
+          "tokens": 2568,
+          "bytes": 6613
+        },
+        {
+          "path": "Doc/library/email.utils.rst",
+          "sha256": "2c31e9eb7c3d2edd74488dd0aa797475ade6f714a2c4ec64170c2d7301396077",
+          "start": 808939,
+          "tokens": 4166,
+          "bytes": 9529
+        },
+        {
+          "path": "Doc/library/enum.rst",
+          "sha256": "277a62a754f8f31a393054ab16b4c4543b24663d3d10862c844b6532e83c7744",
+          "start": 813105,
+          "tokens": 14169,
+          "bytes": 33179
+        },
+        {
+          "path": "Doc/library/errno.rst",
+          "sha256": "6dfcbd3851b7bcf3023b28cca20e0fd2680b663ca003e48ab9231f013416b197",
+          "start": 827274,
+          "tokens": 5607,
+          "bytes": 10271
+        },
+        {
+          "path": "Doc/library/exceptions.rst",
+          "sha256": "3633f8098cab65d468c1080041d81093bcde41afa0801fbc51d0da6e2ae61da0",
+          "start": 832881,
+          "tokens": 15142,
+          "bytes": 38762
+        },
+        {
+          "path": "Doc/library/filecmp.rst",
+          "sha256": "c5a82eca214777df45b8ce8e6021343b151d8cd401060e4e0b2b5fad1f48b554",
+          "start": 848023,
+          "tokens": 2693,
+          "bytes": 6161
+        },
+        {
+          "path": "Doc/library/fileinput.rst",
+          "sha256": "0e871ad34ce7218c91deeffd09c2c054c79ebb0c3edc865016f1f23921da816a",
+          "start": 850716,
+          "tokens": 3849,
+          "bytes": 9116
+        },
+        {
+          "path": "Doc/library/fnmatch.rst",
+          "sha256": "7aa0cb61428195f4943c66710809f65f89abf6811b7a1898a3dd7b497f8b6be6",
+          "start": 854565,
+          "tokens": 1865,
+          "bytes": 3980
+        },
+        {
+          "path": "Doc/library/fractions.rst",
+          "sha256": "a6e8b83e86e04f821549eb5ac9b1829dd88f8ba5528bd3e9345462e7724b2574",
+          "start": 856430,
+          "tokens": 4017,
+          "bytes": 9283
+        },
+        {
+          "path": "Doc/library/ftplib.rst",
+          "sha256": "e31e229366b6c00a04d265497f212768089ce6ac3b4a706e549f2e39acb5e304",
+          "start": 860447,
+          "tokens": 9160,
+          "bytes": 21196
+        },
+        {
+          "path": "Doc/library/functions.rst",
+          "sha256": "16d96fe7107571a37e4cece43fa4cdf3fc3c4f96eee4978be34a663e52fb9d77",
+          "start": 869607,
+          "tokens": 40023,
+          "bytes": 95266
+        },
+        {
+          "path": "Doc/library/gc.rst",
+          "sha256": "d37ee08781a4cfe7781d7f024aa984a0f1a779e59b021cb6c3233f74f8ab92bc",
+          "start": 909630,
+          "tokens": 5184,
+          "bytes": 11843
+        },
+        {
+          "path": "Doc/library/gettext.rst",
+          "sha256": "0183d0e093f3d47a8b7b6a261d6f9872be486b291de902d4924928e80cc9e194",
+          "start": 914814,
+          "tokens": 10732,
+          "bytes": 25066
+        },
+        {
+          "path": "Doc/library/graphlib.rst",
+          "sha256": "4bad5b7eb3c24538907c6358ab2223e23f75bc127b4402bfe14241e33e9f4f3e",
+          "start": 925546,
+          "tokens": 3581,
+          "bytes": 8714
+        },
+        {
+          "path": "Doc/library/grp.rst",
+          "sha256": "d3f49476971c0f643419ff16fccc1ceee8f4d44dd73a021ead860e08df6cb428",
+          "start": 929127,
+          "tokens": 1205,
+          "bytes": 2346
+        },
+        {
+          "path": "Doc/library/gzip.rst",
+          "sha256": "3878f855f0611005361b1d597af4730e9050174f90ebac7e5201d6fa2e013688",
+          "start": 930332,
+          "tokens": 4680,
+          "bytes": 10971
+        },
+        {
+          "path": "Doc/library/hashlib.rst",
+          "sha256": "f0def26afca689ae4c4999687dd5f1d5f462ade87a131528529b75220bea2404",
+          "start": 935012,
+          "tokens": 15704,
+          "bytes": 31074
+        },
+        {
+          "path": "Doc/library/hmac.rst",
+          "sha256": "d864cc3f67d40f4a8cc55b29835fa3e4345102f8db53d7bd943e4595fc32c614",
+          "start": 950716,
+          "tokens": 2123,
+          "bytes": 4908
+        },
+        {
+          "path": "Doc/library/html.parser.rst",
+          "sha256": "9b5430ccb7dc3a222bf6a122f732d8a931982680e9bf1a3bd451d59a5a38cf28",
+          "start": 952839,
+          "tokens": 5030,
+          "bytes": 11298
+        },
+        {
+          "path": "Doc/library/http.client.rst",
+          "sha256": "8bd45541b038a81bacb2cf3f71ff277828351e6cd15377dddd91173d81a02216",
+          "start": 957869,
+          "tokens": 9805,
+          "bytes": 22874
+        },
+        {
+          "path": "Doc/library/http.cookiejar.rst",
+          "sha256": "26a63f6d61396da90af2e9a977f5914884868ded7a4e453cfcfbb473cc8b4157",
+          "start": 967674,
+          "tokens": 11632,
+          "bytes": 28440
+        },
+        {
+          "path": "Doc/library/http.cookies.rst",
+          "sha256": "b2527efd9604666a3fba7879d84735ce91e3c23331f421387ed7ced8a84715a0",
+          "start": 979306,
+          "tokens": 4202,
+          "bytes": 9189
+        },
+        {
+          "path": "Doc/library/http.rst",
+          "sha256": "ff926f738f2013b7c957aea0516bc1f1020893ba870ab44131ebecf7fd3c8994",
+          "start": 983508,
+          "tokens": 6059,
+          "bytes": 11263
+        },
+        {
+          "path": "Doc/library/http.server.rst",
+          "sha256": "2bba3a2dfa5d50922e521b13af2d8afb2d10fddf7a515fa39ec6ddf6793ed7ab",
+          "start": 989567,
+          "tokens": 8538,
+          "bytes": 21586
+        },
+        {
+          "path": "Doc/library/idle.rst",
+          "sha256": "f08bceab950a7e00e2d03fe70ccd2207880b0f847786ce30a9ecba28bc30afac",
+          "start": 998105,
+          "tokens": 17228,
+          "bytes": 39753
+        },
+        {
+          "path": "Doc/library/imaplib.rst",
+          "sha256": "0c20d38f39c3d4e31b1989e95560e21707873db2d4af988726c393db4f944c0e",
+          "start": 1015333,
+          "tokens": 9364,
+          "bytes": 21443
+        },
+        {
+          "path": "Doc/library/importlib.metadata.rst",
+          "sha256": "673715d8de506767255992790c3835b260f29dca307c9b41f87affdb30f886db",
+          "start": 1024697,
+          "tokens": 9542,
+          "bytes": 23117
+        },
+        {
+          "path": "Doc/library/importlib.resources.abc.rst",
+          "sha256": "1abb438f524eee53f6e8a65f07871ad02b95bc28fb4f3ce014fd9e19d4dfc745",
+          "start": 1034239,
+          "tokens": 2394,
+          "bytes": 6366
+        },
+        {
+          "path": "Doc/library/importlib.resources.rst",
+          "sha256": "86f791d94756a82d45bf487549745d6e3c93e49eedb45918b8e5c5d494fa3e9c",
+          "start": 1036633,
+          "tokens": 3997,
+          "bytes": 10397
+        },
+        {
+          "path": "Doc/library/importlib.rst",
+          "sha256": "f09c0f97549ac889ac50e91b413096fd5316605eff5ec929e0a7e96f3cec87c1",
+          "start": 1040630,
+          "tokens": 23990,
+          "bytes": 61539
+        },
+        {
+          "path": "Doc/library/inspect.rst",
+          "sha256": "2bf0d638cc500c99895af2a09448b8ef4c3c04dbaf4d1a290b71508e0121454a",
+          "start": 1064620,
+          "tokens": 29609,
+          "bytes": 70449
+        },
+        {
+          "path": "Doc/library/intro.rst",
+          "sha256": "ae8e261808ea078178b11201ba95bf544807d1a8eecfbeaff4c0b5726fb9603b",
+          "start": 1094229,
+          "tokens": 3663,
+          "bytes": 8584
+        },
+        {
+          "path": "Doc/library/ipaddress.rst",
+          "sha256": "128a97fa2cb6fa7318d45c64531654156abfb8b0c41ac7b74ac5d118ce9e2141",
+          "start": 1097892,
+          "tokens": 15828,
+          "bytes": 37774
+        },
+        {
+          "path": "Doc/library/json.rst",
+          "sha256": "d9ab527299b145e4d9fee977b4d50698be9371fcad4e34c08ed157940d4fe837",
+          "start": 1113720,
+          "tokens": 13574,
+          "bytes": 30227
+        },
+        {
+          "path": "Doc/library/linecache.rst",
+          "sha256": "77e255e8f69920eef334a202f89227e1951fabc03d57f2dccbae7bf778806dbb",
+          "start": 1127294,
+          "tokens": 1065,
+          "bytes": 2552
+        },
+        {
+          "path": "Doc/library/locale.rst",
+          "sha256": "210faa3447e47e88ea136bf7c3c130757185aedf73b7bba462b7a972031c3bd2",
+          "start": 1128359,
+          "tokens": 12273,
+          "bytes": 28144
+        },
+        {
+          "path": "Doc/library/logging.config.rst",
+          "sha256": "8bd959a78f1dd772bc820ce8276bf95951d14bcc81f999e687460c8e2d620369",
+          "start": 1140632,
+          "tokens": 17077,
+          "bytes": 41804
+        },
+        {
+          "path": "Doc/library/logging.handlers.rst",
+          "sha256": "9f3585c62541881a0067bd335388ce435f77d0ccf1db35d8b4eba49f20a052b0",
+          "start": 1157709,
+          "tokens": 21046,
+          "bytes": 49185
+        },
+        {
+          "path": "Doc/library/logging.rst",
+          "sha256": "3b145ec9697faa0de4bad87795f28d67d83fd2e655ed463c3292259cfc931899",
+          "start": 1178755,
+          "tokens": 30301,
+          "bytes": 72816
+        },
+        {
+          "path": "Doc/library/mailbox.rst",
+          "sha256": "8b94fc02e36fdb7b5995bf29a4a7f52064463d3f10726b5b1f712ebcdbe11084",
+          "start": 1209056,
+          "tokens": 30975,
+          "bytes": 67455
+        },
+        {
+          "path": "Doc/library/marshal.rst",
+          "sha256": "a647736c2ac00094336828a0d811d95cccdf273c71902126f36ce21274a8315b",
+          "start": 1240031,
+          "tokens": 2655,
+          "bytes": 6423
+        },
+        {
+          "path": "Doc/library/math.rst",
+          "sha256": "d1372ad3b5239b909acc209664c503240329f1630db91ece6242507b194976e3",
+          "start": 1242686,
+          "tokens": 14970,
+          "bytes": 30994
+        },
+        {
+          "path": "Doc/library/mimetypes.rst",
+          "sha256": "dd65035d6aebcfe95b7e80dd754d1959ec4c280c292a9abf0929472cbc1002a6",
+          "start": 1257656,
+          "tokens": 4562,
+          "bytes": 11391
+        },
+        {
+          "path": "Doc/library/mmap.rst",
+          "sha256": "76d835177d78e0f06e4c972928456d8ffe7f47a0ce36b8bb211a2344bceaad1c",
+          "start": 1262218,
+          "tokens": 7296,
+          "bytes": 16063
+        },
+        {
+          "path": "Doc/library/modulefinder.rst",
+          "sha256": "5ab2b3553b22d42d9824a01faa4abd4d5cdd541755756f9052b48e43fdae6a2b",
+          "start": 1269514,
+          "tokens": 1649,
+          "bytes": 3244
+        },
+        {
+          "path": "Doc/library/msvcrt.rst",
+          "sha256": "e88f7580e9a151fc052acec731203b1607f4b8c1cd856d25dcd88069f7a58131",
+          "start": 1271163,
+          "tokens": 3691,
+          "bytes": 7539
+        },
+        {
+          "path": "Doc/library/multiprocessing.rst",
+          "sha256": "dd307f963282f82d632afa1056ea01a5e1b70fe38019234a66a3fa9e9361e3c9",
+          "start": 1274854,
+          "tokens": 46065,
+          "bytes": 114710
+        },
+        {
+          "path": "Doc/library/multiprocessing.shared_memory.rst",
+          "sha256": "10f04327f469db0cca9f84d735a5660fa03da5fa9363559bab22940385938f5c",
+          "start": 1320919,
+          "tokens": 7574,
+          "bytes": 17528
+        },
+        {
+          "path": "Doc/library/netrc.rst",
+          "sha256": "287429c2493bf76854e4bd9d7e438cfb324edd8fdf3ecb3f7b43a7e207e0a0d8",
+          "start": 1328493,
+          "tokens": 1446,
+          "bytes": 3444
+        },
+        {
+          "path": "Doc/library/numbers.rst",
+          "sha256": "7552319142231fc2d1f80fce608721a05d32ffdc42c3e2c9a94cbf6ba7c6f422",
+          "start": 1329939,
+          "tokens": 3536,
+          "bytes": 8263
+        },
+        {
+          "path": "Doc/library/operator.rst",
+          "sha256": "22cdd91ab578514af76a9a20aebb1173c583285fa2147e1505ecb38cf7923324",
+          "start": 1333475,
+          "tokens": 11130,
+          "bytes": 19537
+        },
+        {
+          "path": "Doc/library/os.path.rst",
+          "sha256": "f042a62b03dd246db4c41bf0b559ada601b5fe999650e3dccab7f9deb74dd53f",
+          "start": 1344605,
+          "tokens": 9244,
+          "bytes": 21116
+        },
+        {
+          "path": "Doc/library/os.rst",
+          "sha256": "3e010f417a25028a97253160f5a162300e3fdbd92d23e4cf14dcc96fe6443b4c",
+          "start": 1353849,
+          "tokens": 89735,
+          "bytes": 202420
+        },
+        {
+          "path": "Doc/library/pathlib.rst",
+          "sha256": "c1d6793810ecd9a20d75030ce5489cd94151a1b71063b3052e4ae529351eda4c",
+          "start": 1443584,
+          "tokens": 25933,
+          "bytes": 61084
+        },
+        {
+          "path": "Doc/library/pdb.rst",
+          "sha256": "181d164c9247201a8fb3520eef24b782631bc98acec25c5762dd62776a76b313",
+          "start": 1469517,
+          "tokens": 10576,
+          "bytes": 25691
+        },
+        {
+          "path": "Doc/library/pickle.rst",
+          "sha256": "bb78864232bb4481bb1eae4ffe2a9f8b3734bcfe56d992b5cda59cde82d1093d",
+          "start": 1480093,
+          "tokens": 19763,
+          "bytes": 49087
+        },
+        {
+          "path": "Doc/library/pickletools.rst",
+          "sha256": "e4e8760a9003b826088bc36d926693970e182e278e46fcf7291c0c6de335bcc2",
+          "start": 1499856,
+          "tokens": 1667,
+          "bytes": 3747
+        },
+        {
+          "path": "Doc/library/pkgutil.rst",
+          "sha256": "1d5d5dfaf22638d137f70daadbee53202c74f733ed7a1b48bbcd629f3fbfc6a0",
+          "start": 1501523,
+          "tokens": 3966,
+          "bytes": 9809
+        },
+        {
+          "path": "Doc/library/poplib.rst",
+          "sha256": "0b91969e6439731b255510f38e25a78e03c6fcb2680a6e362da395cc5c809621",
+          "start": 1505489,
+          "tokens": 3854,
+          "bytes": 8858
+        },
+        {
+          "path": "Doc/library/posix.rst",
+          "sha256": "e5f608aa3b51b922e8bb90a5797f0e549c8628fec4dc2ccc0ba81b4e5d0e632c",
+          "start": 1509343,
+          "tokens": 1633,
+          "bytes": 3633
+        },
+        {
+          "path": "Doc/library/profile.rst",
+          "sha256": "d8e87e735b74badad65feb890710a8ce6ba6409a6fa0fda440229063fb18c4a0",
+          "start": 1510976,
+          "tokens": 13349,
+          "bytes": 30616
+        },
+        {
+          "path": "Doc/library/pty.rst",
+          "sha256": "94dc4ea284990ff0d75b3f2f256aff6df4fc1ed30305752fe3bf77dc01b7c78d",
+          "start": 1524325,
+          "tokens": 1974,
+          "bytes": 4805
+        },
+        {
+          "path": "Doc/library/pwd.rst",
+          "sha256": "45cfa3b93331fb91a9631f53c1b37636b8eed409915422e7e3509ea409f3303c",
+          "start": 1526299,
+          "tokens": 1425,
+          "bytes": 2529
+        },
+        {
+          "path": "Doc/library/py_compile.rst",
+          "sha256": "3f54b29302d7b8684a4483964fe53190978c830219d13cbb7109ac5ea3e3481c",
+          "start": 1527724,
+          "tokens": 2754,
+          "bytes": 6686
+        },
+        {
+          "path": "Doc/library/pydoc.rst",
+          "sha256": "c84f9d1d42dc8a521f3ace0d263a57e5c550b89fca05d24df5c677c15c171f66",
+          "start": 1530478,
+          "tokens": 2173,
+          "bytes": 5232
+        },
+        {
+          "path": "Doc/library/queue.rst",
+          "sha256": "b5079e5d58c36582f7cce6154785a0c2e614b1b598e33e787d14bf2cc95138c0",
+          "start": 1532651,
+          "tokens": 4800,
+          "bytes": 11427
+        },
+        {
+          "path": "Doc/library/quopri.rst",
+          "sha256": "6d3a3bb73e8cf5009f999c2f5825340c58ee60043e2ddb71c2278975dddf0115",
+          "start": 1537451,
+          "tokens": 1105,
+          "bytes": 2573
+        },
+        {
+          "path": "Doc/library/random.rst",
+          "sha256": "0e4555270dce6c17843880236a1a52dc59348bb5ea03633c41e479b50ce96ce1",
+          "start": 1538556,
+          "tokens": 13293,
+          "bytes": 28201
+        },
+        {
+          "path": "Doc/library/re.rst",
+          "sha256": "b078d803d7c50ffde3013c3adf8eb59935cfa71b2a80e08db08f0dd81bfd31d1",
+          "start": 1551849,
+          "tokens": 36597,
+          "bytes": 77425
+        },
+        {
+          "path": "Doc/library/readline.rst",
+          "sha256": "44c3a06ab27bffd3d7e34051538895ae98f3ce6c1552e22a6bd75135fa2f2c2b",
+          "start": 1588446,
+          "tokens": 5802,
+          "bytes": 12808
+        },
+        {
+          "path": "Doc/library/reprlib.rst",
+          "sha256": "ae50f9473763edafb517f88eafdcc531a2f4488ddde1fb98087b49ae7a0c9b00",
+          "start": 1594248,
+          "tokens": 3317,
+          "bytes": 7519
+        },
+        {
+          "path": "Doc/library/resource.rst",
+          "sha256": "4fcebb9c8ac45647e8ebc0b38c17d731f786e275ab0b5ab33f9641560cb384d0",
+          "start": 1597565,
+          "tokens": 6810,
+          "bytes": 13305
+        },
+        {
+          "path": "Doc/library/rlcompleter.rst",
+          "sha256": "3ae02ce77624409528637b8c3faaa840a98f2dccff828ea96d8d32addf85ceb9",
+          "start": 1604375,
+          "tokens": 1056,
+          "bytes": 2615
+        },
+        {
+          "path": "Doc/library/runpy.rst",
+          "sha256": "e7ffa3a47eaf0534f45caf28507ae1a5d0af0bdaab498412ac64dfca42efddfd",
+          "start": 1605431,
+          "tokens": 3415,
+          "bytes": 8618
+        },
+        {
+          "path": "Doc/library/sched.rst",
+          "sha256": "b642e5d40163c27f824c09c503f0927ef89946cee79fe23bd83f1d1be45dec0b",
+          "start": 1608846,
+          "tokens": 2290,
+          "bytes": 5165
+        },
+        {
+          "path": "Doc/library/secrets.rst",
+          "sha256": "7ff635fec32608dd8de4b410d97fe94aae33e7b2cf6967349f4e835d413d6e77",
+          "start": 1611136,
+          "tokens": 2830,
+          "bytes": 6114
+        },
+        {
+          "path": "Doc/library/select.rst",
+          "sha256": "aaf2e00a45f9823303bc5e66cb5fcd1b431aa8ece32974d5c34d14a592f2e25d",
+          "start": 1613966,
+          "tokens": 15164,
+          "bytes": 28536
+        },
+        {
+          "path": "Doc/library/selectors.rst",
+          "sha256": "441a30809ab4d99521ab9c6f8e29d683e76913a7c52601f1a6a742bb04f55db1",
+          "start": 1629130,
+          "tokens": 3695,
+          "bytes": 8971
+        },
+        {
+          "path": "Doc/library/shelve.rst",
+          "sha256": "49f915373ae5a8a0383484b6ffd4880fa022b19768b53a2f2bccf6402306a6ff",
+          "start": 1632825,
+          "tokens": 3750,
+          "bytes": 9124
+        },
+        {
+          "path": "Doc/library/shlex.rst",
+          "sha256": "410347ec8db377807cb66ae9467b7f7531b17373ad1693845191f80330f0ab40",
+          "start": 1636575,
+          "tokens": 7871,
+          "bytes": 17868
+        },
+        {
+          "path": "Doc/library/signal.rst",
+          "sha256": "ffff6220c30da5e4f79b6e1f0f495c9f79d60b4398fcf44c2d09c2b2ed115057",
+          "start": 1644446,
+          "tokens": 11866,
+          "bytes": 27169
+        },
+        {
+          "path": "Doc/library/site.rst",
+          "sha256": "126e09bd14ee4fc83791bf131949bdb4c6edf7c99f7cef044a414e4a8913b153",
+          "start": 1656312,
+          "tokens": 4881,
+          "bytes": 11462
+        },
+        {
+          "path": "Doc/library/smtplib.rst",
+          "sha256": "f991439aad22443feb6847eea1ce5bc3fb27404eb76ade3faf2c9a7d20f998a0",
+          "start": 1661193,
+          "tokens": 9442,
+          "bytes": 23726
+        },
+        {
+          "path": "Doc/library/socket.rst",
+          "sha256": "cfcea7f4576341c0741a91b217f4bfb23900a047945100f1d43ba10405a2f09a",
+          "start": 1670635,
+          "tokens": 38047,
+          "bytes": 86721
+        },
+        {
+          "path": "Doc/library/socketserver.rst",
+          "sha256": "6e68464eeaba244f78957b49390733140ac0c46a6eb617318e7435007fafd2c8",
+          "start": 1708682,
+          "tokens": 9683,
+          "bytes": 25283
+        },
+        {
+          "path": "Doc/library/sqlite3.rst",
+          "sha256": "05a11c5e7c36ce26695fda5246a4e6bcfc397646fbe5c31873b635bc3755c7fb",
+          "start": 1718365,
+          "tokens": 41029,
+          "bytes": 94046
+        },
+        {
+          "path": "Doc/library/stat.rst",
+          "sha256": "d405432e4350af0340b62d6c4897f529c96230c41e6926b162d1544f92e6f0e0",
+          "start": 1759394,
+          "tokens": 5592,
+          "bytes": 11058
+        },
+        {
+          "path": "Doc/library/statistics.rst",
+          "sha256": "97a7ce318597d6cb9a7f8bfc1f123cd70077249bef13e21e58e1334a72902bbb",
+          "start": 1764986,
+          "tokens": 21543,
+          "bytes": 43667
+        },
+        {
+          "path": "Doc/library/string.rst",
+          "sha256": "06daa222678a0f489e8365fc2ec2677c886fddcba2988f82641d26d54444f296",
+          "start": 1786529,
+          "tokens": 19255,
+          "bytes": 42093
+        },
+        {
+          "path": "Doc/library/stringprep.rst",
+          "sha256": "ef239271794a15edc8d004d7a5167e5422e84b6b774a84d10721f3b0aeae8c9c",
+          "start": 1805784,
+          "tokens": 2075,
+          "bytes": 4280
+        },
+        {
+          "path": "Doc/library/subprocess.rst",
+          "sha256": "f0576b87ff819aefceaff21ccf80194fa31c5792d0e878eb7cd86bfa5b95b537",
+          "start": 1807859,
+          "tokens": 26257,
+          "bytes": 62669
+        },
+        {
+          "path": "Doc/library/symtable.rst",
+          "sha256": "adb1d5ecd63429816ea473ff687d81be41fa76bea5e61b77130a22f58662fe61",
+          "start": 1834116,
+          "tokens": 3972,
+          "bytes": 8791
+        },
+        {
+          "path": "Doc/library/sys.monitoring.rst",
+          "sha256": "37065317c8ca54049adf9d85f0184197d0ac1860cc17909684666536ebdb2c40",
+          "start": 1838088,
+          "tokens": 5401,
+          "bytes": 11751
+        },
+        {
+          "path": "Doc/library/sys.rst",
+          "sha256": "6dc3cc041a0b74372347ff6cf2c0f8a7d0350a3a5d96c7b5958cc74214ace1bd",
+          "start": 1843489,
+          "tokens": 34127,
+          "bytes": 79742
+        },
+        {
+          "path": "Doc/library/sysconfig.rst",
+          "sha256": "7943cc9a3c6743fdc5f53fea2b04e36ac1c2f0520bb0304531cb1e52f276be79",
+          "start": 1877616,
+          "tokens": 8274,
+          "bytes": 16761
+        },
+        {
+          "path": "Doc/library/syslog.rst",
+          "sha256": "27219851fc0610aeff1c981939cd159002e45c6f94e5018a87c9f5ad396640e5",
+          "start": 1885890,
+          "tokens": 2887,
+          "bytes": 6403
+        },
+        {
+          "path": "Doc/library/tarfile.rst",
+          "sha256": "2a5d77804c99adf74c86c6504e82cad8bd5fbad1961c43f08f640d3e02fbaad3",
+          "start": 1888777,
+          "tokens": 21878,
+          "bytes": 50271
+        },
+        {
+          "path": "Doc/library/tempfile.rst",
+          "sha256": "487aeabf01be281fd1e2534b326c33cca4d9fab4db1c04d32e58439c9f6346bc",
+          "start": 1910655,
+          "tokens": 8010,
+          "bytes": 19891
+        },
+        {
+          "path": "Doc/library/termios.rst",
+          "sha256": "3153dc2f41afb2666c300b65b23692d77155c7fe9adb7527577c9896893f0501",
+          "start": 1918665,
+          "tokens": 2041,
+          "bytes": 4473
+        },
+        {
+          "path": "Doc/library/test.rst",
+          "sha256": "5205c22c05a53ae336e967e7ebc2bb38dcfc33dd24fe1eb83ed447ae0b2805fa",
+          "start": 1920706,
+          "tokens": 27087,
+          "bytes": 57148
+        },
+        {
+          "path": "Doc/library/textwrap.rst",
+          "sha256": "142a4f6f32eb18030b42583e996fa878b681ece03b049845173d847708d0407d",
+          "start": 1947793,
+          "tokens": 4477,
+          "bytes": 11436
+        },
+        {
+          "path": "Doc/library/threading.rst",
+          "sha256": "5612236bbe320182e07354fad4deca41673d5b2d511345d83d59562df017bda8",
+          "start": 1952270,
+          "tokens": 18390,
+          "bytes": 45644
+        },
+        {
+          "path": "Doc/library/time.rst",
+          "sha256": "3be222ac2c8ded77bde8946cce24cc03cf3cdf7f6767a88c03a07f5e93654c91",
+          "start": 1970660,
+          "tokens": 19066,
+          "bytes": 40483
+        },
+        {
+          "path": "Doc/library/timeit.rst",
+          "sha256": "6c0117bac69e37fc6b3fa659799f1544ef3a473ca892e9862ab398e8f69e9cc9",
+          "start": 1989726,
+          "tokens": 6081,
+          "bytes": 13743
+        },
+        {
+          "path": "Doc/library/tkinter.dnd.rst",
+          "sha256": "50b4bd4f4011510c1e82d045fc0b8fb22c1049bfefb8f674cf2ac50d64f3d2ff",
+          "start": 1995807,
+          "tokens": 977,
+          "bytes": 2134
+        },
+        {
+          "path": "Doc/library/tkinter.rst",
+          "sha256": "d78fe882ae10aea22715c216bed567c905e856751f8dcc9c52510b97e7aef5b6",
+          "start": 1996784,
+          "tokens": 19023,
+          "bytes": 42101
+        },
+        {
+          "path": "Doc/library/tkinter.ttk.rst",
+          "sha256": "75b826aff52c93da12aa0d4321eadbdbddd97bb5dc68e8c62cf940032203019a",
+          "start": 2015807,
+          "tokens": 30225,
+          "bytes": 64559
+        },
+        {
+          "path": "Doc/library/token.rst",
+          "sha256": "7b2cc57626621ccc0fad8cbaeca284909d606a3ed60d4e19371c36c16ebce5aa",
+          "start": 2046032,
+          "tokens": 1366,
+          "bytes": 3019
+        },
+        {
+          "path": "Doc/library/tokenize.rst",
+          "sha256": "fabf6f2425c2cee2f6d78bd4635aae8581241108e940056c01ee70dd9e1cc951",
+          "start": 2047398,
+          "tokens": 4406,
+          "bytes": 10562
+        },
+        {
+          "path": "Doc/library/trace.rst",
+          "sha256": "341dde378cdf29dda5d8bc6dfb35b37d92daae2ef5182010298a7e80986861a2",
+          "start": 2051804,
+          "tokens": 3047,
+          "bytes": 7277
+        },
+        {
+          "path": "Doc/library/traceback.rst",
+          "sha256": "3c5c84b8ca3c0e134619d01d1b1a0f44fbba24290d1c54cb618f1d484c51306e",
+          "start": 2054851,
+          "tokens": 11028,
+          "bytes": 27758
+        },
+        {
+          "path": "Doc/library/tracemalloc.rst",
+          "sha256": "ca374192331c5977f78af1a28fe5f72fa879532201f20feab4137511a0f9389a",
+          "start": 2065879,
+          "tokens": 11403,
+          "bytes": 25566
+        },
+        {
+          "path": "Doc/library/tty.rst",
+          "sha256": "a9e5ea520ced2198181c8698beda985a7dc0fa6a4b9816d55258b7d27ac111ae",
+          "start": 2077282,
+          "tokens": 1224,
+          "bytes": 2685
+        },
+        {
+          "path": "Doc/library/turtle.rst",
+          "sha256": "d5ec26d7f25e91aca9979d320a12be3d47f5af8d31c9ea70dc0c1f03a66b5186",
+          "start": 2078506,
+          "tokens": 36858,
+          "bytes": 80426
+        },
+        {
+          "path": "Doc/library/typing.rst",
+          "sha256": "dd068079d5949086bf88b28432792e85e9dfaa27ab08f65abbc3dd75f328a9fe",
+          "start": 2115364,
+          "tokens": 55670,
+          "bytes": 131442
+        },
+        {
+          "path": "Doc/library/unittest.mock.rst",
+          "sha256": "1e08a80b019c38779bcf646e0c0dff5b64ccf6580ce001ee1c2a3a4482d0e3b3",
+          "start": 2171034,
+          "tokens": 45882,
+          "bytes": 105725
+        },
+        {
+          "path": "Doc/library/unittest.rst",
+          "sha256": "c582c777f4605bf749cd3cddd21a24cdbeab592c8995135d0cc38b7c51f106bf",
+          "start": 2216916,
+          "tokens": 44317,
+          "bytes": 103797
+        },
+        {
+          "path": "Doc/library/urllib.error.rst",
+          "sha256": "1df88f32db7635c6c9d9382fe7b7627e46de6de05e9f63fddd82a76798b7943a",
+          "start": 2261233,
+          "tokens": 1043,
+          "bytes": 2492
+        },
+        {
+          "path": "Doc/library/urllib.request.rst",
+          "sha256": "bd7e33bd66aafe819c6834b18b183a862a8e3a744a4c3fca96f1c2674b35acb3",
+          "start": 2262276,
+          "tokens": 25462,
+          "bytes": 62013
+        },
+        {
+          "path": "Doc/library/urllib.robotparser.rst",
+          "sha256": "f115b16a5cbf7b924c5b02f1fc40e3f50b42e8e965b3a861b6925c566d499a4d",
+          "start": 2287738,
+          "tokens": 1574,
+          "bytes": 3278
+        },
+        {
+          "path": "Doc/library/uuid.rst",
+          "sha256": "5f2a51ad5f56ba7007c2f2318508d2c85fea9a733b5bc9bb2870f44c58781943",
+          "start": 2289312,
+          "tokens": 5087,
+          "bytes": 11056
+        },
+        {
+          "path": "Doc/library/venv.rst",
+          "sha256": "35c393c585003dd1587cb8d4ed8fb8ad7222bac3a803ae91117157cdf14de4d8",
+          "start": 2294399,
+          "tokens": 11840,
+          "bytes": 32020
+        },
+        {
+          "path": "Doc/library/warnings.rst",
+          "sha256": "132d6059703e07900e467774cbf73cfc1349d303cc0289dc16a31a215ef5f47a",
+          "start": 2306239,
+          "tokens": 11755,
+          "bytes": 28347
+        },
+        {
+          "path": "Doc/library/wave.rst",
+          "sha256": "a48b6b5659177c690d44d20d0c80cbb9dbf2fdda29556bba78129e024d396bc9",
+          "start": 2317994,
+          "tokens": 3154,
+          "bytes": 7280
+        },
+        {
+          "path": "Doc/library/weakref.rst",
+          "sha256": "0ef492312caae331776ef5f24dca5cb8c23df5cb17b3847c562eed6046528c03",
+          "start": 2321148,
+          "tokens": 9137,
+          "bytes": 21908
+        },
+        {
+          "path": "Doc/library/webbrowser.rst",
+          "sha256": "eab4155af70851fb47d210062023bbe28a01a40cb91e2f859e87654b59191f76",
+          "start": 2330285,
+          "tokens": 5508,
+          "bytes": 10808
+        },
+        {
+          "path": "Doc/library/winreg.rst",
+          "sha256": "63326c95d34fa21fd2440bce99806bd46b477abb962777a9ef6df54478f7a900",
+          "start": 2335793,
+          "tokens": 12386,
+          "bytes": 25786
+        },
+        {
+          "path": "Doc/library/winsound.rst",
+          "sha256": "b927e1502649d64cdc793d27c33115279aee42c2f0342986d7a33934df8bff9f",
+          "start": 2348179,
+          "tokens": 2813,
+          "bytes": 5138
+        },
+        {
+          "path": "Doc/library/wsgiref.rst",
+          "sha256": "5d827dd15c60554bd9a949c51294748b543505def8686df26e97b27e737dff55",
+          "start": 2350992,
+          "tokens": 14699,
+          "bytes": 36383
+        },
+        {
+          "path": "Doc/library/xml.dom.minidom.rst",
+          "sha256": "ad4fb4f2db735ff0b70852f148e1726d577c8c9879c2b0b865ca6bf9a42e8092",
+          "start": 2365691,
+          "tokens": 4883,
+          "bytes": 11261
+        },
+        {
+          "path": "Doc/library/xml.dom.pulldom.rst",
+          "sha256": "8d59f52f46263abe0eb40224924e05b08382fab14490e02f9d321eb57930706b",
+          "start": 2370574,
+          "tokens": 2222,
+          "bytes": 5286
+        },
+        {
+          "path": "Doc/library/xml.dom.rst",
+          "sha256": "354ba39088df52fe9e2c8b4d71b7ce7c9867863ec2670e2e3643c8b38c95c7e9",
+          "start": 2372796,
+          "tokens": 18830,
+          "bytes": 39548
+        },
+        {
+          "path": "Doc/library/xml.etree.elementtree.rst",
+          "sha256": "21550a51a048d3c8aea5c4d923135f26eb1e38ee76f62331d9e6308e534407ca",
+          "start": 2391626,
+          "tokens": 25436,
+          "bytes": 60454
+        },
+        {
+          "path": "Doc/library/xml.rst",
+          "sha256": "640006902074264bf25e9a726351a8a437059d69d932361cfae53546a6f6bda9",
+          "start": 2417062,
+          "tokens": 2995,
+          "bytes": 6543
+        },
+        {
+          "path": "Doc/library/xml.sax.handler.rst",
+          "sha256": "89dd9c1731a62f6cbe73fb11e1944625e0a0b161e6ebeb83771fe8a2dd57fc73",
+          "start": 2420057,
+          "tokens": 6519,
+          "bytes": 16838
+        },
+        {
+          "path": "Doc/library/xml.sax.reader.rst",
+          "sha256": "5c42eb30722dada102ba224436d185306657891c8bb4da80f9663288477e166b",
+          "start": 2426576,
+          "tokens": 5150,
+          "bytes": 12260
+        },
+        {
+          "path": "Doc/library/xml.sax.rst",
+          "sha256": "0e3820f13c871afe4e7c022fb19777e8213805b23d614118fc3b56b9509ea00e",
+          "start": 2431726,
+          "tokens": 2814,
+          "bytes": 7261
+        },
+        {
+          "path": "Doc/library/xml.sax.utils.rst",
+          "sha256": "fc2804d96d463022a48b73a577872246aed0076419d5992410851df3f50f034a",
+          "start": 2434540,
+          "tokens": 1811,
+          "bytes": 4130
+        },
+        {
+          "path": "Doc/library/xmlrpc.server.rst",
+          "sha256": "a6c3b000a365ff3a2bae5ca8219b3ea0ff3b510f128766ed42a0b3405320c591",
+          "start": 2436351,
+          "tokens": 6913,
+          "bytes": 16700
+        },
+        {
+          "path": "Doc/library/zipapp.rst",
+          "sha256": "d8c49523a8dda18c5f46db58558e00d621ba4777a22efa3b1b58f3e7d58262b7",
+          "start": 2443264,
+          "tokens": 5934,
+          "bytes": 13995
+        },
+        {
+          "path": "Doc/library/zipfile.rst",
+          "sha256": "dd4e9b0f0ffff8ef8d6296ad5f744782e18ff4bf34424f23d12046a072dcdc41",
+          "start": 2449198,
+          "tokens": 14619,
+          "bytes": 34176
+        },
+        {
+          "path": "Doc/library/zipimport.rst",
+          "sha256": "3f28ec5d825a8e6a5fa187b79ea9bd8a7271bdbd7dec6a231dede70988815a81",
+          "start": 2463817,
+          "tokens": 2716,
+          "bytes": 6521
+        },
+        {
+          "path": "Doc/library/zlib.rst",
+          "sha256": "103751661a879f581f74bdad9ff16205ac86763958f3ea33f5205a3f4a90c11d",
+          "start": 2466533,
+          "tokens": 6260,
+          "bytes": 14318
+        },
+        {
+          "path": "Doc/library/zoneinfo.rst",
+          "sha256": "84e81652d1971ee8c54fcf5b3745539d23b4bea80318a8822980b5bfe002f474",
+          "start": 2472793,
+          "tokens": 7144,
+          "bytes": 16038
+        },
+        {
+          "path": "Doc/reference/compound_stmts.rst",
+          "sha256": "855384fd525bfb63443c50257fb97b6496c97f9eb84517a76630c1c9c42656b0",
+          "start": 2479937,
+          "tokens": 28160,
+          "bytes": 67350
+        },
+        {
+          "path": "Doc/reference/datamodel.rst",
+          "sha256": "72d7d0f6471e371933773ce3cc7b52fbb9d2dfaa49d99c3ba4b47b39d072070d",
+          "start": 2508097,
+          "tokens": 59045,
+          "bytes": 149648
+        },
+        {
+          "path": "Doc/reference/executionmodel.rst",
+          "sha256": "8b1d3089a333482eb737055ccaabdb9c20b343bb118d9ebd9fcb5bafd2a70f7c",
+          "start": 2567142,
+          "tokens": 6342,
+          "bytes": 16048
+        },
+        {
+          "path": "Doc/reference/expressions.rst",
+          "sha256": "c772edc19e2d50d27d906ae4d9f2981823ce7337d6d32dba7f63575d9e75f9dd",
+          "start": 2573484,
+          "tokens": 35582,
+          "bytes": 84253
+        },
+        {
+          "path": "Doc/reference/import.rst",
+          "sha256": "aa88d16c170875cdc843d3f52b713174ef1e6f0c99fa5444b8e3c833a3d2f53c",
+          "start": 2609066,
+          "tokens": 17280,
+          "bytes": 43063
+        },
+        {
+          "path": "Doc/reference/simple_stmts.rst",
+          "sha256": "a9740934a527d2dd5114d5906fd1ff4c86b247bbf478b46bddfb0186bc4c6483",
+          "start": 2626346,
+          "tokens": 16616,
+          "bytes": 40936
+        },
+        {
+          "path": "Doc/reference/toplevel_components.rst",
+          "sha256": "f7800f5c5a731c818b37a5f6f05ad8a79866cfbfaca23c99bf1da38e9eb42e62",
+          "start": 2642962,
+          "tokens": 1344,
+          "bytes": 3129
+        },
+        {
+          "path": "Doc/tutorial/appetite.rst",
+          "sha256": "c5766ddd864601b50b54a1882f2fbec67945d421339ddea67cd545d3b0ffad55",
+          "start": 2644306,
+          "tokens": 1850,
+          "bytes": 4507
+        },
+        {
+          "path": "Doc/tutorial/classes.rst",
+          "sha256": "fd28b82a81acda33c4997dc931ab63d5a4fea4ef65d820b579dcf2d4bf7304a4",
+          "start": 2646156,
+          "tokens": 15531,
+          "bytes": 37042
+        },
+        {
+          "path": "Doc/tutorial/controlflow.rst",
+          "sha256": "1e589edc233e3654a8a64073e1cce668304453c1d64e163955df8e08dec73f66",
+          "start": 2661687,
+          "tokens": 18645,
+          "bytes": 40828
+        },
+        {
+          "path": "Doc/tutorial/datastructures.rst",
+          "sha256": "c83633cfaa116c223eb4eacaf454f444591257f5340bae4f741726335029cf48",
+          "start": 2680332,
+          "tokens": 12367,
+          "bytes": 24809
+        },
+        {
+          "path": "Doc/tutorial/floatingpoint.rst",
+          "sha256": "8e648340d27e4ad469e40a53f8b47389d8490a7b10ea828f0bc76186c3863a55",
+          "start": 2692699,
+          "tokens": 6125,
+          "bytes": 13025
+        },
+        {
+          "path": "Doc/tutorial/index.rst",
+          "sha256": "cbe35a0878b649eca9d05bbc27c6fa69aec607a4e8698343883f4ca27d187d69",
+          "start": 2698824,
+          "tokens": 1012,
+          "bytes": 2386
+        },
+        {
+          "path": "Doc/tutorial/interactive.rst",
+          "sha256": "9e89a965c17c29e7ae69b7fda7b0845644f846a81d11fe4f2d04ccf8c1ddde4e",
+          "start": 2699836,
+          "tokens": 1052,
+          "bytes": 2417
+        },
+        {
+          "path": "Doc/tutorial/interpreter.rst",
+          "sha256": "8f8d649e94b4058e2485a625cd43c0b3edfeb3c4c69e0c674dded783cd241698",
+          "start": 2700888,
+          "tokens": 2905,
+          "bytes": 6514
+        },
+        {
+          "path": "Doc/tutorial/introduction.rst",
+          "sha256": "e9b5f55a7c57b170a7894de6aa0a5e852af83316fab028108a74c01e7cdfc146",
+          "start": 2703793,
+          "tokens": 9270,
+          "bytes": 18949
+        },
+        {
+          "path": "Doc/tutorial/modules.rst",
+          "sha256": "5103a4f1a7571e79382299c36e77fddaffc6744c232616438f8678e123aaac03",
+          "start": 2713063,
+          "tokens": 11158,
+          "bytes": 25544
+        },
+        {
+          "path": "Doc/tutorial/stdlib2.rst",
+          "sha256": "b38c38bd657b4f74b3a1d4168cd93dbbc233a78c9d8d4971cbfbec4a2143e183",
+          "start": 2724221,
+          "tokens": 7068,
+          "bytes": 15197
+        },
+        {
+          "path": "Doc/tutorial/venv.rst",
+          "sha256": "f9dac36833979e1e2885ea9bdb1975548b6ff6fca7f57bb3ba6a77810c93d7ac",
+          "start": 2731289,
+          "tokens": 3181,
+          "bytes": 7416
+        }
+      ]
+    },
+    "docs-dev": {
+      "sha256": "277c049a9ba57fe25b69c2804ec4a1a169b1bc78fc654e53ef066879c86ea4b3",
+      "tokens": 343789,
+      "files": [
+        {
+          "path": "Doc/howto/enum.rst",
+          "sha256": "272d2ca1725daad7e0773e719c2630aeb529eda3682a3c08d63ff6da23935a12",
+          "start": 0,
+          "tokens": 23357,
+          "bytes": 46977
+        },
+        {
+          "path": "Doc/howto/isolating-extensions.rst",
+          "sha256": "0367b682e79b7ce898591855687fb35b691ceca13574d6dc2c9867d3e34fb097",
+          "start": 23357,
+          "tokens": 11504,
+          "bytes": 22390
+        },
+        {
+          "path": "Doc/howto/perf_profiling.rst",
+          "sha256": "9c927c018a73daf08c92e5c462273f0a50cee367446978ad69a4d763a87ad5cd",
+          "start": 34861,
+          "tokens": 5557,
+          "bytes": 12621
+        },
+        {
+          "path": "Doc/library/bz2.rst",
+          "sha256": "bf31bfad910f4dc338a286174db692d2e9ff1403022287f945cacf6e73634348",
+          "start": 40418,
+          "tokens": 6354,
+          "bytes": 13185
+        },
+        {
+          "path": "Doc/library/cmd.rst",
+          "sha256": "17ec0be92564c3f997937ab738266b7e4e570d20bff44258226bee37e435aed4",
+          "start": 46772,
+          "tokens": 6373,
+          "bytes": 14676
+        },
+        {
+          "path": "Doc/library/collections.abc.rst",
+          "sha256": "59c60d3e9d2768b48a8e0ec5ab4ce221b275caf88886a673bc7377a598916f64",
+          "start": 53145,
+          "tokens": 7229,
+          "bytes": 18640
+        },
+        {
+          "path": "Doc/library/compileall.rst",
+          "sha256": "d9e3c7711867f4ac6649812918484fbf2b6c9b7856ea734079c6cd68f02f3d3b",
+          "start": 60374,
+          "tokens": 6002,
+          "bytes": 13808
+        },
+        {
+          "path": "Doc/library/datetime.rst",
+          "sha256": "b3fb7e094da74c8869c9b70a8368a7c6213370c4327af47eacc34abc793a1669",
+          "start": 66376,
+          "tokens": 52020,
+          "bytes": 110217
+        },
+        {
+          "path": "Doc/library/dialog.rst",
+          "sha256": "1a9ad8c971275ad49ffe23b4ab60cb46feb7623f273ded67e6120000a66e5bda",
+          "start": 118396,
+          "tokens": 2945,
+          "bytes": 6260
+        },
+        {
+          "path": "Doc/library/email.header.rst",
+          "sha256": "ca94fde13cd0591c89a19aaf5b0813dd7f547b9d9ad14d1edba5842dc5a6ab53",
+          "start": 121341,
+          "tokens": 3759,
+          "bytes": 9188
+        },
+        {
+          "path": "Doc/library/email.parser.rst",
+          "sha256": "738c7475085f4fdf72afe2d4718a2d75debd469d2281cc620eb62fb2eb6ecd88",
+          "start": 125100,
+          "tokens": 5813,
+          "bytes": 14114
+        },
+        {
+          "path": "Doc/library/ensurepip.rst",
+          "sha256": "ca7151b19ab7b8d8deae66bc5deb3c67fc78973a78bdc89d865148ee4f58dd1d",
+          "start": 130913,
+          "tokens": 2321,
+          "bytes": 5074
+        },
+        {
+          "path": "Doc/library/fcntl.rst",
+          "sha256": "4ff9020dfd96a4f30ee4698523bd3ff57fa80ed7ee2729cd88e577b0cb914592",
+          "start": 133234,
+          "tokens": 4899,
+          "bytes": 10070
+        },
+        {
+          "path": "Doc/library/getopt.rst",
+          "sha256": "e41a080f78f58a23a24393349e23a05c06eb0f38b8512465f63f4d361d74d20a",
+          "start": 138133,
+          "tokens": 3317,
+          "bytes": 7753
+        },
+        {
+          "path": "Doc/library/glob.rst",
+          "sha256": "23c3a12fa5c93775f3fba24241acb8456a75ac4d90f47efd707c9758c19585a7",
+          "start": 141450,
+          "tokens": 3138,
+          "bytes": 7225
+        },
+        {
+          "path": "Doc/library/index.rst",
+          "sha256": "a155e9262962415d9c93d2a39c02ce90639f1702401714c16f6a624c60fc7f02",
+          "start": 144588,
+          "tokens": 1057,
+          "bytes": 2481
+        },
+        {
+          "path": "Doc/library/io.rst",
+          "sha256": "6f9739389fe7d1499472a892fc6ba25a1c96a5d980e03437f8b29a37dabef9a1",
+          "start": 145645,
+          "tokens": 19739,
+          "bytes": 46656
+        },
+        {
+          "path": "Doc/library/itertools.rst",
+          "sha256": "2e4d9093a9e7e822a8f0d34a0e91a531597c239fdd11384a2b0c494346a21b75",
+          "start": 165384,
+          "tokens": 36236,
+          "bytes": 66989
+        },
+        {
+          "path": "Doc/library/plistlib.rst",
+          "sha256": "1cb6f68257054f1c4bbfd6bda1977554bc18cc2baec08f885a83bda0ae35c53f",
+          "start": 201620,
+          "tokens": 2831,
+          "bytes": 6219
+        },
+        {
+          "path": "Doc/library/pyclbr.rst",
+          "sha256": "03a52be500d1751514bcc8e2acc0c5e31e183aa5afd660e3d82d0f5a6dbe799e",
+          "start": 204451,
+          "tokens": 1918,
+          "bytes": 4737
+        },
+        {
+          "path": "Doc/library/pyexpat.rst",
+          "sha256": "79c9e23bc811d3c6d551be46755cf38c0eccd1bc9b8f12c4463fb59014ba9468",
+          "start": 206369,
+          "tokens": 15320,
+          "bytes": 31326
+        },
+        {
+          "path": "Doc/library/ssl.rst",
+          "sha256": "da2257e6a6721180fc822fe57004110fb0e9ccda1c4f79e290dcaa4b8b6e68b7",
+          "start": 221689,
+          "tokens": 51964,
+          "bytes": 108072
+        },
+        {
+          "path": "Doc/library/struct.rst",
+          "sha256": "2e669ebd5d6bb35e0e7774a7e4cb8a346753be210d7a43f5a36425ef85b4e741",
+          "start": 273653,
+          "tokens": 12718,
+          "bytes": 25321
+        },
+        {
+          "path": "Doc/library/tkinter.font.rst",
+          "sha256": "33c91f45d32fce0fcfcd7adf529b1504bf3d891e2b337e73e3ff02a58cdde0e1",
+          "start": 286371,
+          "tokens": 1302,
+          "bytes": 2977
+        },
+        {
+          "path": "Doc/library/types.rst",
+          "sha256": "f3b05fa3b8116802a707f192ead943d872f6d0c5a9583db0a2f106314b04f60d",
+          "start": 287673,
+          "tokens": 6968,
+          "bytes": 16464
+        },
+        {
+          "path": "Doc/library/unicodedata.rst",
+          "sha256": "847bec0aed725f4af0af2ddace282dfa15e6d8490466f21eed3dfcffdeb06f7f",
+          "start": 294641,
+          "tokens": 2694,
+          "bytes": 5972
+        },
+        {
+          "path": "Doc/library/urllib.parse.rst",
+          "sha256": "ac3847df2710b9b12b9c5b8529467f27d0248749e892bbec658e8a5e595701a0",
+          "start": 297335,
+          "tokens": 15946,
+          "bytes": 35050
+        },
+        {
+          "path": "Doc/library/xmlrpc.client.rst",
+          "sha256": "f0c5d8320c4f6a0b63d789b18b5edc5876bd9ad116e5a28302427bb8cf846878",
+          "start": 313281,
+          "tokens": 10152,
+          "bytes": 23165
+        },
+        {
+          "path": "Doc/reference/lexical_analysis.rst",
+          "sha256": "d6016478a19d6adb56fc89d386c4186318b9c0f29d5e0faba07ff26c61d06c79",
+          "start": 323433,
+          "tokens": 18791,
+          "bytes": 39799
+        },
+        {
+          "path": "Doc/tutorial/whatnow.rst",
+          "sha256": "f2f4243d916a0403c405cfc74f643e715af121223b771fd620ff7361cfbeff38",
+          "start": 342224,
+          "tokens": 1565,
+          "bytes": 3197
+        }
+      ]
+    },
+    "docs-test": {
+      "sha256": "59a576dbc91028685c506f06594e2b260c83eca9c3dc897b161658d8791fa349",
+      "tokens": 389541,
+      "files": [
+        {
+          "path": "Doc/howto/functional.rst",
+          "sha256": "305cd09fcfb7da6b0b4a1ed4a66a9085eb7a6677a57a3ea0c9dfe3c896795115",
+          "start": 0,
+          "tokens": 23464,
+          "bytes": 49510
+        },
+        {
+          "path": "Doc/howto/ipaddress.rst",
+          "sha256": "b709a6233364441fd0a651f32e26bb148b303db9706012aa2c2a43aeda6f5b12",
+          "start": 23464,
+          "tokens": 5357,
+          "bytes": 11731
+        },
+        {
+          "path": "Doc/library/__main__.rst",
+          "sha256": "bcd43de5b51094b23121035e5a9867f1f54f34bed1ab6555b03557c9e6f0acef",
+          "start": 28821,
+          "tokens": 5788,
+          "bytes": 12596
+        },
+        {
+          "path": "Doc/library/_thread.rst",
+          "sha256": "502fa719ef25539ee4a0e57dd3efa87bd5b11d2e8525e7b0072b38af1b3865cd",
+          "start": 34609,
+          "tokens": 3404,
+          "bytes": 8188
+        },
+        {
+          "path": "Doc/library/asyncio-eventloop.rst",
+          "sha256": "28dcb95a339530d0aec487079aa3ea69827a86a4e0518b564fd3d97fcc2ef77d",
+          "start": 38013,
+          "tokens": 26955,
+          "bytes": 67846
+        },
+        {
+          "path": "Doc/library/asyncio-extending.rst",
+          "sha256": "f59ca0ddb13771f67c84fc58eeafd8005e4b3a809f354d5421b047c8366098c1",
+          "start": 64968,
+          "tokens": 1291,
+          "bytes": 2949
+        },
+        {
+          "path": "Doc/library/base64.rst",
+          "sha256": "04e9a9d0b348b6f8995840e895bd4032a86192258e8e4290c7035ee0b091104b",
+          "start": 66259,
+          "tokens": 5348,
+          "bytes": 11769
+        },
+        {
+          "path": "Doc/library/configparser.rst",
+          "sha256": "0442b0cd8cac2e7b0d1a0edf1d8fc7436047f55ae22fdd9568180042c0c9ca00",
+          "start": 71607,
+          "tokens": 24587,
+          "bytes": 54119
+        },
+        {
+          "path": "Doc/library/dis.rst",
+          "sha256": "4649995da9d893e8fb6cd226063ea30ef70ff18f083709dcf4f46092e95b4e2a",
+          "start": 96194,
+          "tokens": 29292,
+          "bytes": 60533
+        },
+        {
+          "path": "Doc/library/email.mime.rst",
+          "sha256": "e71b7fdd679f858ccc43d012912fba0217b1006c7d3b77ef267aeb809bb7c74d",
+          "start": 125486,
+          "tokens": 4973,
+          "bytes": 11704
+        },
+        {
+          "path": "Doc/library/faulthandler.rst",
+          "sha256": "6ca105599408cf2ad04efede7c2906b15cc78fffb8b7d9124027bf009c9a4875",
+          "start": 130459,
+          "tokens": 3169,
+          "bytes": 6751
+        },
+        {
+          "path": "Doc/library/functools.rst",
+          "sha256": "a3f0dffd4973d3c0902107dbb67ead54af934a1d43ba5552e590c69f233f817a",
+          "start": 133628,
+          "tokens": 12578,
+          "bytes": 30009
+        },
+        {
+          "path": "Doc/library/heapq.rst",
+          "sha256": "c9d819c44d892c812f65b07ab9de1d13ec30dcdfc8af8423a754c2506d136e53",
+          "start": 146206,
+          "tokens": 6315,
+          "bytes": 13980
+        },
+        {
+          "path": "Doc/library/lzma.rst",
+          "sha256": "fd0001a09c76ef3f12ed3f3f98c093b7e42027ebd4e471e8cc1f47ae7d5a255d",
+          "start": 152521,
+          "tokens": 7938,
+          "bytes": 17643
+        },
+        {
+          "path": "Doc/library/optparse.rst",
+          "sha256": "d9e2c2bb9f8dd951e5dca83ddec0c960d2a1435c26a59226a4e0949f62a8bd08",
+          "start": 160459,
+          "tokens": 36518,
+          "bytes": 83909
+        },
+        {
+          "path": "Doc/library/platform.rst",
+          "sha256": "e8962711c4bf71a0a04699f3296df0c329eb48be671783f922fa0e90a59f87e3",
+          "start": 196977,
+          "tokens": 5876,
+          "bytes": 12505
+        },
+        {
+          "path": "Doc/library/pprint.rst",
+          "sha256": "344c2a722714fee5dd415e8e5b3de024f118e554b122a8dea88e8ebf02e49fe2",
+          "start": 202853,
+          "tokens": 7453,
+          "bytes": 16554
+        },
+        {
+          "path": "Doc/library/shutil.rst",
+          "sha256": "5c543cb48f538195ff504202c78b0c31f2aeb7b4610735554a136c8715b63a2c",
+          "start": 210306,
+          "tokens": 15113,
+          "bytes": 34759
+        },
+        {
+          "path": "Doc/library/stdtypes.rst",
+          "sha256": "584a7e46f33d33e22df0d72d2e53cd4f20b68df9efdfb29a71f5f8061d2b0f4b",
+          "start": 225419,
+          "tokens": 100678,
+          "bytes": 215307
+        },
+        {
+          "path": "Doc/library/sys_path_init.rst",
+          "sha256": "f836f39191c1edeb5bd58bd8827420900b643fb6ea31d828932e313b3539b620",
+          "start": 326097,
+          "tokens": 2384,
+          "bytes": 5342
+        },
+        {
+          "path": "Doc/library/tkinter.messagebox.rst",
+          "sha256": "eec0d90ce6ca067c858e579ff486504d3cc9c516fc2714579df10e16816e70c0",
+          "start": 328481,
+          "tokens": 2749,
+          "bytes": 5742
+        },
+        {
+          "path": "Doc/library/tomllib.rst",
+          "sha256": "22a430dea1dc64889a48b391c0384311e4b47430e131eeb216b2b829a4a44576",
+          "start": 331230,
+          "tokens": 3962,
+          "bytes": 5612
+        },
+        {
+          "path": "Doc/library/unittest.mock-examples.rst",
+          "sha256": "66fc8df7f12cfe624add6f853fa6e6457bf6e1ab95e3aa4df69415adbee93189",
+          "start": 335192,
+          "tokens": 23467,
+          "bytes": 49228
+        },
+        {
+          "path": "Doc/reference/introduction.rst",
+          "sha256": "41aa1f7bcef53ac043e336112a6bb44ec17e99aa1bb77dbb0830a946965f9295",
+          "start": 358659,
+          "tokens": 2703,
+          "bytes": 6326
+        },
+        {
+          "path": "Doc/tutorial/appendix.rst",
+          "sha256": "50fd6e5509d6c21023178915984e99220f6bab75fa76c71c2674fa2f4066d046",
+          "start": 361362,
+          "tokens": 2467,
+          "bytes": 5680
+        },
+        {
+          "path": "Doc/tutorial/errors.rst",
+          "sha256": "77b6fbae30c5ab25d00efd089737bde813bda9a789606f8b1cff26856dc3d711",
+          "start": 363829,
+          "tokens": 10258,
+          "bytes": 24232
+        },
+        {
+          "path": "Doc/tutorial/inputoutput.rst",
+          "sha256": "210f867a77f007c622ca3b268c0962fb49550adec8bedea5f7bb2926a6443795",
+          "start": 374087,
+          "tokens": 9997,
+          "bytes": 20798
+        },
+        {
+          "path": "Doc/tutorial/stdlib.rst",
+          "sha256": "f0f425a1346f45d5510b531295ac54c5f3c46e560712a51df7e7fafa833d0947",
+          "start": 384084,
+          "tokens": 5457,
+          "bytes": 11436
+        }
+      ]
+    },
+    "code-train": {
+      "sha256": "105f9a5aeae50eae5761bb73ebea506431cbf3c93cf8cca8bd3650c687f7f610",
+      "tokens": 3638572,
+      "files": [
+        {
+          "path": "Lib/__future__.py",
+          "sha256": "981d4c398849f9ebcab72300d9c1fe288fd6d7f28957b3b3fa3a493a5836d95c",
+          "start": 0,
+          "tokens": 2686,
+          "bytes": 5218
+        },
+        {
+          "path": "Lib/_apple_support.py",
+          "sha256": "3bde7533b66dafa0c755c92bf09b30932a723ca58905a3fac670d53e3149f47b",
+          "start": 2686,
+          "tokens": 957,
+          "bytes": 2256
+        },
+        {
+          "path": "Lib/_compat_pickle.py",
+          "sha256": "028d2d9845d7acac2e1ceb565aacaee64e3f8019fba96174d65eff1609b50cd0",
+          "start": 3643,
+          "tokens": 4215,
+          "bytes": 8735
+        },
+        {
+          "path": "Lib/_compression.py",
+          "sha256": "3ad5d60627477a60939ee44fc1bb3a05dbe8fb52f0f75039b8f5d8f1a278b981",
+          "start": 7858,
+          "tokens": 2120,
+          "bytes": 5681
+        },
+        {
+          "path": "Lib/_ios_support.py",
+          "sha256": "efaf28205259cb869ba3ca8353f7b69c9d2d6ad465e22904f27122b12ac3f84a",
+          "start": 9978,
+          "tokens": 1376,
+          "bytes": 2672
+        },
+        {
+          "path": "Lib/_markupbase.py",
+          "sha256": "cb14dd6f2e2439eb70b806cd49d19911363d424c2b6b9f4b73c9c08022d47030",
+          "start": 11354,
+          "tokens": 5898,
+          "bytes": 14653
+        },
+        {
+          "path": "Lib/_opcode_metadata.py",
+          "sha256": "9a27d5830732442110b5945ddac1668db17abb51c44882ba9d4a8536bcc0ea1c",
+          "start": 17252,
+          "tokens": 7592,
+          "bytes": 9265
+        },
+        {
+          "path": "Lib/_osx_support.py",
+          "sha256": "363d3240acbba18a270bd3161f1ddb478f8492dc14fc451b2dc314db5c5ee09c",
+          "start": 24844,
+          "tokens": 9603,
+          "bytes": 22023
+        },
+        {
+          "path": "Lib/_pydatetime.py",
+          "sha256": "92d86e374e9efab77907ce18d5a3e075bef412845bacde4f65e65dffbf8dbc2a",
+          "start": 34447,
+          "tokens": 37984,
+          "bytes": 92058
+        },
+        {
+          "path": "Lib/_pydecimal.py",
+          "sha256": "87a3372df4c4269adcdac5725e04675d306abcfa8d65e8dda59c1846e3d202ac",
+          "start": 72431,
+          "tokens": 86929,
+          "bytes": 227283
+        },
+        {
+          "path": "Lib/_pylong.py",
+          "sha256": "2d078829f36ba378e879fcac388fec443d5dfee7e0061a2656f8703bec124dbb",
+          "start": 159360,
+          "tokens": 5944,
+          "bytes": 11830
+        },
+        {
+          "path": "Lib/_pyrepl/_threading_handler.py",
+          "sha256": "fa38840e7d147f5969bc76e2269ccfeb6ab4e64350845a6b34f9df576a04d7fe",
+          "start": 165304,
+          "tokens": 789,
+          "bytes": 2170
+        },
+        {
+          "path": "Lib/_pyrepl/commands.py",
+          "sha256": "733fa37abdcfd80de5be6397f6ef18c861faaac39d5759930a7e8e5b15e03a26",
+          "start": 166093,
+          "tokens": 5312,
+          "bytes": 12230
+        },
+        {
+          "path": "Lib/_pyrepl/console.py",
+          "sha256": "ff6017b9d4311694937ae027616ef357bd4bd091607922e14c5bba54520f6501",
+          "start": 171405,
+          "tokens": 2445,
+          "bytes": 6484
+        },
+        {
+          "path": "Lib/_pyrepl/fancy_termios.py",
+          "sha256": "7f8a007237abc3056ce579180deb3aa3661768c555c66a93d26f904cead852bd",
+          "start": 173850,
+          "tokens": 873,
+          "bytes": 2161
+        },
+        {
+          "path": "Lib/_pyrepl/historical_reader.py",
+          "sha256": "cab5c4ab74ffcd5ad413b3e8e3b557064db24545bdd16abe0cdd242a75e1b799",
+          "start": 174723,
+          "tokens": 6116,
+          "bytes": 13240
+        },
+        {
+          "path": "Lib/_pyrepl/input.py",
+          "sha256": "182bf1a99c86e95798e443de79f0f02a0b7d6e5bd2b8d51015dcfe64b5267ab3",
+          "start": 180839,
+          "tokens": 1536,
+          "bytes": 3779
+        },
+        {
+          "path": "Lib/_pyrepl/keymap.py",
+          "sha256": "167ed21f970855b32baa438967c3e36b42f1d4effe4225037c771ca4a47a5295",
+          "start": 182375,
+          "tokens": 2996,
+          "bytes": 6460
+        },
+        {
+          "path": "Lib/_pyrepl/pager.py",
+          "sha256": "00226d6adb0239a8d7e708259d864345c068ca1e67c60d6b4371679d065db5fb",
+          "start": 185371,
+          "tokens": 2594,
+          "bytes": 5815
+        },
+        {
+          "path": "Lib/_pyrepl/simple_interact.py",
+          "sha256": "3ee3a6805bb6ac656dcc70a9d6104b583d7e5f826e6ae5d07562dc84a7a2db33",
+          "start": 187965,
+          "tokens": 2355,
+          "bytes": 5392
+        },
+        {
+          "path": "Lib/_pyrepl/unix_console.py",
+          "sha256": "b6b4f5548de0b3f634cd8eb6f6ed8c492f23d92bbb4a48078ec8d10165797398",
+          "start": 190320,
+          "tokens": 10844,
+          "bytes": 25481
+        },
+        {
+          "path": "Lib/_pyrepl/unix_eventqueue.py",
+          "sha256": "a27bc2f8eae8cee97d8de5c0545e30944c40f744959af37665e5ce83f6655215",
+          "start": 201164,
+          "tokens": 2149,
+          "bytes": 5039
+        },
+        {
+          "path": "Lib/_sitebuiltins.py",
+          "sha256": "b9388bc1d6d12ed6be12da420ab1feca40f99c0e33ec315d92b1e01cb69b25bc",
+          "start": 203313,
+          "tokens": 1207,
+          "bytes": 3128
+        },
+        {
+          "path": "Lib/_strptime.py",
+          "sha256": "1fa9ca5ad9fda62b1e9478b17c71992aef2598cf34d651ec65e98b76078b7cc7",
+          "start": 204520,
+          "tokens": 12587,
+          "bytes": 29382
+        },
+        {
+          "path": "Lib/_threading_local.py",
+          "sha256": "e1bf3dae66d0bfa63c8bb8a1d10c611203c35c636f7f5191fd56105788ef29cb",
+          "start": 217107,
+          "tokens": 3197,
+          "bytes": 7220
+        },
+        {
+          "path": "Lib/_weakrefset.py",
+          "sha256": "91895a451d06e9f521a1171b31b9b19bc9740f35af00d4fa106338ab7167c9ac",
+          "start": 220304,
+          "tokens": 2304,
+          "bytes": 5893
+        },
+        {
+          "path": "Lib/abc.py",
+          "sha256": "e558702a95cdce3febd289da021715d2b92bc43995b8a1bc58dfa1c3d8010287",
+          "start": 222608,
+          "tokens": 2704,
+          "bytes": 6538
+        },
+        {
+          "path": "Lib/argparse.py",
+          "sha256": "a21e8ced677ee3710d7361c39e903819c702668a37f022c0feafb7275f53dead",
+          "start": 225312,
+          "tokens": 37082,
+          "bytes": 101648
+        },
+        {
+          "path": "Lib/ast.py",
+          "sha256": "287a92c9f6d2658b71e93c4cc3881cb14f2181e56b4b16a6046fbdcf80495ab9",
+          "start": 262394,
+          "tokens": 26686,
+          "bytes": 65446
+        },
+        {
+          "path": "Lib/asyncio/__main__.py",
+          "sha256": "8f7fd35d222db1f004b6daf159769e56913a055fa9ec5c6c544bbe1109bfea51",
+          "start": 289080,
+          "tokens": 2199,
+          "bytes": 6083
+        },
+        {
+          "path": "Lib/asyncio/base_events.py",
+          "sha256": "96e738e16db48117770d1126c0b421806901636cd1da7d3ee3136cdc88b88181",
+          "start": 291279,
+          "tokens": 27859,
+          "bytes": 80087
+        },
+        {
+          "path": "Lib/asyncio/base_subprocess.py",
+          "sha256": "8db8dbfdde0f50e91be33734c40ff0ac51c89fdda088102e3c9f3ee883faa9a3",
+          "start": 319138,
+          "tokens": 3258,
+          "bytes": 9420
+        },
+        {
+          "path": "Lib/asyncio/base_tasks.py",
+          "sha256": "56efac65b63db927af336fa55eb5bda93c97a2defa4734ea8d695ed20fd6712a",
+          "start": 322396,
+          "tokens": 1046,
+          "bytes": 2672
+        },
+        {
+          "path": "Lib/asyncio/coroutines.py",
+          "sha256": "2feec17557c230a80cc2a6391bbb1c44b9f3341820b05667e36a4eb12b749436",
+          "start": 323442,
+          "tokens": 1371,
+          "bytes": 3342
+        },
+        {
+          "path": "Lib/asyncio/events.py",
+          "sha256": "efe55dd6896b16d5038b0a62dedb3d0e27f8f6471158a6d1ea226180b37927ab",
+          "start": 324813,
+          "tokens": 10199,
+          "bytes": 29804
+        },
+        {
+          "path": "Lib/asyncio/format_helpers.py",
+          "sha256": "c02f2f8c1e2508ddb2f8d8c1bef452be1f6b9a1d2a998b89a56d153e42a5f1ef",
+          "start": 335012,
+          "tokens": 1119,
+          "bytes": 2727
+        },
+        {
+          "path": "Lib/asyncio/futures.py",
+          "sha256": "f55a99183120b7d45c34b0b3d1341e1199760ab73bae534db29b173dff9e646f",
+          "start": 336131,
+          "tokens": 5169,
+          "bytes": 14157
+        },
+        {
+          "path": "Lib/asyncio/locks.py",
+          "sha256": "30d7fefb52f26494dd9e98fb2595205ae0a8aef0ef53e11b17b2c59f06c6b861",
+          "start": 341300,
+          "tokens": 7423,
+          "bytes": 20580
+        },
+        {
+          "path": "Lib/asyncio/protocols.py",
+          "sha256": "1d1b49988c338b4ef06e30f9e92d9db2e00080c341f0a3f573bb8312deb8aff6",
+          "start": 348723,
+          "tokens": 2506,
+          "bytes": 6957
+        },
+        {
+          "path": "Lib/asyncio/queues.py",
+          "sha256": "48693f7c118584b0a896d3ad7c5fd6c1250104733075be071e6b19708b866d96",
+          "start": 351229,
+          "tokens": 3525,
+          "bytes": 10178
+        },
+        {
+          "path": "Lib/asyncio/selector_events.py",
+          "sha256": "c599c1cb03b45b931eef8c0ba1c8122aa456e0f3d24fd813f12ab70cd6f52636",
+          "start": 354754,
+          "tokens": 16042,
+          "bytes": 48173
+        },
+        {
+          "path": "Lib/asyncio/staggered.py",
+          "sha256": "3998d04fcff2c8052af03f3f34dbd3bd510b2dadddd5f2629a2c1cccbecd136d",
+          "start": 370796,
+          "tokens": 2991,
+          "bytes": 7077
+        },
+        {
+          "path": "Lib/asyncio/subprocess.py",
+          "sha256": "7b70605716334f63cc482123b2aaa3b7c5bb7138eeab63a037bd8068d43307c1",
+          "start": 373787,
+          "tokens": 2767,
+          "bytes": 7737
+        },
+        {
+          "path": "Lib/asyncio/tasks.py",
+          "sha256": "821f2e08c8c33160250db98defbd5dc193b292ec057ae0565f372fbe6cfc5b5e",
+          "start": 376554,
+          "tokens": 14980,
+          "bytes": 39757
+        },
+        {
+          "path": "Lib/asyncio/transports.py",
+          "sha256": "bfd414b25979e07b74081140bf91332957a9bf8b5aa5a0c7ff0d779d93eada21",
+          "start": 391534,
+          "tokens": 3605,
+          "bytes": 10808
+        },
+        {
+          "path": "Lib/asyncio/trsock.py",
+          "sha256": "c0eac37debcc51b702b808f6b7ed3e417343f5ff5f57125dad600a27eb082328",
+          "start": 395139,
+          "tokens": 870,
+          "bytes": 2475
+        },
+        {
+          "path": "Lib/asyncio/unix_events.py",
+          "sha256": "e5a7c5d415d37ea56207b9c2081da400934c5b915d450a130c9f53026ec450dd",
+          "start": 396009,
+          "tokens": 17544,
+          "bytes": 54416
+        },
+        {
+          "path": "Lib/asyncio/windows_events.py",
+          "sha256": "a17ebab22bd32f8ac9b33004f9de6aa811cbf43b47b41d96a8a1b9e1fef67839",
+          "start": 413553,
+          "tokens": 13016,
+          "bytes": 32630
+        },
+        {
+          "path": "Lib/base64.py",
+          "sha256": "274592a15ae8fbe6c7136537b649e129898036ee19fa84efac83803a42de22c4",
+          "start": 426569,
+          "tokens": 10105,
+          "bytes": 21630
+        },
+        {
+          "path": "Lib/bdb.py",
+          "sha256": "cdc8eb40d7eaa0582f2cc3c1be913a2ced073e1e1f950248ee364b0a9ae271ba",
+          "start": 436674,
+          "tokens": 13240,
+          "bytes": 35343
+        },
+        {
+          "path": "Lib/bisect.py",
+          "sha256": "f1cf7b85fc36b5da249813fc5ab97d9464f8cc1bc817f7146206fa2713e35999",
+          "start": 449914,
+          "tokens": 1596,
+          "bytes": 3423
+        },
+        {
+          "path": "Lib/bz2.py",
+          "sha256": "b217459e4c74ccb3da3a44b51dd335cfddcbe9d3014b3279dda1c1a7ca448c08",
+          "start": 451510,
+          "tokens": 4290,
+          "bytes": 11969
+        },
+        {
+          "path": "Lib/cmd.py",
+          "sha256": "f591b34e16dc6616da89eb79b650e940d6e8b377a898d353ee26cdfcb4d9a033",
+          "start": 455800,
+          "tokens": 6094,
+          "bytes": 15316
+        },
+        {
+          "path": "Lib/collections/__init__.py",
+          "sha256": "987b438cbfdd2f354a92e8a42655239ee5791c6869ab40c5d01cdb4cde229ad6",
+          "start": 461894,
+          "tokens": 20786,
+          "bytes": 52500
+        },
+        {
+          "path": "Lib/compileall.py",
+          "sha256": "561b6427a811ab4060bf16b35f3755ac88a0869ea523b380173ddeeebea8eef8",
+          "start": 482680,
+          "tokens": 6661,
+          "bytes": 20665
+        },
+        {
+          "path": "Lib/concurrent/futures/_base.py",
+          "sha256": "8c6d5f09f7c535d40fa1c30ebfcb35e0601c2abf32286a82cf151af7ddf72473",
+          "start": 489341,
+          "tokens": 8011,
+          "bytes": 22833
+        },
+        {
+          "path": "Lib/concurrent/futures/process.py",
+          "sha256": "f6a9f310a1809fae94cac54ae9f5563b7d52baee1cfde2fc6b20f0954d750fd6",
+          "start": 497352,
+          "tokens": 13688,
+          "bytes": 35251
+        },
+        {
+          "path": "Lib/concurrent/futures/thread.py",
+          "sha256": "62e194f69dcd39919d8c06d0abee8b92c6c3d3c71229d7b55e151005e2960a76",
+          "start": 511040,
+          "tokens": 2988,
+          "bytes": 8962
+        },
+        {
+          "path": "Lib/configparser.py",
+          "sha256": "51162370ffc9e3a32428a637832bf8a85d314a62cc9fe93adb56011c9a434ed0",
+          "start": 514028,
+          "tokens": 20675,
+          "bytes": 53772
+        },
+        {
+          "path": "Lib/contextlib.py",
+          "sha256": "c1e0d67b2007de11ae93cd36cf6faf38d9ab32656a832d592a49325eec579f96",
+          "start": 534703,
+          "tokens": 9888,
+          "bytes": 27801
+        },
+        {
+          "path": "Lib/copy.py",
+          "sha256": "d6b858961b91b48a4bf5a115b0420c890d677bdf058ab2323a8a75298eed47db",
+          "start": 544591,
+          "tokens": 3621,
+          "bytes": 8975
+        },
+        {
+          "path": "Lib/copyreg.py",
+          "sha256": "c8eda41f05c6bf95a4da4726a530409d2485ae060b8d019b3a8034389a15d3e9",
+          "start": 548212,
+          "tokens": 3051,
+          "bytes": 7614
+        },
+        {
+          "path": "Lib/ctypes/_aix.py",
+          "sha256": "540e2821fa36981bde5c6ffb8f972474b06db4a37c1854c0e0e379b75d2b0fa3",
+          "start": 551263,
+          "tokens": 5898,
+          "bytes": 12505
+        },
+        {
+          "path": "Lib/ctypes/_endian.py",
+          "sha256": "499773a028a41ee18153fedfe0a00a26efb2a650f568b9bc17e2f3a914a23468",
+          "start": 557161,
+          "tokens": 1362,
+          "bytes": 2557
+        },
+        {
+          "path": "Lib/ctypes/macholib/dyld.py",
+          "sha256": "eb8e7b17f1533bc3e86e23e8695f7a5e4b7a99ef1b1575d10af54f389161b655",
+          "start": 558523,
+          "tokens": 2731,
+          "bytes": 5024
+        },
+        {
+          "path": "Lib/ctypes/util.py",
+          "sha256": "b82cab9a20865a8f47ea0beda7f82fbb34778a3273e87efaade72506a4728247",
+          "start": 561254,
+          "tokens": 5700,
+          "bytes": 14252
+        },
+        {
+          "path": "Lib/ctypes/wintypes.py",
+          "sha256": "5c4d9ba1a21683838ed1d1f007b6038304e42aacf34c576e820311d26cb243f3",
+          "start": 566954,
+          "tokens": 3356,
+          "bytes": 5629
+        },
+        {
+          "path": "Lib/curses/__init__.py",
+          "sha256": "d8730e360dd00ec046bdd85cae41fe83c907c6ae3716a964158fce8f31ab28b0",
+          "start": 570310,
+          "tokens": 1294,
+          "bytes": 3369
+        },
+        {
+          "path": "Lib/curses/ascii.py",
+          "sha256": "780dd8bbaf0ee7e832f164c1772953e694a9cd1031d1ab1471af65344d3645e6",
+          "start": 571604,
+          "tokens": 1528,
+          "bytes": 2543
+        },
+        {
+          "path": "Lib/curses/has_key.py",
+          "sha256": "15a052812d9ae80124bb25b3f5b9ffae38e2b03073774e163abf3d773140cfb3",
+          "start": 573132,
+          "tokens": 3590,
+          "bytes": 5634
+        },
+        {
+          "path": "Lib/curses/textpad.py",
+          "sha256": "6fd91c3fd9f4a6f213979a2c1df6b737c49c95d9c3acf22cf40cfdb1f88fb737",
+          "start": 576722,
+          "tokens": 3008,
+          "bytes": 7754
+        },
+        {
+          "path": "Lib/dataclasses.py",
+          "sha256": "18b8b97f6c43ece379793745dfd505ed713a4c86bc6babdcdec593101b5f4399",
+          "start": 579730,
+          "tokens": 26970,
+          "bytes": 64545
+        },
+        {
+          "path": "Lib/dbm/__init__.py",
+          "sha256": "64576a77d107294ffcb7be37049c2bedb6b61d102526d31e5ca1d8d5aa138459",
+          "start": 606700,
+          "tokens": 2532,
+          "bytes": 6024
+        },
+        {
+          "path": "Lib/dbm/dumb.py",
+          "sha256": "7e18577a32d85827efd72c5da14709b9f3fb7fe0eed86abf74b5f6df54acecb3",
+          "start": 609232,
+          "tokens": 4727,
+          "bytes": 11711
+        },
+        {
+          "path": "Lib/dbm/sqlite3.py",
+          "sha256": "50ae7669fa58107b209fce9692dbf04d16a04630a7ec75b856b503e69f198415",
+          "start": 613959,
+          "tokens": 1748,
+          "bytes": 4082
+        },
+        {
+          "path": "Lib/decimal.py",
+          "sha256": "ed070025c9742f71f7ea92ec1a3d24f85b3199dd79b9d15a141716154e647989",
+          "start": 615707,
+          "tokens": 1408,
+          "bytes": 2798
+        },
+        {
+          "path": "Lib/difflib.py",
+          "sha256": "0c6afc23568d55b3e9ac914f9c5361e3033e778aa5b58d3cc82835fc5c638679",
+          "start": 617115,
+          "tokens": 35121,
+          "bytes": 83308
+        },
+        {
+          "path": "Lib/dis.py",
+          "sha256": "1852129bf55039f192d90174334fbe459d5f982cae33a04e700fe7cdb2748a51",
+          "start": 652236,
+          "tokens": 16604,
+          "bytes": 40962
+        },
+        {
+          "path": "Lib/doctest.py",
+          "sha256": "3123a3cfa27d35cbe80a8460089718e9897945dbaabdaa01a379146505006c2b",
+          "start": 668840,
+          "tokens": 42203,
+          "bytes": 109333
+        },
+        {
+          "path": "Lib/email/_encoded_words.py",
+          "sha256": "4178321600c0a19ca04cfe8542ce44487f339d15d89a473b58cea63c0b230217",
+          "start": 711043,
+          "tokens": 3797,
+          "bytes": 8541
+        },
+        {
+          "path": "Lib/email/_header_value_parser.py",
+          "sha256": "2ef7b3785a73e01a04ac3265b4d8e2e1b59d26df052f1dc0b32894e8e550f8af",
+          "start": 714840,
+          "tokens": 43714,
+          "bytes": 111071
+        },
+        {
+          "path": "Lib/email/_policybase.py",
+          "sha256": "284be073d7fe99d1021958e6dbeefe4c98a6c00021ea465d01aac71338d1579f",
+          "start": 758554,
+          "tokens": 5418,
+          "bytes": 15535
+        },
+        {
+          "path": "Lib/email/base64mime.py",
+          "sha256": "e2b4b87a5f42a8c5780e343f675513bbcc6abdd23fa14f8f1a7d4f7d72304770",
+          "start": 763972,
+          "tokens": 1480,
+          "bytes": 3551
+        },
+        {
+          "path": "Lib/email/charset.py",
+          "sha256": "a90653f13a4dc5eb3205079dda1d62561a8bf9a7b45585f5dbf90aa31a966680",
+          "start": 765452,
+          "tokens": 6392,
+          "bytes": 17063
+        },
+        {
+          "path": "Lib/email/contentmanager.py",
+          "sha256": "2d81026aef17e4786b15d9ec0629304987e3f275a0fd0a421a81b4ed87234b2c",
+          "start": 771844,
+          "tokens": 4409,
+          "bytes": 10588
+        },
+        {
+          "path": "Lib/email/errors.py",
+          "sha256": "dbfb4bbfc85e9d556d3385dc6356518846d8a122bc643b171ea61b6e8dc42c8b",
+          "start": 776253,
+          "tokens": 1763,
+          "bytes": 3814
+        },
+        {
+          "path": "Lib/email/feedparser.py",
+          "sha256": "f7f31589333a66e6746cedb086b729b356cf4f9b0eed67681e088379d3f56ccd",
+          "start": 778016,
+          "tokens": 8200,
+          "bytes": 22898
+        },
+        {
+          "path": "Lib/email/header.py",
+          "sha256": "4d9baa908ad5288dd8fad8cf20b3802ffac77ba1642727804a633b201c56e5ca",
+          "start": 786216,
+          "tokens": 9165,
+          "bytes": 24092
+        },
+        {
+          "path": "Lib/email/iterators.py",
+          "sha256": "1080a2d03779176d6d45f6ecd976dbe69f5579f7e4e83b75224c3f92fd258102",
+          "start": 795381,
+          "tokens": 901,
+          "bytes": 2129
+        },
+        {
+          "path": "Lib/email/message.py",
+          "sha256": "57fc451e7bc431389706dc00c0ff2456aee2c41f4786a5bce8475b9870f70684",
+          "start": 796282,
+          "tokens": 17761,
+          "bytes": 48215
+        },
+        {
+          "path": "Lib/email/mime/image.py",
+          "sha256": "460be5b50cfcaab8e72a73f24f14ab062cedf1a40a775b8b0d80c13aed44bb5e",
+          "start": 814043,
+          "tokens": 1923,
+          "bytes": 3726
+        },
+        {
+          "path": "Lib/email/parser.py",
+          "sha256": "88890ea9994c55ff7d6c1fd570fece2785f51ed407ee95df4aff946e250bcd66",
+          "start": 815966,
+          "tokens": 1892,
+          "bytes": 4975
+        },
+        {
+          "path": "Lib/email/policy.py",
+          "sha256": "35fcbece24fac56fdefe15c93351eefda47c3440204746b8519e71d4633b0f3e",
+          "start": 817858,
+          "tokens": 3620,
+          "bytes": 10614
+        },
+        {
+          "path": "Lib/email/quoprimime.py",
+          "sha256": "77b454bd3ba3b5e3776be28ae3a0fd8de5d1e50d5b8ee10dd539c37c2bd68082",
+          "start": 821478,
+          "tokens": 4277,
+          "bytes": 9864
+        },
+        {
+          "path": "Lib/email/utils.py",
+          "sha256": "e453563eeb921b37f20f07f90d922d65c21755f7c6f8f2ecb6fbe3ee696be690",
+          "start": 825755,
+          "tokens": 7482,
+          "bytes": 16242
+        },
+        {
+          "path": "Lib/encodings/__init__.py",
+          "sha256": "78c4744d407690f321565488710b5aaf6486b5afa8d185637aa1e7633ab59cd8",
+          "start": 833237,
+          "tokens": 2487,
+          "bytes": 5884
+        },
+        {
+          "path": "Lib/encodings/aliases.py",
+          "sha256": "cac92d68c7ea5bc0f05b448b9144e3bdf236d0b7d27ab66112e96d43aad15b3f",
+          "start": 835724,
+          "tokens": 8309,
+          "bytes": 15713
+        },
+        {
+          "path": "Lib/encodings/bz2_codec.py",
+          "sha256": "1181a2a89102a2b1d2b2f1f4473236d5d1ececdd0be8fdaa498a3dbe21a185ab",
+          "start": 844033,
+          "tokens": 811,
+          "bytes": 2249
+        },
+        {
+          "path": "Lib/encodings/charmap.py",
+          "sha256": "1b8b5fdb36ce3becc62a6115ed904a17083949ec8aaef5a80f7078cec232f43b",
+          "start": 844844,
+          "tokens": 649,
+          "bytes": 2084
+        },
+        {
+          "path": "Lib/encodings/cp037.py",
+          "sha256": "fda6ca994d710e4e0c760e0204c29a4273fc0f14ebe3169306d2eb54c9953f58",
+          "start": 845493,
+          "tokens": 5570,
+          "bytes": 13121
+        },
+        {
+          "path": "Lib/encodings/cp1006.py",
+          "sha256": "eaded38b427841bdf280e878f1e26da506e743eaa9429075332af60cce429473",
+          "start": 851063,
+          "tokens": 6129,
+          "bytes": 13568
+        },
+        {
+          "path": "Lib/encodings/cp1026.py",
+          "sha256": "f5227237dd7ce5005b16a8e4d8342f0d193193c878e3cf35b9305d22b3b1aaf9",
+          "start": 857192,
+          "tokens": 5583,
+          "bytes": 13113
+        },
+        {
+          "path": "Lib/encodings/cp1125.py",
+          "sha256": "f84c7d30ce222e6a50cff1a4c9737173411da108cbd2c9bb57c854480103c470",
+          "start": 862775,
+          "tokens": 13214,
+          "bytes": 34597
+        },
+        {
+          "path": "Lib/encodings/cp1140.py",
+          "sha256": "3379d78b244aa905ffe1171a968caaf41b9a0154d1ddc76c05a2abaca2b289fd",
+          "start": 875989,
+          "tokens": 5567,
+          "bytes": 13105
+        },
+        {
+          "path": "Lib/encodings/cp1250.py",
+          "sha256": "ebcec1adf9167863fb0bab29708c546300c80a77ef07838c9e0437a59e265970",
+          "start": 881556,
+          "tokens": 5911,
+          "bytes": 13686
+        },
+        {
+          "path": "Lib/encodings/cp1252.py",
+          "sha256": "19aa5bee667f5fb387924a813aec9fa1dda47769d09e8483a748bdb202be6a84",
+          "start": 887467,
+          "tokens": 5709,
+          "bytes": 13511
+        },
+        {
+          "path": "Lib/encodings/cp1253.py",
+          "sha256": "8c27696dcfb6894b378869bc89f113703fbd1e9b13a83934463d5999b055d1e8",
+          "start": 893176,
+          "tokens": 5739,
+          "bytes": 13094
+        },
+        {
+          "path": "Lib/encodings/cp1255.py",
+          "sha256": "54a1b5087578fa78e5bdd0afa6a9e80e8c5467c1e4226cf6e586cfe7a674a653",
+          "start": 898915,
+          "tokens": 5690,
+          "bytes": 12466
+        },
+        {
+          "path": "Lib/encodings/cp1257.py",
+          "sha256": "d9149d2925b3f719809ef2297e541461079f15c658af207a3e498be314ab2c6b",
+          "start": 904605,
+          "tokens": 5699,
+          "bytes": 13374
+        },
+        {
+          "path": "Lib/encodings/cp1258.py",
+          "sha256": "672e05b51952a82c8dbd5603769195fcedf565e457bb86c0d5bae04955d04630",
+          "start": 910304,
+          "tokens": 5700,
+          "bytes": 13364
+        },
+        {
+          "path": "Lib/encodings/cp273.py",
+          "sha256": "6c6aec3b213ea3aebc2c526dd4d121c95d4a25a2fc928a87cd80f8448988185f",
+          "start": 916004,
+          "tokens": 6263,
+          "bytes": 14132
+        },
+        {
+          "path": "Lib/encodings/cp424.py",
+          "sha256": "30414c2186ea0802bbf3db034122ddec1f8a10061b97c50871e14b74ee36d0ca",
+          "start": 922267,
+          "tokens": 5463,
+          "bytes": 12055
+        },
+        {
+          "path": "Lib/encodings/cp437.py",
+          "sha256": "5c2a5015cd36cf7f561269f33dec4c323093d3d88b0673969accdabdcb9ce2cb",
+          "start": 927730,
+          "tokens": 13292,
+          "bytes": 34564
+        },
+        {
+          "path": "Lib/encodings/cp500.py",
+          "sha256": "630f503f9110d98ea3e1529f2f965ebc275a2f78d3de47f8e9b69d35589d764b",
+          "start": 941022,
+          "tokens": 5570,
+          "bytes": 13121
+        },
+        {
+          "path": "Lib/encodings/cp737.py",
+          "sha256": "be3ca1785a3970ec62310710eaf7de82932181b04d06fe4528f8adaba9fb8c4b",
+          "start": 946592,
+          "tokens": 13890,
+          "bytes": 34681
+        },
+        {
+          "path": "Lib/encodings/cp775.py",
+          "sha256": "e0dba85b99329d7f16907e620adada06be5216abcb964406c827b569b2cf1aeb",
+          "start": 960482,
+          "tokens": 13811,
+          "bytes": 34476
+        },
+        {
+          "path": "Lib/encodings/cp850.py",
+          "sha256": "257e29f235e2a8790dd68cee45668776648bab809ce8584f893cdd8fd007993c",
+          "start": 974293,
+          "tokens": 13186,
+          "bytes": 34105
+        },
+        {
+          "path": "Lib/encodings/cp852.py",
+          "sha256": "cc6faaa9dc4a933127da0aaacd1dc7a44c09266051af56bfe3215ff228636b6b",
+          "start": 987479,
+          "tokens": 14162,
+          "bytes": 35002
+        },
+        {
+          "path": "Lib/encodings/cp855.py",
+          "sha256": "7b25c61c9e8c47b218d3fbb801541a2861926ac712843d2113fff90e2074f5ba",
+          "start": 1001641,
+          "tokens": 13148,
+          "bytes": 33850
+        },
+        {
+          "path": "Lib/encodings/cp858.py",
+          "sha256": "a24930c4a6ad0ff66dde9a69f2027e4b92c2c9c61dcda2992e940654c606577b",
+          "start": 1014789,
+          "tokens": 13155,
+          "bytes": 34015
+        },
+        {
+          "path": "Lib/encodings/cp860.py",
+          "sha256": "2dfae7e31d3d9aa3013cff44a4d7ad842f257ac63765a9998436701b629cd86a",
+          "start": 1027944,
+          "tokens": 13344,
+          "bytes": 34681
+        },
+        {
+          "path": "Lib/encodings/cp861.py",
+          "sha256": "701930d77a2177497586e99bc3fe60f2d4beffb645608f167c76874a72ff405e",
+          "start": 1041288,
+          "tokens": 13326,
+          "bytes": 34633
+        },
+        {
+          "path": "Lib/encodings/cp862.py",
+          "sha256": "15a2844b6ed9544c6400cf7299b42d0c2bef93c9bee70a9e89f66b8610ad6d6d",
+          "start": 1054614,
+          "tokens": 13182,
+          "bytes": 33370
+        },
+        {
+          "path": "Lib/encodings/cp863.py",
+          "sha256": "a3d57f61fce1b98fc81ea8e4ebebaf402fae40bbcdd35d4b8297b9bb49a79aa2",
+          "start": 1067796,
+          "tokens": 13166,
+          "bytes": 34252
+        },
+        {
+          "path": "Lib/encodings/cp864.py",
+          "sha256": "15ad8f1fdfdd842c7522241372e7eddda7df687e815692a89157c5f256f21a08",
+          "start": 1080962,
+          "tokens": 13957,
+          "bytes": 33663
+        },
+        {
+          "path": "Lib/encodings/cp865.py",
+          "sha256": "bdbaded987242ed2a8de7133ec2f61ddcc1c2e9de27816ab7cd0a4c678a3a907",
+          "start": 1094919,
+          "tokens": 13314,
+          "bytes": 34618
+        },
+        {
+          "path": "Lib/encodings/cp866.py",
+          "sha256": "9efcc8e85bbd1687272a0991f6d0429a4c06679db2d114b2ac95db27a70f9d13",
+          "start": 1108233,
+          "tokens": 13156,
+          "bytes": 34396
+        },
+        {
+          "path": "Lib/encodings/cp874.py",
+          "sha256": "fe4752fa2e65741e08a563a31ff914fe71068942ce9c6f4070b1dfd7b25e5e7f",
+          "start": 1121389,
+          "tokens": 5999,
+          "bytes": 12595
+        },
+        {
+          "path": "Lib/encodings/cp875.py",
+          "sha256": "2fe72632015db2cba2bb4367055551da6fe22051b96d170c7b96fa271c46b257",
+          "start": 1127388,
+          "tokens": 5669,
+          "bytes": 12854
+        },
+        {
+          "path": "Lib/encodings/hp_roman8.py",
+          "sha256": "c43cce763d12e8f71a63dbc16641bd87147eaf5f9d9054ea856864b216b2735b",
+          "start": 1133057,
+          "tokens": 5851,
+          "bytes": 13475
+        },
+        {
+          "path": "Lib/encodings/idna.py",
+          "sha256": "c6eb707925be158a0760363a26d64da7f8a655148c6067f711c6b263c298ac1b",
+          "start": 1138908,
+          "tokens": 4922,
+          "bytes": 13247
+        },
+        {
+          "path": "Lib/encodings/iso8859_1.py",
+          "sha256": "b5cebd515e057d670bf54e10b8a6f162ef3daa7f21b146aee3249160caf3c32d",
+          "start": 1143830,
+          "tokens": 5638,
+          "bytes": 13176
+        },
+        {
+          "path": "Lib/encodings/iso8859_10.py",
+          "sha256": "54c886b41819ebb7f4fb34b8dbae1c45f4fc0864f019ecd772676ccfac5fae7b",
+          "start": 1149468,
+          "tokens": 5864,
+          "bytes": 13589
+        },
+        {
+          "path": "Lib/encodings/iso8859_11.py",
+          "sha256": "ed5a964470a241b4da7a6cfb718e4149d09644933af38f0497602baab6e563ef",
+          "start": 1155332,
+          "tokens": 5939,
+          "bytes": 12335
+        },
+        {
+          "path": "Lib/encodings/iso8859_13.py",
+          "sha256": "7312237e8e5d201d920b4130f057cfdf1b0be9baafaa246826e6d93204fcc206",
+          "start": 1161271,
+          "tokens": 5706,
+          "bytes": 13271
+        },
+        {
+          "path": "Lib/encodings/iso8859_14.py",
+          "sha256": "82778b995a0ee87c5f1180fcc52900359eee15bd9a6e3a0e25f0d963e0b2a343",
+          "start": 1166977,
+          "tokens": 5966,
+          "bytes": 13652
+        },
+        {
+          "path": "Lib/encodings/iso8859_15.py",
+          "sha256": "01976a81811873dc9a0c79db9fc00d1c30103487f3c6bc3a6d81b4043cd48e02",
+          "start": 1172943,
+          "tokens": 5650,
+          "bytes": 13212
+        },
+        {
+          "path": "Lib/encodings/iso8859_16.py",
+          "sha256": "b5ac8f5a5d8f84c0f903b2b7c342184758d590d8bcf810d561f942fe5b372d66",
+          "start": 1178593,
+          "tokens": 5830,
+          "bytes": 13557
+        },
+        {
+          "path": "Lib/encodings/iso8859_2.py",
+          "sha256": "2b57cab6111cae9021505e3ae1b2adbbfc344ec48165fda322f6b069fbb18adc",
+          "start": 1184423,
+          "tokens": 5854,
+          "bytes": 13404
+        },
+        {
+          "path": "Lib/encodings/iso8859_3.py",
+          "sha256": "4ffdf89004bf0c5230caa7079f7ca3142fc112f8b923ddb2c7358369d2d3c242",
+          "start": 1190277,
+          "tokens": 5680,
+          "bytes": 13089
+        },
+        {
+          "path": "Lib/encodings/iso8859_4.py",
+          "sha256": "87bd130daa0eaef3e4cb465e10cffb2bcd194ff74097e0c186b4b8eb7be41ac5",
+          "start": 1195957,
+          "tokens": 5790,
+          "bytes": 13376
+        },
+        {
+          "path": "Lib/encodings/iso8859_6.py",
+          "sha256": "4840e68014346517680f593ca22f67133c39ba7e46f34b9be62c980a728448c6",
+          "start": 1201747,
+          "tokens": 4901,
+          "bytes": 10833
+        },
+        {
+          "path": "Lib/encodings/iso8859_7.py",
+          "sha256": "b352eca3b819488f64fb3338fd93f39c1e30f32bb13f2f9c577925e58f2960e4",
+          "start": 1206648,
+          "tokens": 5714,
+          "bytes": 12844
+        },
+        {
+          "path": "Lib/encodings/iso8859_8.py",
+          "sha256": "4cf9e8a8bbe04accb1c1a80853efb19ae0772d18f81e270adefc1b2386cb368e",
+          "start": 1212362,
+          "tokens": 4890,
+          "bytes": 11036
+        },
+        {
+          "path": "Lib/encodings/iso8859_9.py",
+          "sha256": "84d9b15263e81685f7513c5ab45caf80b2f73c301c68e659f7162c1b1882d359",
+          "start": 1217252,
+          "tokens": 5638,
+          "bytes": 13156
+        },
+        {
+          "path": "Lib/encodings/koi8_r.py",
+          "sha256": "4d4e353aee8039bb71e2145a6e68fe1e6833a1b4250b70ee0ac5ec70bbb8c51d",
+          "start": 1222890,
+          "tokens": 5759,
+          "bytes": 13779
+        },
+        {
+          "path": "Lib/encodings/koi8_u.py",
+          "sha256": "d449f9858e357fa8c2edbd4b9fe739337e9f201cac3ded20f99bfcecd4970ff7",
+          "start": 1228649,
+          "tokens": 5762,
+          "bytes": 13762
+        },
+        {
+          "path": "Lib/encodings/kz1048.py",
+          "sha256": "76beb30e98a911f72f97609a2373782573c17c88a5fb3537db338aa382979ffc",
+          "start": 1234411,
+          "tokens": 5754,
+          "bytes": 13723
+        },
+        {
+          "path": "Lib/encodings/mac_arabic.py",
+          "sha256": "5eafd9a3136abfbd8ed52df9c90203c7a283e7429ed60502a87a02511e0fb777",
+          "start": 1240165,
+          "tokens": 15172,
+          "bytes": 36467
+        },
+        {
+          "path": "Lib/encodings/mac_croatian.py",
+          "sha256": "a880cd05c82a8d11a29c65ee86a396def3344465dd71441b0bb4a73826024953",
+          "start": 1255337,
+          "tokens": 5763,
+          "bytes": 13633
+        },
+        {
+          "path": "Lib/encodings/mac_cyrillic.py",
+          "sha256": "83616786a1c6308b03a0dc82536908d24d0974b2248d67393d613fe558cea4bd",
+          "start": 1261100,
+          "tokens": 5683,
+          "bytes": 13454
+        },
+        {
+          "path": "Lib/encodings/mac_farsi.py",
+          "sha256": "f5763c38fb4ab0423fafe2fdca34d6f9932ac7f1a74c0cd8109d60234c7dc624",
+          "start": 1266783,
+          "tokens": 6669,
+          "bytes": 15170
+        },
+        {
+          "path": "Lib/encodings/mac_greek.py",
+          "sha256": "63016a323ddf98cb3aa9cfa78f3bab4768bedbfe9a5262a36a5aecb13d291f6e",
+          "start": 1273452,
+          "tokens": 5952,
+          "bytes": 13721
+        },
+        {
+          "path": "Lib/encodings/mac_iceland.py",
+          "sha256": "753cc1ac635caa7e1b4630fbcebef8db8db332c098154a5b11f652912bf64f37",
+          "start": 1279404,
+          "tokens": 5712,
+          "bytes": 13498
+        },
+        {
+          "path": "Lib/encodings/mac_latin2.py",
+          "sha256": "31670da18ce8b5394cd53fe6bf216268e7e8eae4c0247532e420e2e103727d50",
+          "start": 1285116,
+          "tokens": 6110,
+          "bytes": 14118
+        },
+        {
+          "path": "Lib/encodings/mac_roman.py",
+          "sha256": "230367d96aef8e8d7f185b4acfb84923714f39ddbcbf9cf38a06bf6f5d621c22",
+          "start": 1291226,
+          "tokens": 5702,
+          "bytes": 13480
+        },
+        {
+          "path": "Lib/encodings/mac_romanian.py",
+          "sha256": "49630cf035c19e896a123ed6e5fee18b5e485123daf2f15da38bf727ff387bee",
+          "start": 1296928,
+          "tokens": 5801,
+          "bytes": 13661
+        },
+        {
+          "path": "Lib/encodings/mac_turkish.py",
+          "sha256": "99758a5cad2825cb3be3fa5d031e0821e4eba910a46f417fd890207b9b6be77b",
+          "start": 1302729,
+          "tokens": 5739,
+          "bytes": 13513
+        },
+        {
+          "path": "Lib/encodings/palmos.py",
+          "sha256": "eccf7418adefcc2a59e9a07fc4e34363bd62f7e878d48c8a02730a8ed1c584c8",
+          "start": 1308468,
+          "tokens": 5799,
+          "bytes": 13519
+        },
+        {
+          "path": "Lib/encodings/ptcp154.py",
+          "sha256": "0eabcb2c287d335e86b71b0abe5718bd6ddc9aaee234f0f0f2363845d2926d8d",
+          "start": 1314267,
+          "tokens": 5985,
+          "bytes": 14015
+        },
+        {
+          "path": "Lib/encodings/punycode.py",
+          "sha256": "1e8d57e06e9b527009c35f2a1486ab56b51540e817f5bd8f239dc71e3fc0b014",
+          "start": 1320252,
+          "tokens": 3466,
+          "bytes": 7625
+        },
+        {
+          "path": "Lib/encodings/rot_13.py",
+          "sha256": "14767f475acdc0bf48e6272280dd15b80efaecafb93c06be21136f83dd1ee7e4",
+          "start": 1323718,
+          "tokens": 1035,
+          "bytes": 2448
+        },
+        {
+          "path": "Lib/encodings/utf_16.py",
+          "sha256": "08437559c8d255a5ba1449c1c75beaa62b0834fe4259d161ecf8699381e4c8e1",
+          "start": 1324753,
+          "tokens": 1952,
+          "bytes": 5280
+        },
+        {
+          "path": "Lib/encodings/utf_32.py",
+          "sha256": "6c235e377e1e277cde5f684cee6f6f8da4c73d153a21891df0cb834f17cd2b6f",
+          "start": 1326705,
+          "tokens": 1910,
+          "bytes": 5175
+        },
+        {
+          "path": "Lib/encodings/utf_8_sig.py",
+          "sha256": "1ef3da8d8aa08149e7f274dc64dbfce2155da812e5258ca8e8f832428d3b5c2d",
+          "start": 1328615,
+          "tokens": 1373,
+          "bytes": 4133
+        },
+        {
+          "path": "Lib/encodings/uu_codec.py",
+          "sha256": "45ba92000718abf85f158563c755205e100356ce1b4ab9444b4d0a3d21f061a3",
+          "start": 1329988,
+          "tokens": 1180,
+          "bytes": 2851
+        },
+        {
+          "path": "Lib/encodings/zlib_codec.py",
+          "sha256": "6ef01e8d3a5fe1cc52f7b5ae008df12f1dbce7304111bf8d4758f1bfc0115759",
+          "start": 1331168,
+          "tokens": 774,
+          "bytes": 2204
+        },
+        {
+          "path": "Lib/enum.py",
+          "sha256": "5b8ea83cb9876d6699c2ef016a4312e739db090587a4177c9c29781418e6da13",
+          "start": 1331942,
+          "tokens": 30147,
+          "bytes": 85442
+        },
+        {
+          "path": "Lib/filecmp.py",
+          "sha256": "f895d4defb64409dd31f860e8af58f3d2877bfc17aed4f93217d1417c791c28a",
+          "start": 1362089,
+          "tokens": 4224,
+          "bytes": 10652
+        },
+        {
+          "path": "Lib/fileinput.py",
+          "sha256": "c28f39e002286c3e822e7a0767d2db0a04613d5ec4f65599bccf29654a4dff3b",
+          "start": 1366313,
+          "tokens": 5660,
+          "bytes": 15717
+        },
+        {
+          "path": "Lib/fnmatch.py",
+          "sha256": "95391dac2ce9f60084d65eba2f4b9d9735e28136d55b684e1fde7d6342555963",
+          "start": 1371973,
+          "tokens": 2541,
+          "bytes": 6180
+        },
+        {
+          "path": "Lib/fractions.py",
+          "sha256": "58f7750133f2e23999ba3f634d1b14edfec6dc48bf8bb00a9911262cd7198f63",
+          "start": 1374514,
+          "tokens": 15878,
+          "bytes": 40021
+        },
+        {
+          "path": "Lib/ftplib.py",
+          "sha256": "d46af0c591299d304747c661da2fd4fe417cb7e057eee56a1789c54e2ce083bd",
+          "start": 1390392,
+          "tokens": 14021,
+          "bytes": 34735
+        },
+        {
+          "path": "Lib/functools.py",
+          "sha256": "b723e5cef13d0d2426068f8d594219f6e2d6bbcb944be7463dc7641ce909cebe",
+          "start": 1404413,
+          "tokens": 16245,
+          "bytes": 39617
+        },
+        {
+          "path": "Lib/genericpath.py",
+          "sha256": "515ac740dc0c68fdc8003594b29ab69fc2f20c62eba76f12b67caadfbbfe4b8c",
+          "start": 1420658,
+          "tokens": 2629,
+          "bytes": 5976
+        },
+        {
+          "path": "Lib/getopt.py",
+          "sha256": "0ce875700c8798193b8e2748f7a27fc542cc4d525a1e6fc403767450ec92be99",
+          "start": 1423287,
+          "tokens": 3301,
+          "bytes": 7488
+        },
+        {
+          "path": "Lib/getpass.py",
+          "sha256": "e52ea266b79f3b4a83388093f387540ff36d51ff306dcbb6ca6de081cd28e718",
+          "start": 1426588,
+          "tokens": 2363,
+          "bytes": 6233
+        },
+        {
+          "path": "Lib/glob.py",
+          "sha256": "3399f242a9bfb4e0b2b8bbbcdc0231487e453a861f4a4ca109c2a560e05698e8",
+          "start": 1428951,
+          "tokens": 7823,
+          "bytes": 19720
+        },
+        {
+          "path": "Lib/graphlib.py",
+          "sha256": "7bd338c5a475d1101064603d3baa5507446d3c5e73f741f6d6e77c6204c1eb65",
+          "start": 1436774,
+          "tokens": 3712,
+          "bytes": 9656
+        },
+        {
+          "path": "Lib/gzip.py",
+          "sha256": "d9db047fb48aa966762b81eb1ed107da1b44d30191b85ff1537fbea0ca6d07b1",
+          "start": 1440486,
+          "tokens": 9411,
+          "bytes": 24090
+        },
+        {
+          "path": "Lib/hashlib.py",
+          "sha256": "6dbdebf270868b391080e21dc9687eddfaf321c965ad979f68d3f5c423c613ab",
+          "start": 1449897,
+          "tokens": 3888,
+          "bytes": 9349
+        },
+        {
+          "path": "Lib/heapq.py",
+          "sha256": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+          "start": 1453785,
+          "tokens": 10682,
+          "bytes": 23024
+        },
+        {
+          "path": "Lib/hmac.py",
+          "sha256": "7facd1330e5487ed995eda5c8619df0d3e32f69cb619f97662372fb76325746e",
+          "start": 1464467,
+          "tokens": 2890,
+          "bytes": 7716
+        },
+        {
+          "path": "Lib/html/__init__.py",
+          "sha256": "923d82d821e75e8d235392c10c145ab8587927b3faf9c952bbd48081eebd8522",
+          "start": 1467357,
+          "tokens": 2694,
+          "bytes": 4775
+        },
+        {
+          "path": "Lib/html/entities.py",
+          "sha256": "d9c65fb2828dbc1f3e399058a341d51e9375ec5bca95a8e92599c41bd5b78bde",
+          "start": 1470051,
+          "tokens": 58350,
+          "bytes": 75512
+        },
+        {
+          "path": "Lib/html/parser.py",
+          "sha256": "ab5a0a2fce2bec75d969dbe057b490ef574f9ac57cce9e0eaaf7a220b301e838",
+          "start": 1528401,
+          "tokens": 7134,
+          "bytes": 17054
+        },
+        {
+          "path": "Lib/http/__init__.py",
+          "sha256": "d5747ca51f40e43b2366ce430154af22ce02d8d5972a6e81afb54ca946f684c0",
+          "start": 1535535,
+          "tokens": 4611,
+          "bytes": 8446
+        },
+        {
+          "path": "Lib/http/cookiejar.py",
+          "sha256": "2a64dbc46edd0173600f32d195531741de562522da28bc76c2f97dccceb37ddb",
+          "start": 1540146,
+          "tokens": 31244,
+          "bytes": 77438
+        },
+        {
+          "path": "Lib/http/cookies.py",
+          "sha256": "e39ad65347ed123057fe200d06cbed270d026c88ce2ee249b67b8c3847270547",
+          "start": 1571390,
+          "tokens": 8811,
+          "bytes": 19951
+        },
+        {
+          "path": "Lib/http/server.py",
+          "sha256": "b38fcdf7a19f9d8e08b4e3767cd6d939fe740712acc828b57fe8df09a625c493",
+          "start": 1580201,
+          "tokens": 18881,
+          "bytes": 48830
+        },
+        {
+          "path": "Lib/imaplib.py",
+          "sha256": "ab3d485f7ee89deaf132533cd135888326be3c92a88ede79a16fa4c0e4709632",
+          "start": 1599082,
+          "tokens": 23133,
+          "bytes": 54040
+        },
+        {
+          "path": "Lib/importlib/_bootstrap.py",
+          "sha256": "33365c02a341300d8a8cad4be59040690d19bcb1af301d1058a15ebfa7cc9483",
+          "start": 1622215,
+          "tokens": 21290,
+          "bytes": 57081
+        },
+        {
+          "path": "Lib/importlib/_bootstrap_external.py",
+          "sha256": "bf2a271ee85fc78a28c08e919894785c04b7da3f6a6dca9534470144f6b34a4e",
+          "start": 1643505,
+          "tokens": 30985,
+          "bytes": 73147
+        },
+        {
+          "path": "Lib/importlib/abc.py",
+          "sha256": "4b60dae2e577064c376b1e594053909bf7fd790b4651f86d02c0915f327642ca",
+          "start": 1674490,
+          "tokens": 2596,
+          "bytes": 7659
+        },
+        {
+          "path": "Lib/importlib/metadata/__init__.py",
+          "sha256": "5476c7c22a65f9e8b5a07b799336d87fa70e792758fd95b161b53b530e3b2654",
+          "start": 1677086,
+          "tokens": 13316,
+          "bytes": 34091
+        },
+        {
+          "path": "Lib/importlib/metadata/_adapters.py",
+          "sha256": "c46791664cc0720374649414d0afdf24ca709580ce9feea0a25a4f76441677c1",
+          "start": 1690402,
+          "tokens": 922,
+          "bytes": 2407
+        },
+        {
+          "path": "Lib/importlib/metadata/_functools.py",
+          "sha256": "3ec636fb8aeb297e1155e442d681a9d65075a660bd78a37cf3f7fe6c3f6e3a80",
+          "start": 1691324,
+          "tokens": 1317,
+          "bytes": 2895
+        },
+        {
+          "path": "Lib/importlib/metadata/_itertools.py",
+          "sha256": "72faffdaff0145bc5c225e71e6575fa9d1e3848f188bcb3cca4e741bf9e6ea34",
+          "start": 1692641,
+          "tokens": 913,
+          "bytes": 2068
+        },
+        {
+          "path": "Lib/importlib/metadata/_text.py",
+          "sha256": "1c2b0592c66924b7933f734493f9e0ac079755146d4ebb7287d78e001a113f80",
+          "start": 1693554,
+          "tokens": 941,
+          "bytes": 2166
+        },
+        {
+          "path": "Lib/importlib/resources/_adapters.py",
+          "sha256": "be9ac919b51e1db6a35fa5c2b8c3fa27794caea0a2f8ffcc4e5ce225447b8df9",
+          "start": 1694495,
+          "tokens": 1713,
+          "bytes": 4482
+        },
+        {
+          "path": "Lib/importlib/resources/_common.py",
+          "sha256": "f13b11d0ca23256a7be943b22352ed9115e404dffadd36b440c778617697bf0b",
+          "start": 1696208,
+          "tokens": 2328,
+          "bytes": 5589
+        },
+        {
+          "path": "Lib/importlib/resources/_functional.py",
+          "sha256": "98b5380f04a587cff62175aac0a39f3d5c7246a004a41dc1e174df471af75f73",
+          "start": 1698536,
+          "tokens": 1016,
+          "bytes": 2651
+        },
+        {
+          "path": "Lib/importlib/resources/abc.py",
+          "sha256": "a726c48590b21ba5532f0c654735991571bc0ecafe88145cb8891d82cd364e5e",
+          "start": 1699552,
+          "tokens": 1855,
+          "bytes": 5203
+        },
+        {
+          "path": "Lib/importlib/resources/simple.py",
+          "sha256": "c099b6a8667d10c3c58512e22416bd126e6d54a6c3ed0f226d6b6de193605815",
+          "start": 1701407,
+          "tokens": 1027,
+          "bytes": 2590
+        },
+        {
+          "path": "Lib/inspect.py",
+          "sha256": "d92f922cb947f058c5ea0d0f3a4a9912c21b1c1a15ab5687f79b4f4a873b6ed7",
+          "start": 1702434,
+          "tokens": 48326,
+          "bytes": 126989
+        },
+        {
+          "path": "Lib/io.py",
+          "sha256": "7cec3cb8ac004058dd0a5af246e6d950fb59c7ddd0058fda48bcb3fcb98d8822",
+          "start": 1750760,
+          "tokens": 1532,
+          "bytes": 3582
+        },
+        {
+          "path": "Lib/ipaddress.py",
+          "sha256": "fd268e3a43df6f428868b3c4c865f510380b49058a796bcc30763788e0a74686",
+          "start": 1752292,
+          "tokens": 30635,
+          "bytes": 81134
+        },
+        {
+          "path": "Lib/json/decoder.py",
+          "sha256": "6d95679fccf178f2af9e9eead42f8efb084c58735951dc47fce89aec11d44955",
+          "start": 1782927,
+          "tokens": 5575,
+          "bytes": 12872
+        },
+        {
+          "path": "Lib/json/encoder.py",
+          "sha256": "3c9263358ba86870d71c52d64a64889ca968c54083ba690dd79c4c0e03f13e8d",
+          "start": 1788502,
+          "tokens": 6184,
+          "bytes": 16074
+        },
+        {
+          "path": "Lib/json/scanner.py",
+          "sha256": "572958017eae8842eeddd0e3d18d3c56cc0a197348224915e1d87ce937841764",
+          "start": 1794686,
+          "tokens": 1141,
+          "bytes": 2434
+        },
+        {
+          "path": "Lib/json/tool.py",
+          "sha256": "d8cc5326c37a495b45c7a448ff0dda3ebc7ccc1c94639861d989bfd56ad9160a",
+          "start": 1795827,
+          "tokens": 1149,
+          "bytes": 3370
+        },
+        {
+          "path": "Lib/locale.py",
+          "sha256": "2fe71d50c621569c7298da2cb37b10a4db13d25d7bd3323c61cb3ae9a3ae37c7",
+          "start": 1796976,
+          "tokens": 33817,
+          "bytes": 77469
+        },
+        {
+          "path": "Lib/logging/__init__.py",
+          "sha256": "8a0c633a1396c81d99d932e84fba2feb30e58e5f6aabb45bfb8ccda06995d03d",
+          "start": 1830793,
+          "tokens": 32807,
+          "bytes": 83714
+        },
+        {
+          "path": "Lib/logging/config.py",
+          "sha256": "1859725b22ad6b0a1be013cea2a86b89bb8c28c9858cc73e82b3d59d6cb15ed1",
+          "start": 1863600,
+          "tokens": 14753,
+          "bytes": 42478
+        },
+        {
+          "path": "Lib/logging/handlers.py",
+          "sha256": "386cbb6c27acb8752954da3248e6f916be571e596bce8731c980a010e69d737d",
+          "start": 1878353,
+          "tokens": 23690,
+          "bytes": 61763
+        },
+        {
+          "path": "Lib/lzma.py",
+          "sha256": "6a923ba49b33897152a9398d2a39d08670238290c90c050b8f4d838046339db5",
+          "start": 1902043,
+          "tokens": 5124,
+          "bytes": 13399
+        },
+        {
+          "path": "Lib/mailbox.py",
+          "sha256": "c302512932be1e7c045eb1b97708b7fa0b8ea3b9a5ce1c7c147fd61d31b0f753",
+          "start": 1907167,
+          "tokens": 30133,
+          "bytes": 81644
+        },
+        {
+          "path": "Lib/mimetypes.py",
+          "sha256": "20cd209cbab03d393ebcd1b81719dcd062d9981fc981ad2d785a51092bab9a2c",
+          "start": 1937300,
+          "tokens": 10327,
+          "bytes": 23811
+        },
+        {
+          "path": "Lib/multiprocessing/context.py",
+          "sha256": "63f15d3169f4453eb80af4ce673a193a0670941206673ab5192ea16a17e8419f",
+          "start": 1947627,
+          "tokens": 4106,
+          "bytes": 11673
+        },
+        {
+          "path": "Lib/multiprocessing/dummy/__init__.py",
+          "sha256": "9127a40ea0ff342cb414383b5e7c594a05be2dd835fe246bd3bb0dc036a32a90",
+          "start": 1951733,
+          "tokens": 1148,
+          "bytes": 3061
+        },
+        {
+          "path": "Lib/multiprocessing/forkserver.py",
+          "sha256": "70b1007c3a34ff6bef60173ae3068ea49c1a70e74394784ffac6cadcacabfc6f",
+          "start": 1952881,
+          "tokens": 4337,
+          "bytes": 12389
+        },
+        {
+          "path": "Lib/multiprocessing/heap.py",
+          "sha256": "f6bb79bb99b9ae484935f0d68822e9603a1622dd0b6c4966c79db232a93ba614",
+          "start": 1957218,
+          "tokens": 4965,
+          "bytes": 11626
+        },
+        {
+          "path": "Lib/multiprocessing/managers.py",
+          "sha256": "7f64029605f1639cb80e41cc0f633f39cb0fe6fcd46d36c3bd48b955e3c2ee5a",
+          "start": 1962183,
+          "tokens": 17755,
+          "bytes": 48202
+        },
+        {
+          "path": "Lib/multiprocessing/pool.py",
+          "sha256": "2b1e92bfc230007ac463aa0a3bd18c948a3c62f97e7e73858ae8b3f61dd13a6e",
+          "start": 1979938,
+          "tokens": 11888,
+          "bytes": 32768
+        },
+        {
+          "path": "Lib/multiprocessing/popen_fork.py",
+          "sha256": "eaf8069a8c934395d19ab9cd218b3dd96714b5e6b79ffd5f2234b9c20a62dae2",
+          "start": 1991826,
+          "tokens": 868,
+          "bytes": 2516
+        },
+        {
+          "path": "Lib/multiprocessing/popen_forkserver.py",
+          "sha256": "0588ad0e5a36718b4377dc2a2a97864a10986c25a33dc3bfed12595711b0cdab",
+          "start": 1992694,
+          "tokens": 905,
+          "bytes": 2230
+        },
+        {
+          "path": "Lib/multiprocessing/popen_spawn_win32.py",
+          "sha256": "c3be536c83f59c5c6b83bb78af06366307000be2a63b093767bd2cc732f82d24",
+          "start": 1993599,
+          "tokens": 1876,
+          "bytes": 4635
+        },
+        {
+          "path": "Lib/multiprocessing/queues.py",
+          "sha256": "d4c5b4199b4cd6f4b9726c84c7df92b05ff24408d85228e7557108684a431351",
+          "start": 1995475,
+          "tokens": 4526,
+          "bytes": 12668
+        },
+        {
+          "path": "Lib/multiprocessing/reduction.py",
+          "sha256": "4999f8b9ae7b3e8a7f5de302612b4131498dc2e238a2c47f894905c1c63294fe",
+          "start": 2000001,
+          "tokens": 4109,
+          "bytes": 9512
+        },
+        {
+          "path": "Lib/multiprocessing/resource_sharer.py",
+          "sha256": "bba3c7f2b76a9cf4e8ceb642801c405411da95adf91947d81b0043586038290e",
+          "start": 2004110,
+          "tokens": 1817,
+          "bytes": 5145
+        },
+        {
+          "path": "Lib/multiprocessing/resource_tracker.py",
+          "sha256": "1899f74c9a5befd407c9198331a670c84a4ba7a2a6bab452ceceb850514aee69",
+          "start": 2005927,
+          "tokens": 4155,
+          "bytes": 11334
+        },
+        {
+          "path": "Lib/multiprocessing/sharedctypes.py",
+          "sha256": "77ef522912474652490b7df523112858e51721e63dcf109b8567a35ce9b31b0d",
+          "start": 2010082,
+          "tokens": 2761,
+          "bytes": 6306
+        },
+        {
+          "path": "Lib/multiprocessing/spawn.py",
+          "sha256": "ebf9fa40eb622384c37690d8c78e7208744df031155ab4ceedab0fc791a1669b",
+          "start": 2012843,
+          "tokens": 4220,
+          "bytes": 9644
+        },
+        {
+          "path": "Lib/multiprocessing/synchronize.py",
+          "sha256": "78ff49cff58c0c590324e5097241371f25d61d592c598a8b2c2788f2de32a53e",
+          "start": 2017063,
+          "tokens": 4539,
+          "bytes": 12272
+        },
+        {
+          "path": "Lib/multiprocessing/util.py",
+          "sha256": "de07daf64bbf6047cf899c0f283a92939358a7b8f519eb9c0cbb00d4d1194f25",
+          "start": 2021602,
+          "tokens": 5630,
+          "bytes": 13987
+        },
+        {
+          "path": "Lib/netrc.py",
+          "sha256": "229da6d0cbe6a10295be6c64ac3806420ea018124c09e4887410548fc2fc8b5d",
+          "start": 2027232,
+          "tokens": 2479,
+          "bytes": 6922
+        },
+        {
+          "path": "Lib/ntpath.py",
+          "sha256": "e3416242daf336e1755a6bef9bb901f35b88777406ab6460b40b2c3989760b82",
+          "start": 2029711,
+          "tokens": 13897,
+          "bytes": 32299
+        },
+        {
+          "path": "Lib/nturl2path.py",
+          "sha256": "560e42264a337d0d41b42713fbda072890997161aca8b7397cca8967a23f8b63",
+          "start": 2043608,
+          "tokens": 1111,
+          "bytes": 2374
+        },
+        {
+          "path": "Lib/numbers.py",
+          "sha256": "ac381960a3dc1db0498b0bd43d8ef278d6599713121a186b153ff09d9552e0db",
+          "start": 2044719,
+          "tokens": 4300,
+          "bytes": 11467
+        },
+        {
+          "path": "Lib/opcode.py",
+          "sha256": "aaf8e6e0291b6ff439c27ad1657d5b1d2fc738f961bee3fa4863a51e494dc843",
+          "start": 2049019,
+          "tokens": 1749,
+          "bytes": 2825
+        },
+        {
+          "path": "Lib/operator.py",
+          "sha256": "c048f8a6852832d5fa750d6ae772d7658c52c3511d261cb902f7edfd262e9127",
+          "start": 2050768,
+          "tokens": 5569,
+          "bytes": 10980
+        },
+        {
+          "path": "Lib/optparse.py",
+          "sha256": "07d224301cba312fa0697bff9cd5a4bb4f778a90629632091b3f4ae874d89af5",
+          "start": 2056337,
+          "tokens": 24116,
+          "bytes": 60369
+        },
+        {
+          "path": "Lib/pathlib/_abc.py",
+          "sha256": "75e6bc728013d11446126d535f92b8907fb6dae7404df3d0268ac7b6865a2090",
+          "start": 2080453,
+          "tokens": 11913,
+          "bytes": 33565
+        },
+        {
+          "path": "Lib/pathlib/_local.py",
+          "sha256": "0530b4186ec5845e000bedf5817ff1ac970b9a39a6891ba6789a1776abdea42b",
+          "start": 2092366,
+          "tokens": 11335,
+          "bytes": 31412
+        },
+        {
+          "path": "Lib/pdb.py",
+          "sha256": "6b9c73c036978795501a6da7c1ab4dde837453c19fb6b05c127e3471352bce52",
+          "start": 2103701,
+          "tokens": 34772,
+          "bytes": 90925
+        },
+        {
+          "path": "Lib/pickle.py",
+          "sha256": "8140370a0f3f23769cfb5e99546abf7a35bc0e286f2f81acb6e43a3544162302",
+          "start": 2138473,
+          "tokens": 26968,
+          "bytes": 66957
+        },
+        {
+          "path": "Lib/pickletools.py",
+          "sha256": "a4242b8728b0c29d15d9534fac4f7303d9c562a8edb65c87f6bc09f764953412",
+          "start": 2165441,
+          "tokens": 39895,
+          "bytes": 94052
+        },
+        {
+          "path": "Lib/pkgutil.py",
+          "sha256": "44300bc77f6f52ef2ad74d26e5053309c04f49eaa91c099356eb61426cde504f",
+          "start": 2205336,
+          "tokens": 6879,
+          "bytes": 18281
+        },
+        {
+          "path": "Lib/platform.py",
+          "sha256": "75fe9b94662e55b91e19602bb75e6ca6132f7a53fb22844fc44a507a639127e1",
+          "start": 2212215,
+          "tokens": 20897,
+          "bytes": 47345
+        },
+        {
+          "path": "Lib/plistlib.py",
+          "sha256": "79d5b29524d66ae5029d7f9b1759d818426d26b2768558fbcabc74b6e4fe2935",
+          "start": 2233112,
+          "tokens": 12738,
+          "bytes": 29794
+        },
+        {
+          "path": "Lib/poplib.py",
+          "sha256": "a8fd57e6e02f99dcc935af30432dee4591a2576ca064dbe1280b3e12c1d4e26c",
+          "start": 2245850,
+          "tokens": 5767,
+          "bytes": 14187
+        },
+        {
+          "path": "Lib/posixpath.py",
+          "sha256": "8ee3f4fdb65631dea0e07a61f9904d557f122ce98614ad0dbd3f014618eb9aef",
+          "start": 2251617,
+          "tokens": 7382,
+          "bytes": 17950
+        },
+        {
+          "path": "Lib/pprint.py",
+          "sha256": "1585c8d74d7f485590db2af46680ae0a73737ca9fb66022b2bcbbc4c4925e203",
+          "start": 2258999,
+          "tokens": 9176,
+          "bytes": 24158
+        },
+        {
+          "path": "Lib/profile.py",
+          "sha256": "20de245bd1ac2702ee67d064584ed9153b2ea6df8597fb696a02952e34173877",
+          "start": 2268175,
+          "tokens": 9914,
+          "bytes": 23140
+        },
+        {
+          "path": "Lib/pstats.py",
+          "sha256": "6e80c883f5cb958926e511b38bb0c328a15ae7e2480722e5c0fceb32f18747b8",
+          "start": 2278089,
+          "tokens": 12433,
+          "bytes": 29296
+        },
+        {
+          "path": "Lib/pty.py",
+          "sha256": "ddbb1749387539c2929957c7ec1235fd201d7ec15d285fe5246e88b35c722a4a",
+          "start": 2290522,
+          "tokens": 2570,
+          "bytes": 6137
+        },
+        {
+          "path": "Lib/py_compile.py",
+          "sha256": "3464f04938b57a7aafbc5c394ccd4c46823ee607f7fe36b48b91ecbc30ff4e48",
+          "start": 2293092,
+          "tokens": 2764,
+          "bytes": 7837
+        },
+        {
+          "path": "Lib/pyclbr.py",
+          "sha256": "e8ca09333701ba41244e20b8c2c37b7ed0499b88c4b2ca82cac51ef89ca9e647",
+          "start": 2295856,
+          "tokens": 4401,
+          "bytes": 11396
+        },
+        {
+          "path": "Lib/pydoc.py",
+          "sha256": "9495f01f4ebbd835af22d6b61bbc9e85acea751a081628f29c16e0120579b5f9",
+          "start": 2300257,
+          "tokens": 44439,
+          "bytes": 110025
+        },
+        {
+          "path": "Lib/pydoc_data/topics.py",
+          "sha256": "d538eb8e31438268391c297973fab45e16e6c6204c0ca1dadac8fdaf411ff810",
+          "start": 2344696,
+          "tokens": 301945,
+          "bytes": 840694
+        },
+        {
+          "path": "Lib/queue.py",
+          "sha256": "15d3d5e1acaa7cb3a2f836ff2c9001f6a9272107e73b9c6f4e71fee62cb654a1",
+          "start": 2646641,
+          "tokens": 4661,
+          "bytes": 13481
+        },
+        {
+          "path": "Lib/quopri.py",
+          "sha256": "a1cd7f3b22033d32151209886cc855d4b71cc4c83530769f920097582339013a",
+          "start": 2651302,
+          "tokens": 3114,
+          "bytes": 7184
+        },
+        {
+          "path": "Lib/random.py",
+          "sha256": "9c32afbb4e316c43468ccdb77212f26054f9d86a4571ab894517d640b8a74f09",
+          "start": 2654416,
+          "tokens": 16416,
+          "bytes": 37000
+        },
+        {
+          "path": "Lib/re/_casefix.py",
+          "sha256": "1b12d9136f23db6c3f6f26053fefc15ca964b886838c7b9c1fabf8d2efc1e5c8",
+          "start": 2670832,
+          "tokens": 3097,
+          "bytes": 5444
+        },
+        {
+          "path": "Lib/re/_compiler.py",
+          "sha256": "83537237a82294d084d40abaa42e86149be33eef338a5ef028a7fd2fad0dafd5",
+          "start": 2673929,
+          "tokens": 10807,
+          "bytes": 26290
+        },
+        {
+          "path": "Lib/re/_parser.py",
+          "sha256": "c7a6c80b3b448f50684c320265a7b5efb5d0b1daf0a36fb5dee8dd83628359d7",
+          "start": 2684736,
+          "tokens": 14548,
+          "bytes": 41237
+        },
+        {
+          "path": "Lib/reprlib.py",
+          "sha256": "af33116cdd0d8baf2d5d41d9e6eafa9f5a0b7fb5af7e7343218877a04965f2f3",
+          "start": 2699284,
+          "tokens": 3057,
+          "bytes": 7192
+        },
+        {
+          "path": "Lib/rlcompleter.py",
+          "sha256": "67521ee368b694816ec0556c3a05315a15ff66f7f6557749f2606a95a11effe9",
+          "start": 2702341,
+          "tokens": 2878,
+          "bytes": 7918
+        },
+        {
+          "path": "Lib/runpy.py",
+          "sha256": "81e07da29bb2235111079bb64efea7d291639c5d2cf163e7af187d6a38cef389",
+          "start": 2705219,
+          "tokens": 5011,
+          "bytes": 12885
+        },
+        {
+          "path": "Lib/selectors.py",
+          "sha256": "4b8a60cfbb619d080f87dffe1578372e56e8c0ac826f043224a154cf7b77606d",
+          "start": 2710230,
+          "tokens": 6989,
+          "bytes": 19457
+        },
+        {
+          "path": "Lib/shelve.py",
+          "sha256": "6a10724762dea768c4348bcf8f829cea8cf683c8bef2cb5874cd0583c59cc80e",
+          "start": 2717219,
+          "tokens": 3389,
+          "bytes": 8810
+        },
+        {
+          "path": "Lib/shlex.py",
+          "sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+          "start": 2720608,
+          "tokens": 4643,
+          "bytes": 13353
+        },
+        {
+          "path": "Lib/shutil.py",
+          "sha256": "ce110d23884b9bdc75f7b1654dbd2d7cf5d6762046a4cf8c316b96fd937d1e0b",
+          "start": 2725251,
+          "tokens": 23245,
+          "bytes": 57463
+        },
+        {
+          "path": "Lib/site.py",
+          "sha256": "90b78b1557dc9bf04a7ccaf1630faced1c08d59a0623869dd21dd4e6dab183ef",
+          "start": 2748496,
+          "tokens": 10697,
+          "bytes": 25386
+        },
+        {
+          "path": "Lib/smtplib.py",
+          "sha256": "9f78f87feb6f3875bca9c7fd8ff59c0d6561f9d2991fd6a11db2a8f5497e7e1f",
+          "start": 2759193,
+          "tokens": 16104,
+          "bytes": 43532
+        },
+        {
+          "path": "Lib/socket.py",
+          "sha256": "6d5e10b5bcd75b7a6a883a1819e3b47dda3f00621e8e7db365b96782fcf59ac3",
+          "start": 2775297,
+          "tokens": 14670,
+          "bytes": 37759
+        },
+        {
+          "path": "Lib/socketserver.py",
+          "sha256": "ecbbe1a633801460399a8f10b39007aa0e13cdbdad507e39414000f097b769b5",
+          "start": 2789967,
+          "tokens": 10224,
+          "bytes": 28065
+        },
+        {
+          "path": "Lib/sqlite3/__main__.py",
+          "sha256": "e6a76323d34422c0d9d27704ac5b9d5d0fe30923a7a32604886b678cde7842f3",
+          "start": 2800191,
+          "tokens": 1588,
+          "bytes": 3957
+        },
+        {
+          "path": "Lib/sqlite3/dbapi2.py",
+          "sha256": "7c5c8d98df1f2c50c4062a3be2c0f0499190c179fa4fc281507a1ef763a98f28",
+          "start": 2801779,
+          "tokens": 1856,
+          "bytes": 3631
+        },
+        {
+          "path": "Lib/sqlite3/dump.py",
+          "sha256": "9ece8ae1b063152df37235379177f7693adea77048f238038677edeab5d51c6f",
+          "start": 2803635,
+          "tokens": 2029,
+          "bytes": 4240
+        },
+        {
+          "path": "Lib/ssl.py",
+          "sha256": "26c0cadbd55733432292135fb3e89d0928809030ce6991bfdc05070cba6b1957",
+          "start": 2805664,
+          "tokens": 23357,
+          "bytes": 52706
+        },
+        {
+          "path": "Lib/stat.py",
+          "sha256": "f76eaa7f02d6ef4a8c3c3e82cae34ed72870b643b8c94937a34c697d1e9d6ca2",
+          "start": 2829021,
+          "tokens": 3693,
+          "bytes": 6147
+        },
+        {
+          "path": "Lib/statistics.py",
+          "sha256": "0f618d7c13e99f5289d5e2a20ba8b7340be27ab424f2bffb739ab3be291fe261",
+          "start": 2832714,
+          "tokens": 30350,
+          "bytes": 61831
+        },
+        {
+          "path": "Lib/string.py",
+          "sha256": "24aeae1f0526250f442022022bf98df9a823b1cb330543ee79e70e44907462e9",
+          "start": 2863064,
+          "tokens": 4400,
+          "bytes": 11786
+        },
+        {
+          "path": "Lib/subprocess.py",
+          "sha256": "12b90fb770ceff2574d7fdcb6ef5fbe9a27ccc857a3c51cd87c96696990156f5",
+          "start": 2867464,
+          "tokens": 30255,
+          "bytes": 89584
+        },
+        {
+          "path": "Lib/symtable.py",
+          "sha256": "e1ccb923f71d2b81f3128d535341377e901befd016da523fe2a56b032bc7f843",
+          "start": 2897719,
+          "tokens": 6226,
+          "bytes": 14207
+        },
+        {
+          "path": "Lib/sysconfig/__main__.py",
+          "sha256": "488521b6a45299ced7c6c7aa8a41c85379419d389e29c0bb36f7408686c2cf20",
+          "start": 2903945,
+          "tokens": 3710,
+          "bytes": 8331
+        },
+        {
+          "path": "Lib/tabnanny.py",
+          "sha256": "5dae83b384db40d6ebadc7af0cbb8396343e8ab289ce30de784a4cb41d5fbdab",
+          "start": 2907655,
+          "tokens": 5178,
+          "bytes": 11532
+        },
+        {
+          "path": "Lib/tarfile.py",
+          "sha256": "801a7289a4ddbeceadaf61dcfdf47c2db36350e66fa7552c7e082f32702a26f4",
+          "start": 2912833,
+          "tokens": 42286,
+          "bytes": 110062
+        },
+        {
+          "path": "Lib/tempfile.py",
+          "sha256": "b7e88e94a90953e11f64a5e4ebb9d5ce461d27375be185f9b14ff11c3d597ef0",
+          "start": 2955119,
+          "tokens": 12165,
+          "bytes": 32216
+        },
+        {
+          "path": "Lib/textwrap.py",
+          "sha256": "26836f5c17cdb4ffdeaff1a5146ed61a262aa410bdf3ad204e2bd0792f010d5e",
+          "start": 2967284,
+          "tokens": 8004,
+          "bytes": 19939
+        },
+        {
+          "path": "Lib/timeit.py",
+          "sha256": "d47d9deb6be0136d817e04d0e4824aa66c66efa01fe61cf62860fff08ecfe83a",
+          "start": 2975288,
+          "tokens": 5457,
+          "bytes": 13464
+        },
+        {
+          "path": "Lib/tkinter/__init__.py",
+          "sha256": "d96304c71c767937d5e8821fc22b7e9a4f9056586da183e613daa5f474cae555",
+          "start": 2980745,
+          "tokens": 81728,
+          "bytes": 187549
+        },
+        {
+          "path": "Lib/tkinter/colorchooser.py",
+          "sha256": "1224241dcfb4ec6aff3cafc66adeb2b2a3759397a28693173915458c50040143",
+          "start": 3062473,
+          "tokens": 1198,
+          "bytes": 2660
+        },
+        {
+          "path": "Lib/tkinter/dnd.py",
+          "sha256": "542b804b243b502b5525a8b1f04a02a120b1db4e3599f5c7865e60693ed3672a",
+          "start": 3063671,
+          "tokens": 4776,
+          "bytes": 11644
+        },
+        {
+          "path": "Lib/tkinter/filedialog.py",
+          "sha256": "d75c1eb4131db658b8622acffd8262ecbd7337425c799ea3be8d605ea6be7b94",
+          "start": 3068447,
+          "tokens": 6581,
+          "bytes": 14939
+        },
+        {
+          "path": "Lib/tkinter/font.py",
+          "sha256": "a73482badacc4a69ff7fae9445793a4d858212fdef103360a478bbfd6ed2f496",
+          "start": 3075028,
+          "tokens": 2947,
+          "bytes": 7000
+        },
+        {
+          "path": "Lib/tkinter/simpledialog.py",
+          "sha256": "e836cd284580a71c37b4bbb93e2a1eda31101f0bb5a11aa3c608c9dc1263c3a8",
+          "start": 3077975,
+          "tokens": 5167,
+          "bytes": 11749
+        },
+        {
+          "path": "Lib/tkinter/ttk.py",
+          "sha256": "2fca20214234a0c56bea6c16ebe73528c02371b2b13e64dd17098c95ab5f31b1",
+          "start": 3083142,
+          "tokens": 23217,
+          "bytes": 56481
+        },
+        {
+          "path": "Lib/token.py",
+          "sha256": "1d2ab814992e6afbd6f1e5323edcddd681f65f7679ad1eb87fe1357a433a5bdf",
+          "start": 3106359,
+          "tokens": 1804,
+          "bytes": 2489
+        },
+        {
+          "path": "Lib/tokenize.py",
+          "sha256": "1369f7f9e57c722d1627333b705aabfaf943c24680920942e773fd4e1776be2e",
+          "start": 3108163,
+          "tokens": 9468,
+          "bytes": 21568
+        },
+        {
+          "path": "Lib/tomllib/_parser.py",
+          "sha256": "4579b04a7566452304781ccce37d3ebc1c36e810b058bdb1f33c0e51ddab0397",
+          "start": 3117631,
+          "tokens": 11410,
+          "bytes": 22631
+        },
+        {
+          "path": "Lib/tomllib/_re.py",
+          "sha256": "75b8e0e428594f6dca6bdcfd0c73977ddb52a4fc147dd80c5e78fc34ea25cbec",
+          "start": 3129041,
+          "tokens": 1768,
+          "bytes": 2943
+        },
+        {
+          "path": "Lib/trace.py",
+          "sha256": "323eb0614e59e1f70dd63ed93adf512825206980aebf9533311d9cb3ab87580f",
+          "start": 3130809,
+          "tokens": 11520,
+          "bytes": 29714
+        },
+        {
+          "path": "Lib/traceback.py",
+          "sha256": "10a9528cc0f580fb7ad58f627161aeaaa0950e049edda612c28d8e34553a22fe",
+          "start": 3142329,
+          "tokens": 24742,
+          "bytes": 65435
+        },
+        {
+          "path": "Lib/tracemalloc.py",
+          "sha256": "c2cc84a05b824df79840c98729a0e94ef8909b11c528a1b2c5a00aa436b97b25",
+          "start": 3167071,
+          "tokens": 6358,
+          "bytes": 18047
+        },
+        {
+          "path": "Lib/turtle.py",
+          "sha256": "e3f1739279a70af2574c20627abddd2052ed0c41db1a26ee63a6e0677e0e8f63",
+          "start": 3173429,
+          "tokens": 58481,
+          "bytes": 145215
+        },
+        {
+          "path": "Lib/types.py",
+          "sha256": "74516af714d270b59d67e5ae5e60a02cb4ff32ecdd373e165ad1d780fbfd2c5d",
+          "start": 3231910,
+          "tokens": 4532,
+          "bytes": 11207
+        },
+        {
+          "path": "Lib/typing.py",
+          "sha256": "b73770ed2e40b88c864efb79ed1bfd1ebdc9337ff832b3ee612ab9d7a417532e",
+          "start": 3236442,
+          "tokens": 52408,
+          "bytes": 132718
+        },
+        {
+          "path": "Lib/unittest/__init__.py",
+          "sha256": "7c22ee0c503b75aba5221e3e8189f9bf4632f85a43315ff841ec9d26a68e3551",
+          "start": 3288850,
+          "tokens": 1436,
+          "bytes": 3223
+        },
+        {
+          "path": "Lib/unittest/_log.py",
+          "sha256": "905672317ab26c656c600defce25d477728068f597f00a7f94e22e8128c323b9",
+          "start": 3290286,
+          "tokens": 969,
+          "bytes": 2746
+        },
+        {
+          "path": "Lib/unittest/case.py",
+          "sha256": "ce2499ee6f34a9e6e24f11ae1e2f02e71a3529cca03d5488f0bdcfea8d5d8481",
+          "start": 3291255,
+          "tokens": 21767,
+          "bytes": 58363
+        },
+        {
+          "path": "Lib/unittest/main.py",
+          "sha256": "c0babf6e6b04d732165d95f91af3da24c0b28abe21a241db309abc3b6223e5d7",
+          "start": 3313022,
+          "tokens": 4374,
+          "bytes": 11632
+        },
+        {
+          "path": "Lib/unittest/result.py",
+          "sha256": "5db286bdd3821d64150377e554d7edbdd58db7bb8b950772f977e9ec1d535617",
+          "start": 3317396,
+          "tokens": 3420,
+          "bytes": 9130
+        },
+        {
+          "path": "Lib/unittest/runner.py",
+          "sha256": "76d9beb9c21d0d367a1b040a921ad43f90b7971fcc8cacfccd6f9760bedf1ce2",
+          "start": 3320816,
+          "tokens": 3741,
+          "bytes": 10368
+        },
+        {
+          "path": "Lib/unittest/signals.py",
+          "sha256": "f8286e818ca56e10e03745bc056cdfd31147678f9a1dc8cb6b0fe96ef9a4362a",
+          "start": 3324557,
+          "tokens": 815,
+          "bytes": 2403
+        },
+        {
+          "path": "Lib/unittest/suite.py",
+          "sha256": "ed2da92bc9f97c53403ee2d3d12cc53b16a96e85d596ebc887b5a93458f3f6bc",
+          "start": 3325372,
+          "tokens": 4198,
+          "bytes": 13512
+        },
+        {
+          "path": "Lib/unittest/util.py",
+          "sha256": "fdcc640c3505d16deab9c32eae7c3f5f67c3b5e81c563dc6698fa7fcf403854d",
+          "start": 3329570,
+          "tokens": 2287,
+          "bytes": 5215
+        },
+        {
+          "path": "Lib/urllib/parse.py",
+          "sha256": "e6af7f475262f1de335bb2e41e26adb94d6103977cf5fe1ddc430dc6a3b1623f",
+          "start": 3331857,
+          "tokens": 20266,
+          "bytes": 45676
+        },
+        {
+          "path": "Lib/urllib/request.py",
+          "sha256": "7353b9d47f51fa495839328f79c4f24bc1feaea70f7c3377c521159db34fa1aa",
+          "start": 3352123,
+          "tokens": 39759,
+          "bytes": 102260
+        },
+        {
+          "path": "Lib/urllib/response.py",
+          "sha256": "7e6c3b6d7a95f0d74f5968f51a87adae8a51bf42390cdfec98c7a99203e7bb76",
+          "start": 3391882,
+          "tokens": 899,
+          "bytes": 2361
+        },
+        {
+          "path": "Lib/urllib/robotparser.py",
+          "sha256": "644cc6d2b09948e8782cb1e7dea3bb39a2d83932c67e7a8eae65a711318c002c",
+          "start": 3392781,
+          "tokens": 3733,
+          "bytes": 9468
+        },
+        {
+          "path": "Lib/uuid.py",
+          "sha256": "691ddd2e6e471a01736c6a43bed7f193bbe4dde8e8a02dac47b061a06cfc8686",
+          "start": 3396514,
+          "tokens": 12685,
+          "bytes": 29141
+        },
+        {
+          "path": "Lib/venv/__init__.py",
+          "sha256": "f81321cf6a81493c94dc92921b1de3bb7cdcdf5f4530d5973f129885173b9a70",
+          "start": 3409199,
+          "tokens": 10702,
+          "bytes": 30482
+        },
+        {
+          "path": "Lib/warnings.py",
+          "sha256": "5cc9b8e41a54e5bad7b09b11116d7d9f4dc3f442ecd80305ead48f9c51b90846",
+          "start": 3419901,
+          "tokens": 10322,
+          "bytes": 26938
+        },
+        {
+          "path": "Lib/wave.py",
+          "sha256": "8939d69fc655cd3eabedfc1684f09c43942e08bcf82fb91f64b8b0b8651d37b5",
+          "start": 3430223,
+          "tokens": 8896,
+          "bytes": 23236
+        },
+        {
+          "path": "Lib/webbrowser.py",
+          "sha256": "bf81f59cb89d98896cad2575d37df77eafdd9e602a51be8b5370b107de3458fb",
+          "start": 3439119,
+          "tokens": 9521,
+          "bytes": 24285
+        },
+        {
+          "path": "Lib/wsgiref/handlers.py",
+          "sha256": "b4ed08869ab79d7c17065993875cdc6eb1b2a0b3645b74325bc0aab44e97cfc5",
+          "start": 3448640,
+          "tokens": 8617,
+          "bytes": 21664
+        },
+        {
+          "path": "Lib/wsgiref/headers.py",
+          "sha256": "0fbf95a47d8e4c0d831fd52312ec43076cbf503c190269876f170a5cf5585fb9",
+          "start": 3457257,
+          "tokens": 2515,
+          "bytes": 6766
+        },
+        {
+          "path": "Lib/wsgiref/simple_server.py",
+          "sha256": "d6b820a6addc837717989064565d5be0c18af67337700ad48b317825eb4a13d8",
+          "start": 3459772,
+          "tokens": 2128,
+          "bytes": 5052
+        },
+        {
+          "path": "Lib/wsgiref/util.py",
+          "sha256": "c38778f289f859523d703f8fcf9dd56647448c235dda439c17b32c33b0222f28",
+          "start": 3461900,
+          "tokens": 2310,
+          "bytes": 5489
+        },
+        {
+          "path": "Lib/wsgiref/validate.py",
+          "sha256": "4132f87dcf11a332f6ec5b051e68e59ff493dd6fdcc4f716ea72373734977a0a",
+          "start": 3464210,
+          "tokens": 6641,
+          "bytes": 15036
+        },
+        {
+          "path": "Lib/xml/dom/__init__.py",
+          "sha256": "b415a6f3d3663c3ac332ee4a0f4213eadad9281508dc97410e258a03633b063a",
+          "start": 3470851,
+          "tokens": 2244,
+          "bytes": 4019
+        },
+        {
+          "path": "Lib/xml/dom/pulldom.py",
+          "sha256": "614b88673d496a360e6b10efe8d733c7c0826fb214470ff12f24a1e597699870",
+          "start": 3473095,
+          "tokens": 4425,
+          "bytes": 11637
+        },
+        {
+          "path": "Lib/xml/dom/xmlbuilder.py",
+          "sha256": "26883dc30a461cb6a3583bd79d363858059569c04e94e3787d4d028f5fab7354",
+          "start": 3477520,
+          "tokens": 5642,
+          "bytes": 12420
+        },
+        {
+          "path": "Lib/xml/etree/ElementInclude.py",
+          "sha256": "8e10c99668216701224831c82f13b36d29cd408554c19e34d290c351595df4ce",
+          "start": 3483162,
+          "tokens": 2830,
+          "bytes": 6952
+        },
+        {
+          "path": "Lib/xml/etree/ElementPath.py",
+          "sha256": "ae8a80a8b51567b4f0965481682705e70c73dd6bfa145283f630d6833f1b4975",
+          "start": 3485992,
+          "tokens": 5859,
+          "bytes": 13997
+        },
+        {
+          "path": "Lib/xml/etree/ElementTree.py",
+          "sha256": "62d0e5df5e13b36beadaa3f8c16fbcc883d236d317b0c318e8dfd85c096612c6",
+          "start": 3491851,
+          "tokens": 28736,
+          "bytes": 74309
+        },
+        {
+          "path": "Lib/xml/sax/__init__.py",
+          "sha256": "2f949d27b9eda6284482b43f4c202830fb35ea94f4101d70452119d3210bdbe0",
+          "start": 3520587,
+          "tokens": 1275,
+          "bytes": 3238
+        },
+        {
+          "path": "Lib/xml/sax/_exceptions.py",
+          "sha256": "26564d5742496196d17a4a0ee135d28f652ec81742cf2fa4bff83e64323578ac",
+          "start": 3521862,
+          "tokens": 1800,
+          "bytes": 4699
+        },
+        {
+          "path": "Lib/xml/sax/expatreader.py",
+          "sha256": "5b6750ae591cffa303b20f092b13409a92df5ee1c403adac08dd5320eafee0be",
+          "start": 3523662,
+          "tokens": 6287,
+          "bytes": 16034
+        },
+        {
+          "path": "Lib/xml/sax/handler.py",
+          "sha256": "64c7aae49f1dd382a7b9012610307bfa1d43a14a5dc09a5c8da30903f6805c3d",
+          "start": 3529949,
+          "tokens": 6063,
+          "bytes": 15617
+        },
+        {
+          "path": "Lib/xml/sax/saxutils.py",
+          "sha256": "3fe2cdb6386e0c4d42d37c657bbecb78b69c57aedb1610dbd8bf4043944130ab",
+          "start": 3536012,
+          "tokens": 4689,
+          "bytes": 12255
+        },
+        {
+          "path": "Lib/xml/sax/xmlreader.py",
+          "sha256": "0962c8d64ac8b03148d4ae62a531f544c4fd1be2116c6f4a53b480cff463dbba",
+          "start": 3540701,
+          "tokens": 4964,
+          "bytes": 12624
+        },
+        {
+          "path": "Lib/xmlrpc/client.py",
+          "sha256": "5e1fb646dc5841bc490e9c036197d0cc7e4a05b6a83a4b65725972d08928efbd",
+          "start": 3545665,
+          "tokens": 21084,
+          "bytes": 48561
+        },
+        {
+          "path": "Lib/zipapp.py",
+          "sha256": "f50867bf8d2911302a3e9969804001be5b0cff849d69a9809474c835b60c8998",
+          "start": 3566749,
+          "tokens": 3232,
+          "bytes": 7584
+        },
+        {
+          "path": "Lib/zipfile/__init__.py",
+          "sha256": "8dc6352b3c366d2cc4a4ed8bb2053149218a48a543a1f83f1400aceed47e636e",
+          "start": 3569981,
+          "tokens": 34953,
+          "bytes": 88751
+        },
+        {
+          "path": "Lib/zipfile/_path/__init__.py",
+          "sha256": "efa1ed96458cf7eaded00cda0d585f5f8519ef52cfd3ec58662c0724b60facaa",
+          "start": 3604934,
+          "tokens": 5161,
+          "bytes": 11789
+        },
+        {
+          "path": "Lib/zipimport.py",
+          "sha256": "ec9f157ff6d4ebd26a6fd1715247578068b5af2799d07ecf06f2b531a5605e13",
+          "start": 3610095,
+          "tokens": 12642,
+          "bytes": 32890
+        },
+        {
+          "path": "Lib/zoneinfo/_common.py",
+          "sha256": "67deaf0ba41aa4865e007297677207485a89b75629eea0ee5c472be8a3e83bf6",
+          "start": 3622737,
+          "tokens": 2524,
+          "bytes": 5294
+        },
+        {
+          "path": "Lib/zoneinfo/_tzpath.py",
+          "sha256": "5dc473af6f6ae35e5531cc9705a1e4923aa07e7d35f6b4c275b90c6a3c2591c4",
+          "start": 3625261,
+          "tokens": 2417,
+          "bytes": 5388
+        },
+        {
+          "path": "Lib/zoneinfo/_zoneinfo.py",
+          "sha256": "ebb9b679519a23252eb90541003a2fdbb3f2d7bc36713fd70672baa575dcdcb6",
+          "start": 3627678,
+          "tokens": 10894,
+          "bytes": 24674
+        }
+      ]
+    },
+    "code-dev": {
+      "sha256": "d81eac08afd9178f09845bc2463a025216726aaf27d76114b789813dbdf5fa2d",
+      "tokens": 372502,
+      "files": [
+        {
+          "path": "Lib/_android_support.py",
+          "sha256": "2010868fba48f4c92a317e807e34e3a0bd6d383a68f95a07152ad91ed6651636",
+          "start": 0,
+          "tokens": 3430,
+          "bytes": 6895
+        },
+        {
+          "path": "Lib/_collections_abc.py",
+          "sha256": "2cfe340c4cf54077f054cd366a2c7a515e9ee8da7d8b3fa071251f280034756d",
+          "start": 3430,
+          "tokens": 12606,
+          "bytes": 32264
+        },
+        {
+          "path": "Lib/_pyrepl/completing_reader.py",
+          "sha256": "8cb06da6e9bd16653c7b79da72301cd4c8cde2faaafdfe1b49efd606c3b0badd",
+          "start": 16036,
+          "tokens": 5118,
+          "bytes": 10050
+        },
+        {
+          "path": "Lib/_pyrepl/reader.py",
+          "sha256": "8e8909f2c00adbc53f6889e022f832cab09989bfdc8993eaa4fef696f3cb4bbf",
+          "start": 21154,
+          "tokens": 14099,
+          "bytes": 29101
+        },
+        {
+          "path": "Lib/_pyrepl/readline.py",
+          "sha256": "c2302e702c1eb57c3daa8d315b0fe3046d0b50079d699d8d8bf9871b6c1b5b84",
+          "start": 35253,
+          "tokens": 10567,
+          "bytes": 20250
+        },
+        {
+          "path": "Lib/_pyrepl/windows_console.py",
+          "sha256": "3614320c0e639e13989dd662089fc8485664b8a73ed0c87e813b038a6d96abf1",
+          "start": 45820,
+          "tokens": 9942,
+          "bytes": 18957
+        },
+        {
+          "path": "Lib/asyncio/proactor_events.py",
+          "sha256": "bf5db8a08001a7e919944bc67c32099bf6d6bfaed9315f392b1acb35cfb3ffe2",
+          "start": 55762,
+          "tokens": 12872,
+          "bytes": 33495
+        },
+        {
+          "path": "Lib/asyncio/sslproto.py",
+          "sha256": "b33d2f13fc373b7220402c4358dc96c770cea14489f5570b49774b37f9ac052f",
+          "start": 68634,
+          "tokens": 15503,
+          "bytes": 31869
+        },
+        {
+          "path": "Lib/asyncio/taskgroups.py",
+          "sha256": "393b513584475ef6607a62d6951730a36c641bc8020d62694494a6099a971368",
+          "start": 84137,
+          "tokens": 3998,
+          "bytes": 10049
+        },
+        {
+          "path": "Lib/asyncio/windows_utils.py",
+          "sha256": "e6fcffefa2521666bc2aed0f5caf8e862c1c1014ad12d2ab5fbce09c2df9c6f0",
+          "start": 88135,
+          "tokens": 2361,
+          "bytes": 5060
+        },
+        {
+          "path": "Lib/calendar.py",
+          "sha256": "519c59b7a52e45f9c8056ed8cc8cede5be4bfa16d2179c1db1b01688ac1935b3",
+          "start": 90496,
+          "tokens": 12942,
+          "bytes": 26077
+        },
+        {
+          "path": "Lib/codecs.py",
+          "sha256": "514b00fe93120b4face4508351aa9f1246ecc808c4da3e599dfee7430fe459f9",
+          "start": 103438,
+          "tokens": 14466,
+          "bytes": 36928
+        },
+        {
+          "path": "Lib/colorsys.py",
+          "sha256": "65e3dfbf7bad61d4d7d7731a69dd7e75a347fd350d91327a51010a94e6fd2f1d",
+          "start": 117904,
+          "tokens": 2861,
+          "bytes": 4062
+        },
+        {
+          "path": "Lib/csv.py",
+          "sha256": "bd242c88ac4fd905cc64121e6fc9714c32b9e6031f52a03296aa8d28b32903df",
+          "start": 120765,
+          "tokens": 8641,
+          "bytes": 19178
+        },
+        {
+          "path": "Lib/ctypes/__init__.py",
+          "sha256": "f09e342b0b32f979275ca571578c8bae6776e5c4f7ea3eab0907bc59e81f55be",
+          "start": 129406,
+          "tokens": 9816,
+          "bytes": 18782
+        },
+        {
+          "path": "Lib/email/mime/audio.py",
+          "sha256": "542038f257c2111cf9c74c2be89e417c05400922128c504dde9dafbccb7352b5",
+          "start": 139222,
+          "tokens": 1365,
+          "bytes": 3004
+        },
+        {
+          "path": "Lib/encodings/cp1254.py",
+          "sha256": "06517ec2f74f1c6562d0a1a500c48ba43f2e6e9d0c3d28356d747f274f1a4c8d",
+          "start": 140587,
+          "tokens": 5727,
+          "bytes": 13502
+        },
+        {
+          "path": "Lib/encodings/cp720.py",
+          "sha256": "395496001271b92efe5df07fc0ae7c3410d1dd2bdfebbd3e4d8e806c8166beb0",
+          "start": 146314,
+          "tokens": 5846,
+          "bytes": 13686
+        },
+        {
+          "path": "Lib/encodings/cp856.py",
+          "sha256": "2e52ec5cb1eafa6739b5569b0b98ee89df5f7358b84ccdc8da64e86f017d359f",
+          "start": 152160,
+          "tokens": 5419,
+          "bytes": 12423
+        },
+        {
+          "path": "Lib/encodings/cp869.py",
+          "sha256": "52582d9fb769b24eac7154f18d7dae856588297d6da98f37fb5efd8da883826d",
+          "start": 157579,
+          "tokens": 13320,
+          "bytes": 32965
+        },
+        {
+          "path": "Lib/encodings/iso8859_5.py",
+          "sha256": "9961d96cc7b9fdf011ebcaaeaeca7b50b8670fadbd7b75fde66192f8c1f68f30",
+          "start": 170899,
+          "tokens": 5596,
+          "bytes": 13015
+        },
+        {
+          "path": "Lib/encodings/koi8_t.py",
+          "sha256": "9c9043814abdbe7dc39ff98f3857d5d110a84c978ad2304158d810a4e9eacef1",
+          "start": 176495,
+          "tokens": 5614,
+          "bytes": 13193
+        },
+        {
+          "path": "Lib/encodings/tis_620.py",
+          "sha256": "647c4719e2c1a7375105e15a89b377c66f6b699977dcabbb71d923a4607b7902",
+          "start": 182109,
+          "tokens": 5939,
+          "bytes": 12300
+        },
+        {
+          "path": "Lib/http/client.py",
+          "sha256": "a34fb28ab2cf55ed3a6a4ee4d78fc235d69f004afba7a6d3308d5bcb30f17dcc",
+          "start": 188048,
+          "tokens": 24377,
+          "bytes": 57304
+        },
+        {
+          "path": "Lib/importlib/resources/readers.py",
+          "sha256": "f64855ffaa44f6c21ffc49e77b8cbfeeca37183bf7f7d3aecb30cb079ab45939",
+          "start": 212425,
+          "tokens": 2558,
+          "bytes": 6243
+        },
+        {
+          "path": "Lib/importlib/util.py",
+          "sha256": "47eed68cfc84cdb4950edc092fc1a81abf37b47cadd6ff68d3460b1c9f536e9b",
+          "start": 214983,
+          "tokens": 4301,
+          "bytes": 11199
+        },
+        {
+          "path": "Lib/json/__init__.py",
+          "sha256": "d5d41e2c29049515d295d81a6d40b4890fbec8d8482cfb401630f8ef2f77e4d5",
+          "start": 219284,
+          "tokens": 6104,
+          "bytes": 14020
+        },
+        {
+          "path": "Lib/linecache.py",
+          "sha256": "3a82129c1fb31e6cbb531553a8defb39557564623e2df590576cd53cdf4dade6",
+          "start": 225388,
+          "tokens": 2330,
+          "bytes": 6418
+        },
+        {
+          "path": "Lib/multiprocessing/connection.py",
+          "sha256": "50ea64c38420db7674b1a50f6cef6624dea9d25716ef1441403451cbe78c2a2e",
+          "start": 227718,
+          "tokens": 18277,
+          "bytes": 41952
+        },
+        {
+          "path": "Lib/multiprocessing/shared_memory.py",
+          "sha256": "e3116b9fe38affda4eda2819ca99d44c84c4a1ccbd137a41929fe728e952079d",
+          "start": 245995,
+          "tokens": 8223,
+          "bytes": 18911
+        },
+        {
+          "path": "Lib/re/_constants.py",
+          "sha256": "1dbe236d34fa934e3e7172ba9d6b0dcfab338ecf7717f370f1fd4a9d24b2ecdb",
+          "start": 254218,
+          "tokens": 3918,
+          "bytes": 5939
+        },
+        {
+          "path": "Lib/sched.py",
+          "sha256": "56588f00a68ef953014f41baf36e0dbb7ed7793f8aa883ebcb1a8bd3787c06a6",
+          "start": 258136,
+          "tokens": 2383,
+          "bytes": 6351
+        },
+        {
+          "path": "Lib/sqlite3/__init__.py",
+          "sha256": "6e956d2166e24ccf36fef21ad63d06a5dd8f7b674aca6c81ea91eacca6b85b01",
+          "start": 260519,
+          "tokens": 1186,
+          "bytes": 2501
+        },
+        {
+          "path": "Lib/stringprep.py",
+          "sha256": "60b6c83581093029312efb6670b11c540090b3f78bcf72264467b494f02f21a5",
+          "start": 261705,
+          "tokens": 11582,
+          "bytes": 12917
+        },
+        {
+          "path": "Lib/threading.py",
+          "sha256": "dbc5f71103224bac1b650da8c3c306a44a1963315bcdbd9bee8e3421f42fff00",
+          "start": 273287,
+          "tokens": 22617,
+          "bytes": 55167
+        },
+        {
+          "path": "Lib/tkinter/messagebox.py",
+          "sha256": "cdbf655c66778a19f0e25754a5f198a850c8bd958ce651e8fe4b2b52ad7f9c63",
+          "start": 295904,
+          "tokens": 2115,
+          "bytes": 3861
+        },
+        {
+          "path": "Lib/unittest/loader.py",
+          "sha256": "4152a83f4b7cec128d19d6d2399c839e27b81b302ce7f8af01f81c59ccef927e",
+          "start": 298019,
+          "tokens": 8238,
+          "bytes": 19341
+        },
+        {
+          "path": "Lib/unittest/mock.py",
+          "sha256": "7c6b6c92b11243ebe8e93e0230be077b83224ccf0030228c0aa45d1db5613811",
+          "start": 306257,
+          "tokens": 50360,
+          "bytes": 110861
+        },
+        {
+          "path": "Lib/urllib/error.py",
+          "sha256": "d12b3cc66af3f42a8ebe63e1c91d24f92c6237b6a93a3702938dffabd812d77b",
+          "start": 356617,
+          "tokens": 912,
+          "bytes": 2415
+        },
+        {
+          "path": "Lib/xmlrpc/server.py",
+          "sha256": "6781c25a6224b8bafe13050d26456c8a8b480c96e7974bcf60d4deb0c4ad454c",
+          "start": 357529,
+          "tokens": 14973,
+          "bytes": 36822
+        }
+      ]
+    },
+    "code-test": {
+      "sha256": "0d3293d9ba1d15a8a26b4c0094c7924144f4958459542b033eb295e8a21643d5",
+      "tokens": 256209,
+      "files": [
+        {
+          "path": "Lib/_aix_support.py",
+          "sha256": "0982f187c62fbfc1e8d368c8eb4104b56df71009a6b2823565a699e7b4cd945c",
+          "start": 0,
+          "tokens": 2316,
+          "bytes": 4021
+        },
+        {
+          "path": "Lib/_py_abc.py",
+          "sha256": "f9c6fe3dd9b51bd7d93f867356e9d362600c924febfd903ee1c6e298860dca92",
+          "start": 2316,
+          "tokens": 2570,
+          "bytes": 6189
+        },
+        {
+          "path": "Lib/_pyio.py",
+          "sha256": "78c4b0f5b6af5c2b04fbe3b496e7ab04770db72a54ad42a399ac0168774a522e",
+          "start": 4886,
+          "tokens": 38269,
+          "bytes": 93286
+        },
+        {
+          "path": "Lib/asyncio/runners.py",
+          "sha256": "739e0ecbb335cfec821a39f9e225583b5911bb6e3894ef93782005f852c54263",
+          "start": 43155,
+          "tokens": 2982,
+          "bytes": 7230
+        },
+        {
+          "path": "Lib/asyncio/streams.py",
+          "sha256": "d1753bc21667afe914390623be181ebb31776845d7c7f2f50805cae972f0189b",
+          "start": 46137,
+          "tokens": 11028,
+          "bytes": 28481
+        },
+        {
+          "path": "Lib/asyncio/timeouts.py",
+          "sha256": "c0ab9937b1c126a5a45fb1657784e1e0d73e6e3803cfaa0f7423ec0ee1c46ec3",
+          "start": 57165,
+          "tokens": 2603,
+          "bytes": 6062
+        },
+        {
+          "path": "Lib/cProfile.py",
+          "sha256": "7834ef85dff0d2563a968da9d1a61d9c36687820b47a557fcb8ad577b71aef52",
+          "start": 59768,
+          "tokens": 2722,
+          "bytes": 6624
+        },
+        {
+          "path": "Lib/code.py",
+          "sha256": "1371e4981b63a8fdde675b8d60362fca8a79c677c1c93d84158d9ec1feb0cfd7",
+          "start": 62490,
+          "tokens": 4728,
+          "bytes": 13170
+        },
+        {
+          "path": "Lib/codeop.py",
+          "sha256": "ad13dfbb20a67e3cf82a8dd70f425559fbadf7c740208feb400635ee19b9745e",
+          "start": 67218,
+          "tokens": 2302,
+          "bytes": 5828
+        },
+        {
+          "path": "Lib/email/_parseaddr.py",
+          "sha256": "83c6229ce2dff4d1fd1176eae8c6993a5fbea45558f4a6450f41e816e23524e3",
+          "start": 69520,
+          "tokens": 8793,
+          "bytes": 17895
+        },
+        {
+          "path": "Lib/email/generator.py",
+          "sha256": "e5b7a15b4ae8208991d3ed8358c0a4482f727d393285dafeb2a0d77df9ee627e",
+          "start": 78313,
+          "tokens": 8399,
+          "bytes": 20815
+        },
+        {
+          "path": "Lib/email/headerregistry.py",
+          "sha256": "fada56c25b6a457c6a62af43f9f929bbc29424103ce65f40f114adb4fdf3d39f",
+          "start": 86712,
+          "tokens": 8773,
+          "bytes": 20819
+        },
+        {
+          "path": "Lib/encodings/cp1251.py",
+          "sha256": "d57f8cfa34494c5acb6692ddb31f616ae2dd89a075d2af6d36b0b7ec2ffe7af1",
+          "start": 95485,
+          "tokens": 5680,
+          "bytes": 13361
+        },
+        {
+          "path": "Lib/encodings/cp1256.py",
+          "sha256": "ad3768ac2fef2a646b3301c20af705f4d4a1544f22fa8a84241bada27ab84133",
+          "start": 101165,
+          "tokens": 5800,
+          "bytes": 12814
+        },
+        {
+          "path": "Lib/encodings/cp857.py",
+          "sha256": "8d1b769058bfccdb3c6c70c49a104f5081a2fcc9fad68f7b5eb3e4f67f0b33da",
+          "start": 106965,
+          "tokens": 13147,
+          "bytes": 33908
+        },
+        {
+          "path": "Lib/gettext.py",
+          "sha256": "69fc9d5be6762a2d8ab7aff924e34c0655a54df143f92691232ac47564aea2e3",
+          "start": 120112,
+          "tokens": 10129,
+          "bytes": 21534
+        },
+        {
+          "path": "Lib/importlib/__init__.py",
+          "sha256": "72b07de4133a7e39b2f6a7920465669aa04626f217e800779587bc0713fe002e",
+          "start": 130241,
+          "tokens": 1835,
+          "bytes": 4767
+        },
+        {
+          "path": "Lib/modulefinder.py",
+          "sha256": "5447268e1fe922d334f59e2f370dae0130ab2b9eff48ca7bd71c4ec544443c8b",
+          "start": 132076,
+          "tokens": 10563,
+          "bytes": 23792
+        },
+        {
+          "path": "Lib/multiprocessing/process.py",
+          "sha256": "d3ea72a38a60590dbcd94772aa20cd257fdbdde8120d0198cbc2df3397255b3d",
+          "start": 142639,
+          "tokens": 5087,
+          "bytes": 12055
+        },
+        {
+          "path": "Lib/os.py",
+          "sha256": "cf83304364b417fd2bd89a99247d4122a70f0696a7a0e932df3856692cf43623",
+          "start": 147726,
+          "tokens": 17815,
+          "bytes": 41554
+        },
+        {
+          "path": "Lib/re/__init__.py",
+          "sha256": "dbe158a677c6aaacf717ea2abc23c56233453d38024aef75b7c3d93612cabb93",
+          "start": 165541,
+          "tokens": 7415,
+          "bytes": 17876
+        },
+        {
+          "path": "Lib/signal.py",
+          "sha256": "0363c964c90ac0b3e515de5749205e6e6454051a1211058375d84d91eab6071a",
+          "start": 172956,
+          "tokens": 1269,
+          "bytes": 2495
+        },
+        {
+          "path": "Lib/sysconfig/__init__.py",
+          "sha256": "a3191b265ff7dd2561378492bb8843bd704329949f29a21a6419cbdabf9c696e",
+          "start": 174225,
+          "tokens": 14758,
+          "bytes": 26717
+        },
+        {
+          "path": "Lib/unittest/async_case.py",
+          "sha256": "e16c1debc359b0bc1f15c0ab40a0a3ca8391ec367064e2aaabb60cbf0a02e8d0",
+          "start": 188983,
+          "tokens": 2460,
+          "bytes": 5630
+        },
+        {
+          "path": "Lib/weakref.py",
+          "sha256": "56f8d313fb74019e53eb9287400702fbce788b7fe30e097b0b6e06296f3f080c",
+          "start": 191443,
+          "tokens": 8180,
+          "bytes": 21513
+        },
+        {
+          "path": "Lib/xml/dom/domreg.py",
+          "sha256": "826b02a803930834b96b1086cbee7db1d21c684f65dd3073706dc7bb5ba1a3e8",
+          "start": 199623,
+          "tokens": 1456,
+          "bytes": 3451
+        },
+        {
+          "path": "Lib/xml/dom/expatbuilder.py",
+          "sha256": "80598dbc5970feaa36ea2b7549e3e76dd018fb80cf79e4a5e27e9e71af60c82c",
+          "start": 201079,
+          "tokens": 17863,
+          "bytes": 35693
+        },
+        {
+          "path": "Lib/xml/dom/minicompat.py",
+          "sha256": "42974c4c67803dfe80b016ff8aeea0d1e5c751703ab3aec5be765f4e534367be",
+          "start": 218942,
+          "tokens": 1415,
+          "bytes": 3367
+        },
+        {
+          "path": "Lib/xml/dom/minidom.py",
+          "sha256": "73ea6dd9d643638d90067f6834384ee3b60df5ddb4252aa493cfff4c3e987e06",
+          "start": 220357,
+          "tokens": 34211,
+          "bytes": 68614
+        },
+        {
+          "path": "Lib/zipfile/_path/glob.py",
+          "sha256": "c8f8c67c7c1c271527d1f95dec8f8af994127d3689041a22982232814d52650c",
+          "start": 254568,
+          "tokens": 1641,
+          "bytes": 3315
+        }
+      ]
+    }
+  }
+}

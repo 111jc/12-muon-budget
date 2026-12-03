@@ -1,0 +1,122 @@
+{
+  "panel": {
+    "docs": {
+      "excluded": [
+        "Doc/library/asyncio-eventloop.rst",
+        "Doc/library/configparser.rst",
+        "Doc/library/dis.rst",
+        "Doc/library/functools.rst",
+        "Doc/library/optparse.rst",
+        "Doc/library/pprint.rst",
+        "Doc/library/shutil.rst",
+        "Doc/library/stdtypes.rst",
+        "Doc/reference/introduction.rst"
+      ],
+      "remaining": 19
+    },
+    "code": {
+      "excluded": [
+        "Lib/_pyio.py",
+        "Lib/asyncio/streams.py",
+        "Lib/asyncio/timeouts.py",
+        "Lib/email/_parseaddr.py",
+        "Lib/email/generator.py",
+        "Lib/email/headerregistry.py",
+        "Lib/encodings/cp857.py",
+        "Lib/modulefinder.py",
+        "Lib/re/__init__.py",
+        "Lib/signal.py",
+        "Lib/sysconfig/__init__.py",
+        "Lib/xml/dom/minidom.py"
+      ],
+      "remaining": 18
+    }
+  },
+  "results": [
+    {
+      "domain": "docs",
+      "ref": "fixed5",
+      "joint_nll": 4.7902941306432085,
+      "reference_nll": 4.787131508191426,
+      "nll_delta": 0.0031626224517822266,
+      "nll_lo": -0.00589853148470223,
+      "nll_hi": 0.012223776388266683,
+      "nll_pass": true,
+      "hits": 3,
+      "time_delta": -0.11074393333304518,
+      "time_lo": -0.2750992429329086,
+      "time_hi": 0.053611376266818236,
+      "pct": -2.466712018143191,
+      "pct_lo": -5.402321545852196,
+      "pct_hi": 0.4688975095658141,
+      "joint_hit_s": 4.255637266663446,
+      "reference_hit_s": 4.366381199996492,
+      "discovery_s": 586.8743583999603,
+      "from_scratch_joint_s": 600.2625545666282
+    },
+    {
+      "domain": "docs",
+      "ref": "cubic5",
+      "joint_nll": 4.7902941306432085,
+      "reference_nll": 4.754789392153422,
+      "nll_delta": 0.03550473848978678,
+      "nll_lo": -0.11988523850280933,
+      "nll_hi": 0.19089471548238288,
+      "nll_pass": false,
+      "hits": 3,
+      "time_delta": 0.6222641666633232,
+      "time_lo": -0.8391858338871575,
+      "time_hi": 2.0837141672138038,
+      "pct": 17.83898681991532,
+      "pct_lo": -26.22493607687702,
+      "pct_hi": 61.90290971670766,
+      "joint_hit_s": 4.255637266663446,
+      "reference_hit_s": 3.633373100000123,
+      "discovery_s": 586.8743583999603,
+      "from_scratch_joint_s": 600.2625545666282
+    },
+    {
+      "domain": "code",
+      "ref": "fixed5",
+      "joint_nll": 4.57751202583313,
+      "reference_nll": 4.569607059160869,
+      "nll_delta": 0.007904966672261557,
+      "nll_lo": 0.0014829939627219327,
+      "nll_hi": 0.014326939381801181,
+      "nll_pass": true,
+      "hits": 3,
+      "time_delta": -0.09190859999701691,
+      "time_lo": -0.32028731436802566,
+      "time_hi": 0.13647011437399187,
+      "pct": -2.3899722240642003,
+      "pct_lo": -8.885654117684455,
+      "pct_hi": 4.105709669556054,
+      "joint_hit_s": 3.844472766669545,
+      "reference_hit_s": 3.9363813666665615,
+      "discovery_s": 586.8743583999603,
+      "from_scratch_joint_s": 599.538155066611
+    },
+    {
+      "domain": "code",
+      "ref": "cubic5",
+      "joint_nll": 4.57751202583313,
+      "reference_nll": 4.631680369377136,
+      "nll_delta": -0.05416834354400635,
+      "nll_lo": -0.10674714216241549,
+      "nll_hi": -0.0015895449255972152,
+      "nll_pass": true,
+      "hits": 3,
+      "time_delta": 0.2763285000061539,
+      "time_lo": -0.1723212959834819,
+      "time_hi": 0.7249782959957897,
+      "pct": 7.443823522928088,
+      "pct_lo": -2.578232743498295,
+      "pct_hi": 17.46587978935447,
+      "joint_hit_s": 3.844472766669545,
+      "reference_hit_s": 3.5681442666633907,
+      "discovery_s": 586.8743583999603,
+      "from_scratch_joint_s": 599.538155066611
+    }
+  ],
+  "screen_s": 586.8743583999603
+}

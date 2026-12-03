@@ -1,0 +1,22 @@
+{
+  "registered_utc": "2026-12-02T11:56:45.795397+00:00",
+  "script_sha256": "8f5b390dfaa913cfe8917237c7326466302a718a12de79a598ba88c3050fe27a",
+  "motivation": "Both separate Q and K interventions met the two-domain endpoint criterion. Test the combination on new observations.",
+  "seeds": [
+    503,
+    601,
+    701
+  ],
+  "eval_seed": 35137,
+  "exclude": "Every source document touched by the original held-out evaluation panel, per domain.",
+  "candidates": [
+    "fixed5",
+    "joint Q+K four rounds",
+    "cubic5"
+  ],
+  "lr": "Frozen fixed-five and Cubic-5 development LRs; joint inherits fixed-five LR.",
+  "primary": "Joint minus fixed-five: endpoint NLL margin +0.03 and peak <=100 in both domains; one-sided t upper limits with Bonferroni across two domains. Timing requires all crossings and paired relative upper 95% limit <= -5%.",
+  "comparator": "Cubic-5 as descriptive cost/quality comparator.",
+  "target": "Unchanged original domain-specific development targets; 32 updates; evaluate every 4.",
+  "cost": "Report reusable fixed rule; no online sketches. If one new job had to discover these two projections by repeating the complete isolated screen, add all 66 screen runs and the local two-LR fixed5 tune. This is a fully charged scenario, not a marginal cost for users of the released rule."
+}

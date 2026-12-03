@@ -1,0 +1,6 @@
+# Install the matching CPU build of torch from download.pytorch.org, as in reproduce.ps1.
+torch==2.9.1
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.10.8
+pymupdf==1.26.7

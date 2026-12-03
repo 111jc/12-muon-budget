@@ -1,0 +1,191 @@
+{
+  "distinct_document_hashes": 717,
+  "domains": {
+    "docs": {
+      "eval_panels": [
+        {
+          "files": [
+            "Doc/library/asyncio-eventloop.rst",
+            "Doc/library/configparser.rst",
+            "Doc/library/dis.rst",
+            "Doc/library/functools.rst",
+            "Doc/library/optparse.rst",
+            "Doc/library/pprint.rst",
+            "Doc/library/shutil.rst",
+            "Doc/library/stdtypes.rst",
+            "Doc/reference/introduction.rst"
+          ],
+          "batch_digest": "1d9f639b7a32239f9455efc9893a8ca73ca579fb54bc94901dc5cfbab5cf1b87"
+        },
+        {
+          "files": [
+            "Doc/howto/functional.rst",
+            "Doc/howto/ipaddress.rst",
+            "Doc/library/_thread.rst",
+            "Doc/library/base64.rst",
+            "Doc/library/faulthandler.rst",
+            "Doc/library/heapq.rst",
+            "Doc/library/lzma.rst",
+            "Doc/library/tkinter.messagebox.rst",
+            "Doc/library/unittest.mock-examples.rst",
+            "Doc/tutorial/errors.rst",
+            "Doc/tutorial/inputoutput.rst",
+            "Doc/tutorial/stdlib.rst"
+          ],
+          "batch_digest": "9c9a8487b03ae12e298f09b5e0b0c144c07394289c1c33e491cad4e7ef5808a7"
+        },
+        {
+          "files": [
+            "Doc/library/__main__.rst",
+            "Doc/library/email.mime.rst",
+            "Doc/library/platform.rst",
+            "Doc/library/sys_path_init.rst",
+            "Doc/library/tomllib.rst",
+            "Doc/tutorial/appendix.rst"
+          ],
+          "batch_digest": "1fa8f1054905cd341dd2349bf69cff8b0d7d5acef26bc10a59caa3e708f08702"
+        }
+      ],
+      "checked_runs": {
+        "main": 33,
+        "QK": 9,
+        "strict": 6
+      },
+      "qualified_development_arms": [
+        "fixed5",
+        "fixed4",
+        "clip5",
+        "pe5",
+        "cubic5",
+        "a1",
+        "amo"
+      ],
+      "reference": "cubic5",
+      "adaptive_endpoint": [
+        0.015644232432047527,
+        -0.06395092602260687,
+        0.09523939088670193
+      ],
+      "adaptive_warm_pct": [
+        -4.255704717108259,
+        -32.38862218298516,
+        23.87721274876864
+      ],
+      "adaptive_cold_seconds": [
+        10.382647133345017,
+        9.500329182335227,
+        11.264965084354808
+      ],
+      "isolated_pass": [
+        "q",
+        "k",
+        "B0"
+      ],
+      "joint_NLL_differences": [
+        0.00015914440155029297,
+        0.0021071434020996094,
+        0.007221579551696777
+      ],
+      "joint_NLL_interval": [
+        0.0031626224517822266,
+        -0.005898531484702232,
+        0.012223776388266685
+      ],
+      "one_sided_sign_p": 0.125
+    },
+    "code": {
+      "eval_panels": [
+        {
+          "files": [
+            "Lib/_pyio.py",
+            "Lib/asyncio/streams.py",
+            "Lib/asyncio/timeouts.py",
+            "Lib/email/_parseaddr.py",
+            "Lib/email/generator.py",
+            "Lib/email/headerregistry.py",
+            "Lib/encodings/cp857.py",
+            "Lib/modulefinder.py",
+            "Lib/re/__init__.py",
+            "Lib/signal.py",
+            "Lib/sysconfig/__init__.py",
+            "Lib/xml/dom/minidom.py"
+          ],
+          "batch_digest": "1d1ba02d2687c2c9641fbc7718c9ade0b7fee95ca71203b1de5cf868244f77d2"
+        },
+        {
+          "files": [
+            "Lib/_py_abc.py",
+            "Lib/cProfile.py",
+            "Lib/encodings/cp1251.py",
+            "Lib/encodings/cp1256.py",
+            "Lib/gettext.py",
+            "Lib/importlib/__init__.py",
+            "Lib/multiprocessing/process.py",
+            "Lib/os.py",
+            "Lib/xml/dom/expatbuilder.py",
+            "Lib/xml/dom/minicompat.py"
+          ],
+          "batch_digest": "7093ab2061856679a24eec420a333900f7e8fc822e6d6f35e4dc9fbc7aa59e8f"
+        },
+        {
+          "files": [
+            "Lib/_aix_support.py",
+            "Lib/asyncio/runners.py",
+            "Lib/code.py",
+            "Lib/codeop.py",
+            "Lib/unittest/async_case.py",
+            "Lib/weakref.py",
+            "Lib/xml/dom/domreg.py",
+            "Lib/zipfile/_path/glob.py"
+          ],
+          "batch_digest": "0157105efc42ac7b286290139c1d6a2e78e39d97e43a916bd8b7df058f0a5a1b"
+        }
+      ],
+      "checked_runs": {
+        "main": 33,
+        "QK": 9,
+        "strict": 6
+      },
+      "qualified_development_arms": [
+        "fixed5",
+        "fixed4",
+        "clip5",
+        "pe5",
+        "cubic5",
+        "a1",
+        "amo"
+      ],
+      "reference": "cubic5",
+      "adaptive_endpoint": [
+        0.010030309359232584,
+        -0.03873065661421639,
+        0.05879127533268155
+      ],
+      "adaptive_warm_pct": [
+        1.6452040841010813,
+        -30.9690652394156,
+        34.25947340761776
+      ],
+      "adaptive_cold_seconds": [
+        10.305242899994482,
+        8.958503014771173,
+        11.651982785217792
+      ],
+      "isolated_pass": [
+        "q",
+        "k"
+      ],
+      "joint_NLL_differences": [
+        0.006772160530090332,
+        0.010863184928894043,
+        0.006079554557800293
+      ],
+      "joint_NLL_interval": [
+        0.007904966672261557,
+        0.0014829939627219318,
+        0.014326939381801181
+      ],
+      "one_sided_sign_p": 0.125
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "registered_before_heldout": true,
+  "paired_heldout_runs": 66,
+  "isolated_and_repeated_controls": 66,
+  "all_shape_budgets_match": true,
+  "shadow_trajectories_reproduced": 2,
+  "joint_followup_runs": 18,
+  "devfile_only_calibration_samples": 768,
+  "en_pages": 5,
+  "zh_pages": 4,
+  "paired_labels": {
+    "eq:update": "1",
+    "eq:poly": "2",
+    "eq:probe": "3",
+    "tab:arms": "I",
+    "eq:cost": "4",
+    "tab:contrast": "II",
+    "tab:isolated": "III",
+    "fig:allocation": "1",
+    "tab:replay": "IV",
+    "fig:polar": "2"
+  },
+  "shared_bibliography_entries": 11,
+  "failures_logged": 0
+}

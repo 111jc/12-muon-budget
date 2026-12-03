@@ -1,0 +1,7 @@
+{
+  "design": "Predeclared isolated one-round interventions. Change only the chosen role in all four blocks, or all six matrices in one block. Every other matrix uses five rounds. Match each seed, domain, batches, and chosen fixed5 LR to the control.",
+  "groups": ["q", "k", "v", "o", "up", "down", "B0", "B1", "B2", "B3"],
+  "endpoint": "Final checkpoint held-out NLL, intervention minus fixed5, same absolute margin 0.03 nats/token. Confirm a group only if its one-sided simultaneous upper bound is within the margin in each domain and attention peak is <=100. Bonferroni across 20 group-domain tests using paired t distribution with 2 df; report marginal paired 95% intervals as descriptive.",
+  "strength": "Joint monitoring versus the exact Frobenius ratio uses only separate adaptive shadow replays on seed 211, with observed decisions unchanged. Geometric pass is a diagnostic, not an endpoint or a convergence guarantee.",
+  "cost_replay": "Matched time blocks on saved training momenta (q, up, down; 1, 8, 16; both domains). Four updates per sample, same frozen matrix within a replay window. Compare full five, same shortened schedule without decisions, and live guard plus sketches. Audit intervals 1 and 4, nine randomized blocks. Report seconds and block-paired 95% t intervals. This is matrix-kernel timing, not training speed."
+}

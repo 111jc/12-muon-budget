@@ -1,0 +1,86 @@
+% Shared mathematical definitions, bilingual captions and numeric exhibits.
+\usepackage{fontspec,amsmath,amssymb,booktabs,graphicx,url,flushend}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\input{generated/values}
+\input{generated/arms}
+\input{generated/contrasts}
+\input{generated/isolated}
+\input{generated/replay}
+\interdisplaylinepenalty=2500
+\newcommand{\momentumeq}{%
+\begin{equation}
+\begin{aligned}
+M_t &= 0.95M_{t-1}+G_t,\qquad M_0=0,\\
+W_{t+1} &= (1-\eta\lambda)W_t
+ -0.2\eta\sqrt{\max(m,n)}\,X_k .
+\end{aligned}\label{eq:update}
+\end{equation}}
+\newcommand{\polyeq}{%
+\begin{equation}
+ A_j=X_jX_j^\top,\quad
+ X_{j+1}=a_j X_j+(b_j A_j+c_j A_j^2)X_j .
+ \label{eq:poly}
+\end{equation}}
+\newcommand{\probeequation}{%
+\begin{equation}
+ \widehat d = \frac{\|X_5 V-X_4 V\|_F}{\|X_5 V\|_F},\qquad
+ d = \frac{\|X_5-X_4\|_F}{\|X_5\|_F}.
+ \label{eq:probe}
+\end{equation}}
+\newcommand{\costeq}{%
+\begin{equation}
+ T_{\rm new}(\tau)=T_{\rm tune}+T_{\rm cal}+T_{\rm hit}(\tau).
+ \label{eq:cost}
+\end{equation}}
+\newcommand{\armstable}{%
+\begin{table*}[!t]
+\caption{\bi{Held-out training by method. NLL is the mean at update 32. Opt and Step are milliseconds per update. Hit and New are seconds to the first qualifying evaluation, with reusable and first-use settings respectively. Each cell averages three runs.}{各方法的独立留出训练结果。NLL 为第 32 步均值，优化器和整步单位为毫秒，达标和首次使用成本单位为秒。每格为三次运行均值。}}
+\label{tab:arms}\centering\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}\toprule
+ &\multicolumn{5}{c}{\bi{Documentation}{技术文档}}&\multicolumn{5}{c}{\bi{Python source}{Python 源码}}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+\bi{Method}{方法}&NLL&\bi{Opt}{优化器}&\bi{Step}{整步}&\bi{Hit}{达标}&\bi{New}{首次}
+ &NLL&\bi{Opt}{优化器}&\bi{Step}{整步}&\bi{Hit}{达标}&\bi{New}{首次}\\\midrule
+\DataArms
+\bottomrule\end{tabular*}
+\par\smallskip\raggedright\footnotesize
+$\dagger$ \bi{Static receives three shape totals from its paired probe run. Its first-use figure grants those totals for free. The full acquisition charge is listed in the released tables.}{静态方案从配对探针训练取得三个形状的总预算。此处首次成本将这三个数免费提供。另行取得预算的成本列于结果文件。}
+\end{table*}}
+\newcommand{\contrasttable}{%
+\begin{table*}[!t]
+\caption{\bi{Probe minus comparator. Brackets are paired 95\% intervals across three seeds. Relative time uses the mean of within-seed percentages. PE-5 is the descriptive held-out NLL leader.}{探针方案减去对照。方括号为三个种子的配对 95\% 区间。相对时间先在种子内计算百分比再取均值。PE-5 为留出结果中终点 NLL 最低的对照。}}
+\label{tab:contrast}\centering\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrr@{}}\toprule
+\bi{Domain}{域}&\bi{Comparator}{对照}&$\Delta$NLL&$\Delta T_{\rm hit}$ (s)&$\Delta T_{\rm hit}$ (\%)&$\Delta T_{\rm new}$ (s)\\\midrule
+\DataContrasts
+\bottomrule\end{tabular*}
+\end{table*}}
+\newcommand{\allocationfigure}{%
+\begin{figure*}[!t]\centering
+\includegraphics[width=.91\textwidth]{generated/allocation-\lang.pdf}
+\caption{\bi{Updates using four rounds, as a percentage of all updates for that matrix, over three seeds. Columns give Q, K, V, attention output, MLP expansion and MLP contraction. The maximum possible rate is 75\% because every fourth update is audited.}{三个种子中，各矩阵实际执行四轮的更新占比（\%）。横轴依次为 Q、K、V、注意力输出、前馈升维和降维。每四步审查一次，可缩短比例的上限为 75\%。}}
+\label{fig:allocation}\end{figure*}}
+\newcommand{\isotable}{%
+\begin{table}[!t]
+\caption{\bi{Isolated five-to-four interventions. Each domain lists the paired mean change in final NLL and its simultaneous upper limit $U$.}{独立五减四消融。每个域给出终点 NLL 配对均差和同时上限 $U$。}}
+\label{tab:isolated}\centering\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+&\multicolumn{2}{c}{\bi{Docs}{文档}}&\multicolumn{2}{c}{\bi{Code}{代码}}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+\bi{Group}{投影或块}&$\Delta$NLL&$U$&$\Delta$NLL&$U$\\\midrule
+\DataIsolated
+\bottomrule\end{tabular*}\end{table}}
+\newcommand{\replaytable}{%
+\begin{table}[!tb]
+\caption{\bi{Replay on 18 saved momenta. Milliseconds per matrix update with paired 95\% intervals over nine timing blocks. At intervals 1 and 4, the controller shortens 0 and 18 of 72 updates.}{18 个真实动量矩阵的回放。单位为毫秒/次矩阵更新，方括号为九个计时块的配对 95\% 区间。审查间隔为 1、4 时，72 次更新中分别有 0、18 次减轮。}}
+\label{tab:replay}\centering\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+\bi{Quantity}{分项}&\bi{Interval 1}{间隔 1}&\bi{Interval 4}{间隔 4}\\\midrule
+\DataReplay
+\bottomrule\end{tabular*}\end{table}}
+\newcommand{\polarfigure}{%
+\begin{figure}[!t]\centering
+\includegraphics[width=.97\columnwidth]{generated/polar-\lang.pdf}
+\caption{\bi{Median active-subspace polar error over 18 real momentum matrices. The iterations run in FP32 and the reference SVD in FP64.}{18 个真实动量矩阵在有效奇异子空间上的极因子相对误差中位数。矩阵迭代用 FP32，参考 SVD 用 FP64。}}
+\label{fig:polar}\end{figure}}

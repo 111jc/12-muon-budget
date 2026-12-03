@@ -1,0 +1,35 @@
+{
+  "pilot": {
+    "runs": 2,
+    "wall_s": 9.709975600009784
+  },
+  "dev": {
+    "runs": 44,
+    "wall_s": 190.25382519999403
+  },
+  "heldout": {
+    "runs": 66,
+    "wall_s": 510.24172680001357
+  },
+  "shadow": {
+    "runs": 2,
+    "wall_s": 19.322021900006803
+  },
+  "interventions": {
+    "runs": 66,
+    "wall_s": 586.8743583999603
+  },
+  "joint": {
+    "runs": 18,
+    "wall_s": 163.24380729997938
+  },
+  "devfiles": {
+    "runs": 22,
+    "wall_s": 141.74154279993672
+  },
+  "replay_measured_conditions_s": 24.20537129994773,
+  "numerics_s": 1.8146267000120133,
+  "cached_corpus_preparation_s": 2.6216669999994338,
+  "shared_warmups_s": 17.80421239999123,
+  "failures_logged": 0
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Which Muon Updates Can Lose a Matrix Iteration? A Costed Experiment on a Small Language Model — reproduction package",
+  "creators": [{"name": "Liang, Jiacong"}],
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["Muon", "Newton–Schulz iteration", "language-model training", "training cost"],
+  "description": "<p>Software and reproducibility package for a bilingual research report by Jiacong Liang (梁家聪). The experiment tests four versus five Newton–Schulz rounds and charges calibration and online decision costs in short FP32 CPU training. The archive includes the English and Chinese IEEEtran manuscripts, source code, data retrieval and split checksums, raw observations and a scientific audit.</p><p>The original software is MIT. The manuscripts, original figures and tables, and original reported measurements are CC BY 4.0. Third-party material retains its upstream license. See LICENSE-NOTES.md for scope and disclosure of AI assistance.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/111jc/12-muon-budget/releases/tag/v1.0.0",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}

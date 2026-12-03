@@ -1,0 +1,132 @@
+docs-211-B3.json
+  9.73s, NLL 4.7362
+docs-211-reference.json
+  9.37s, NLL 4.7447
+docs-211-B1.json
+  9.24s, NLL 4.6980
+docs-211-q.json
+  9.28s, NLL 4.7531
+docs-211-v.json
+  9.75s, NLL 4.7183
+docs-211-k.json
+  9.53s, NLL 4.7493
+docs-211-B0.json
+  9.54s, NLL 4.6967
+docs-211-o.json
+  10.02s, NLL 4.6957
+docs-211-B2.json
+  9.88s, NLL 4.7144
+docs-211-down.json
+  9.24s, NLL 4.7166
+docs-211-up.json
+  8.64s, NLL 4.7179
+code-211-B3.json
+  8.82s, NLL 4.4912
+code-211-B2.json
+  9.01s, NLL 4.4840
+code-211-k.json
+  8.76s, NLL 4.4644
+code-211-down.json
+  8.69s, NLL 4.4748
+code-211-up.json
+  8.74s, NLL 4.4720
+code-211-reference.json
+  8.93s, NLL 4.4603
+code-211-B1.json
+  8.66s, NLL 4.4660
+code-211-B0.json
+  8.89s, NLL 4.4100
+code-211-q.json
+  8.76s, NLL 4.4628
+code-211-v.json
+  8.42s, NLL 4.4467
+code-211-o.json
+  8.56s, NLL 4.4524
+code-307-B1.json
+  8.55s, NLL 4.6865
+code-307-up.json
+  8.44s, NLL 4.6902
+code-307-B3.json
+  8.40s, NLL 4.6956
+code-307-k.json
+  8.72s, NLL 4.5988
+code-307-reference.json
+  8.46s, NLL 4.5965
+code-307-B2.json
+  8.42s, NLL 4.6852
+code-307-B0.json
+  8.29s, NLL 4.6397
+code-307-q.json
+  8.44s, NLL 4.5979
+code-307-o.json
+  8.57s, NLL 4.6713
+code-307-v.json
+  8.86s, NLL 4.6601
+code-307-down.json
+  8.62s, NLL 4.6881
+docs-307-q.json
+  8.91s, NLL 4.6547
+docs-307-up.json
+  8.63s, NLL 4.6455
+docs-307-k.json
+  9.01s, NLL 4.6531
+docs-307-B1.json
+  8.95s, NLL 4.6323
+docs-307-reference.json
+  8.83s, NLL 4.6511
+docs-307-B2.json
+  8.61s, NLL 4.6602
+docs-307-o.json
+  8.56s, NLL 4.6345
+docs-307-B3.json
+  8.42s, NLL 4.6965
+docs-307-v.json
+  8.67s, NLL 4.6325
+docs-307-B0.json
+  8.60s, NLL 4.5951
+docs-307-down.json
+  8.44s, NLL 4.6496
+docs-401-q.json
+  8.44s, NLL 4.6570
+docs-401-v.json
+  8.84s, NLL 4.6478
+docs-401-B3.json
+  8.71s, NLL 4.6974
+docs-401-up.json
+  8.49s, NLL 4.6668
+docs-401-k.json
+  8.64s, NLL 4.6566
+docs-401-down.json
+  8.63s, NLL 4.6878
+docs-401-reference.json
+  9.03s, NLL 4.6538
+docs-401-B1.json
+  9.03s, NLL 4.6846
+docs-401-B0.json
+  8.86s, NLL 4.6082
+docs-401-o.json
+  8.98s, NLL 4.6570
+docs-401-B2.json
+  8.89s, NLL 4.6852
+code-401-B3.json
+  8.74s, NLL 4.7644
+code-401-B2.json
+  8.90s, NLL 4.6986
+code-401-reference.json
+  8.88s, NLL 4.6673
+code-401-q.json
+  8.68s, NLL 4.6689
+code-401-down.json
+  9.36s, NLL 4.6743
+code-401-v.json
+  9.27s, NLL 4.6553
+code-401-k.json
+  9.13s, NLL 4.6687
+code-401-up.json
+  9.73s, NLL 4.6804
+code-401-B0.json
+  9.86s, NLL 4.5891
+code-401-B1.json
+  8.95s, NLL 4.6338
+code-401-o.json
+  8.96s, NLL 4.6592

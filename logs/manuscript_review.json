@@ -1,0 +1,31 @@
+{
+  "date_local": "2026-12-03",
+  "review_tz": "Asia/Shanghai",
+  "layout": "Unmodified IEEEtran conference class, default two columns. Visually compared final Poppler render of every page. Checked Chinese glyphs, the author line, plot labels, table boundaries, columns, equations and bibliography.",
+  "reviewed": {
+    "en": {
+      "pages": 5,
+      "sha256": "e20736855d819ad05d94aa228516c6fdd5c4ca186e766b668d7fd36566fe07c4",
+      "layout_warnings": []
+    },
+    "zh": {
+      "pages": 4,
+      "sha256": "7b27a959c37ba5f0d64aa6484c5b05ce4f1b4a768ac89544fe1ce0bc9d499f9e",
+      "layout_warnings": []
+    }
+  },
+  "numeric_parity": "English and Chinese share result tables, figure data, equation macros and result macros. Checked abstract, time denominator, development thresholds, paired t and sign-test interpretation, and limitations.",
+  "labels": {
+    "eq:update": "1",
+    "eq:poly": "2",
+    "eq:probe": "3",
+    "tab:arms": "I",
+    "eq:cost": "4",
+    "tab:contrast": "II",
+    "tab:isolated": "III",
+    "fig:allocation": "1",
+    "tab:replay": "IV",
+    "fig:polar": "2"
+  },
+  "bibliography": 11
+}

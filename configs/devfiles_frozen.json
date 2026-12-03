@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-12-02T12:07:10.991073+00:00",
+  "threshold": 0.5108031634832189,
+  "calibration_s": 9.061660599982133,
+  "tuned": {
+    "docs": {
+      "adaptive": 0.0016,
+      "cubic5": 0.0016
+    },
+    "code": {
+      "adaptive": 0.0016,
+      "cubic5": 0.0016
+    }
+  },
+  "tune_s": {
+    "docs": {
+      "adaptive": 8.546738300006837,
+      "cubic5": 7.9785257000039564
+    },
+    "code": {
+      "adaptive": 8.721709399993415,
+      "cubic5": 7.974390100003802
+    }
+  },
+  "scores": 768,
+  "registration_sha256": "ecc46bb9ca9f95335fb66b19fc3d338fc7fccfdd55f1b0979d10a40570f1fc90"
+}

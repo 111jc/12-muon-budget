@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Cite this software release for the exact code and results, and cite the accompanying research report for its text."
+title: "Which Muon Updates Can Lose a Matrix Iteration? A Costed Experiment on a Small Language Model — reproduction package"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/111jc/12-muon-budget"
+authors:
+  - family-names: "Liang"
+    given-names: "Jiacong"
+keywords:
+  - Muon
+  - Newton–Schulz iteration
+  - language-model training
+  - training cost
+preferred-citation:
+  type: report
+  title: "Which Muon Updates Can Lose a Matrix Iteration? A Costed Experiment on a Small Language Model"
+  authors:
+    - family-names: "Liang"
+      given-names: "Jiacong"
+  license: CC-BY-4.0
+  year: 2026
+  version: "1.0.0"
+  notes: "Public research report. Chinese author name: 梁家聪. Chinese edition: Muon 的哪些矩阵更新可以少做一轮？小语言模型中的逐层验证与训练成本。"

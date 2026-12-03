@@ -1,0 +1,15 @@
+test_amo_transfer_budget (__main__.Checks.test_amo_transfer_budget) ... ok
+test_blind_probe_counterexample (__main__.Checks.test_blind_probe_counterexample) ... ok
+test_causality_and_parameters (__main__.Checks.test_causality_and_parameters) ... ok
+test_effective_rank_and_zero (__main__.Checks.test_effective_rank_and_zero) ... ok
+test_guards (__main__.Checks.test_guards) ... ok
+test_per_head_clip (__main__.Checks.test_per_head_clip) ... ok
+test_split_identity_batches (__main__.Checks.test_split_identity_batches) ... ok
+test_static_exact_for_every_quota (__main__.Checks.test_static_exact_for_every_quota) ... ok
+test_svd_polynomial_oracle (__main__.Checks.test_svd_polynomial_oracle) ... ok
+test_zero_invalid_and_window_timing (__main__.Checks.test_zero_invalid_and_window_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 11.647s
+
+OK

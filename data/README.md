@@ -1,0 +1,15 @@
+# Corpus and saved update sources
+
+The input is the official [CPython 3.13.2 source archive](https://www.python.org/ftp/python/3.13.2/Python-3.13.2.tgz). The expected SHA-256 is `b8d79530e3b7c96a5cb2d40d431ddb512af4a563e863728d8713039aa50203f9`. The [release page](https://www.python.org/downloads/release/python-3132/) identifies the release. All training starts from a fresh deterministic random initialization.
+
+Run `python src/data.py` at the project root to fetch, verify and encode the corpus. It selects English reStructuredText in Doc/tutorial, Doc/library, Doc/reference and Doc/howto, and Python source under Lib with the exclusions in the script. Small files under 2,048 bytes and exact duplicate documents are removed. Documentation includes markup and examples. Source includes comments and docstrings. Both domains come from the same software project.
+
+The first eight hex digits of SHA-256 over `muon12-v1/` followed by the relative path determine the split modulo ten. Buckets 0–7 are training, 8 is development, and 9 is held out. The common 16,384-entry reversible tokenizer consists of all bytes and 16,128 frequent multi-byte lexemes learned exclusively from both training partitions. Frequency ties are broken by byte order. Whitespace is preserved. No sequence crosses a file boundary. Windows are uniform over valid within-file starting positions.
+
+`manifest.json` includes source, tokenizer, binary-stream and individual-file checksums, document offsets and token counts. Integer arrays are little-endian uint16. There are 237/30/28 documentation files and 352/40/30 source files in train/dev/test order. Each domain has a fixed held-out evaluation panel of 1,024 target tokens. Each seed uses a distinct training sequence, shared across all treatments in that domain; per-run token hashes are logged. The held-out corpus is larger than the evaluated panel.
+
+`momenta/{docs,code}.npz` contain actual FP32 optimizer input matrices from ordinary fixed-five development trajectories. The *-shadow files come from a separate exact replay of an adaptive held-out training run per domain. Keys give the one-based update, zero-based block and projection. Only Q, up and down from block 0 at steps 1, 8 and 16 are serialized. Full trajectory diagnostic scalars cover all 24 matrices. No pretrained or final trained weights are distributed.
+
+The corpus and tokenized derivatives retain Python's distribution license and applicable third-party notices in the original archive. The archive includes the file headers. [CPython-LICENSE.txt](CPython-LICENSE.txt) accompanies this dataset. Those terms are separate from the original study code.
+
+The joint-Q/K follow-up uses seeds 503, 601 and 701 and excludes all documents sampled by the original validation panel. A third panel used for the development-file-only calibration replication excludes the documents sampled by both earlier panels. Its live gradients for calibration are drawn only from the dev file partition. The per-domain cal-*.npz files contain sample momenta from that replication. The exact evaluation filenames are recorded in [the third-panel results](../results/devfiles_summary.json).
